@@ -1,0 +1,127 @@
+DATE=2026-05-19T18:53:30.429Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=857
+DISPLAY_HELPER=missing
+RESULT=partial
+DATE=2026-05-19T19:04:46.976Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=730
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19T19:07:18.402Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=717
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19 21:11:42
+ACTION=nvidia_preview_performance
+NVIDIA Control Panel not found (nvcplui.exe)
+DATE=2026-05-19T19:12:09.202Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=741
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19T19:17:36.224Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=732
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_REASON=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+PREVIEW_PERF_LOG=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-preview-performance.log
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19T19:21:48.870Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=736
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_REASON=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+PREVIEW_PERF_LOG=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-preview-performance.log
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19T19:22:08.327Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=710
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_REASON=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+PREVIEW_PERF_LOG=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-preview-performance.log
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19T19:26:31.906Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=705
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_REASON=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+PREVIEW_PERF_LOG=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-preview-performance.log
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-19T19:26:50.174Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=720
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_REASON=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+PREVIEW_PERF_LOG=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-preview-performance.log
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial
+DATE=2026-05-20T14:22:39.870Z
+ACTION=apply_nvidia_full_profile
+INSPECTOR_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT=0 MS=1045
+PREVIEW_PERF=script_missing
+PREVIEW_PERF_REASON=script_missing
+PREVIEW_PERF_MSG=Script UIA introuvable
+PREVIEW_PERF_LOG=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-preview-performance.log
+DISPLAY_HELPER_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe --apply-full --json
+DISPLAY_HELPER_EXIT=2
+DISPLAY_HELPER_MSG=Scaling NVIDIA non disponible sur cette configuration (GetDisplayConfig code=-9) | Digital Vibrance : lecture impossible | G-Sync/VRR : échec NVAPI
+RESULT=partial

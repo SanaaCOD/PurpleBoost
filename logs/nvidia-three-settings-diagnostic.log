@@ -1,0 +1,20 @@
+﻿2026-05-20 22:59:04 [INFO] NvidiaSettingsSnapshotService: capture before (lecture seule)
+2026-05-20 22:59:04 NvidiaSettingsSnapshotService: capture before (lecture seule)
+2026-05-20 22:59:04 [INFO] GPU détecté: NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:04 GPU détecté: NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:04 [INFO] Écran principal: \\.\DISPLAY1 / NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:04 Écran principal: \\.\DISPLAY1 / NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:04 [INFO] snapshot before créé: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia_snapshot_before.json
+2026-05-20 22:59:04 snapshot before créé: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia_snapshot_before.json
+2026-05-20 22:59:04 [INFO] aucune modification appliquée
+2026-05-20 22:59:04 aucune modification appliquée
+2026-05-20 22:59:48 [INFO] NvidiaSettingsSnapshotService: capture after (lecture seule)
+2026-05-20 22:59:48 NvidiaSettingsSnapshotService: capture after (lecture seule)
+2026-05-20 22:59:48 [INFO] GPU détecté: NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:48 GPU détecté: NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:48 [INFO] Écran principal: \\.\DISPLAY1 / NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:48 Écran principal: \\.\DISPLAY1 / NVIDIA GeForce RTX 4070 SUPER
+2026-05-20 22:59:48 [INFO] snapshot after créé: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia_snapshot_after.json
+2026-05-20 22:59:48 snapshot after créé: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia_snapshot_after.json
+2026-05-20 22:59:48 [INFO] aucune modification appliquée
+2026-05-20 22:59:48 aucune modification appliquée

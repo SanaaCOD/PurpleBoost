@@ -1,0 +1,10 @@
+﻿[2026-05-24 15:01:05] [CONTROLLER-OC] Resolving HIDUSBF tool path...
+[2026-05-24 15:01:05] [CONTROLLER-OC] Search root: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf
+[2026-05-24 15:01:05] [CONTROLLER-OC] HIDUSBF_AS.INF found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\DRIVER\HIDUSBF_AS.INF
+[2026-05-24 15:01:05] [CONTROLLER-OC] HIDUSBFU.INF found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\DRIVER\HIDUSBFU.INF
+[2026-05-24 15:01:05] [CONTROLLER-OC] SweetLow.CER found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\SweetLow.CER
+[2026-05-24 15:01:05] [CONTROLLER-OC] 1khz driver found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\DRIVER\AMD64\1khz\hidusbf.sys
+[2026-05-24 15:01:05] [CONTROLLER-OC] 2khz-4khz driver found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\DRIVER\AMD64\2khz-4khz\hidusbf.sys
+[2026-05-24 15:01:05] [CONTROLLER-OC] 4khz-8khz driver found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\DRIVER\AMD64\4khz-8khz\hidusbf.sys
+[2026-05-24 15:01:05] [CONTROLLER-OC] NoPatch driver found: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Tools\hidusbf\hidusbf\DRIVER\AMD64\nopatch\hidusbf.sys
+[2026-05-24 15:01:05] [CONTROLLER-OC] HIDUSBF resolved=true

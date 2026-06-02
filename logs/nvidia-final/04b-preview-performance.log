@@ -1,0 +1,298 @@
+2026-05-22 16:33:27 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 16:33:27 [INFO] Début action mode performance aperçu
+2026-05-22 16:33:27 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 16:33:27 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 16:33:28 [INFO] Panneau NVIDIA ouvert
+2026-05-22 16:33:28 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 16:33:29 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 16:33:29 [INFO] Radio préférence performance trouvée oui
+2026-05-22 16:33:30 [INFO] Radio préférence performance sélectionnée
+2026-05-22 16:33:30 [INFO] Slider trouvé oui
+2026-05-22 16:33:30 [INFO] Valeur slider avant : 0 (min=0 max=2)
+2026-05-22 16:33:30 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 16:33:31 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 16:33:31 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 16:33:31 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 16:33:32 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 16:33:32 [INFO] APPLY clicked=True
+2026-05-22 16:33:32 [INFO] Appliquer cliqué
+2026-05-22 16:33:32 [INFO] Action terminée
+2026-05-22 16:36:13 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 16:36:13 [INFO] Début action mode performance aperçu
+2026-05-22 16:36:13 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 16:36:14 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 16:36:14 [INFO] Panneau NVIDIA ouvert
+2026-05-22 16:36:14 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 16:36:16 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 16:36:16 [INFO] Radio préférence performance trouvée oui
+2026-05-22 16:36:16 [INFO] Radio préférence performance sélectionnée
+2026-05-22 16:36:16 [INFO] Slider trouvé oui
+2026-05-22 16:36:16 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 16:36:17 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 16:36:17 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 16:36:17 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 16:36:18 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 16:36:18 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 16:36:19 [INFO] APPLY clicked=True
+2026-05-22 16:36:19 [INFO] Appliquer cliqué
+2026-05-22 16:36:19 [INFO] Action terminée
+2026-05-22 19:37:34 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 19:37:34 [INFO] Début action mode performance aperçu
+2026-05-22 19:37:34 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 19:37:34 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:37:35 [INFO] Panneau NVIDIA ouvert
+2026-05-22 19:37:35 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 19:37:36 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 19:37:36 [INFO] Radio préférence performance trouvée oui
+2026-05-22 19:37:37 [INFO] Radio préférence performance sélectionnée
+2026-05-22 19:37:37 [INFO] Slider trouvé oui
+2026-05-22 19:37:37 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 19:37:37 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 19:37:38 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 19:37:38 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 19:37:39 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 19:37:39 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 19:37:39 [INFO] APPLY clicked=True
+2026-05-22 19:37:40 [INFO] Appliquer cliqué
+2026-05-22 19:37:40 [INFO] Action terminée
+2026-05-22 20:11:18 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 20:11:18 [INFO] Début action mode performance aperçu
+2026-05-22 20:11:19 [INFO] Recherche nvcplui.exe
+2026-05-22 20:11:19 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:11:19 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:11:19 [INFO] Chemin testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 20:11:19 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation (scan récursif)
+2026-05-22 20:11:19 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation (scan récursif)
+2026-05-22 20:11:19 [ERROR] Aucun nvcplui.exe trouvé — chemins testés : 5
+2026-05-22 20:11:19 [INFO]   testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:11:19 [INFO]   testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:11:19 [INFO]   testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 20:11:19 [INFO]   testé : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-22 20:11:19 [INFO]   testé : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-22 20:11:19 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-22 20:11:19 [ERROR] nvcplui.exe not found
+2026-05-22 20:11:19 [ERROR] Mode performance NVIDIA : contrôle panneau introuvable
+2026-05-22 20:12:29 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 20:12:29 [INFO] Début action mode performance aperçu
+2026-05-22 20:12:29 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:12:29 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:12:30 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:12:30 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 20:12:31 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 20:12:31 [INFO] Radio préférence performance trouvée oui
+2026-05-22 20:12:32 [INFO] Radio préférence performance sélectionnée
+2026-05-22 20:12:32 [INFO] Slider trouvé oui
+2026-05-22 20:12:32 [INFO] Valeur slider avant : 0 (min=0 max=2)
+2026-05-22 20:12:32 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 20:12:33 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 20:12:33 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 20:12:33 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 20:12:34 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:12:34 [INFO] APPLY clicked=True
+2026-05-22 20:12:34 [INFO] Appliquer cliqué
+2026-05-22 20:12:34 [INFO] Action terminée
+2026-05-22 20:21:09 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 20:21:09 [INFO] Début action mode performance aperçu
+2026-05-22 20:21:09 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:21:09 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:21:10 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:21:10 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 20:21:11 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 20:21:11 [INFO] Radio préférence performance trouvée oui
+2026-05-22 20:21:11 [INFO] Radio préférence performance sélectionnée
+2026-05-22 20:21:12 [INFO] Slider trouvé oui
+2026-05-22 20:21:12 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 20:21:12 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 20:21:13 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 20:21:13 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 20:21:13 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 20:21:14 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:21:14 [INFO] APPLY clicked=True
+2026-05-22 20:21:14 [INFO] Appliquer cliqué
+2026-05-22 20:21:14 [INFO] Action terminée
+2026-05-22 20:31:41 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 20:31:41 [INFO] Début action mode performance aperçu
+2026-05-22 20:31:42 [INFO] Recherche nvcplui.exe
+2026-05-22 20:31:42 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:42 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:42 [INFO] Chemin testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 20:31:42 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation (scan récursif)
+2026-05-22 20:31:42 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation (scan récursif)
+2026-05-22 20:31:42 [ERROR] Aucun nvcplui.exe trouvé — chemins testés : 5
+2026-05-22 20:31:42 [INFO]   testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:42 [INFO]   testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:42 [INFO]   testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 20:31:42 [INFO]   testé : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-22 20:31:42 [INFO]   testé : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-22 20:31:42 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-22 20:31:42 [ERROR] nvcplui.exe not found
+2026-05-22 20:31:42 [ERROR] Mode performance NVIDIA : contrôle panneau introuvable
+2026-05-22 20:32:54 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 20:32:54 [INFO] Début action mode performance aperçu
+2026-05-22 20:32:54 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:32:54 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:32:55 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:32:55 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 20:32:56 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 20:32:56 [INFO] Radio préférence performance trouvée oui
+2026-05-22 20:32:57 [INFO] Radio préférence performance sélectionnée
+2026-05-22 20:32:57 [INFO] Slider trouvé oui
+2026-05-22 20:32:57 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 20:32:57 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 20:32:58 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 20:32:58 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 20:32:58 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 20:32:59 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:32:59 [INFO] APPLY clicked=True
+2026-05-22 20:33:00 [INFO] Appliquer cliqué
+2026-05-22 20:33:00 [INFO] Action terminée
+2026-05-22 21:00:49 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 21:00:49 [INFO] Début action mode performance aperçu
+2026-05-22 21:00:49 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 21:00:49 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:00:50 [INFO] Panneau NVIDIA ouvert
+2026-05-22 21:00:50 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 21:00:51 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 21:00:51 [INFO] Radio préférence performance trouvée oui
+2026-05-22 21:00:52 [INFO] Radio préférence performance sélectionnée
+2026-05-22 21:00:52 [INFO] Slider trouvé oui
+2026-05-22 21:00:52 [INFO] Valeur slider avant : 0 (min=0 max=2)
+2026-05-22 21:00:52 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 21:00:53 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 21:00:53 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 21:00:53 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 21:00:54 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 21:00:54 [INFO] APPLY clicked=True
+2026-05-22 21:00:55 [INFO] Appliquer cliqué
+2026-05-22 21:00:55 [INFO] Action terminée
+2026-05-22 21:07:02 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 21:07:02 [INFO] Début action mode performance aperçu
+2026-05-22 21:07:02 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 21:07:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:07:03 [INFO] Panneau NVIDIA ouvert
+2026-05-22 21:07:04 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 21:07:05 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 21:07:05 [INFO] Radio préférence performance trouvée oui
+2026-05-22 21:07:05 [INFO] Radio préférence performance sélectionnée
+2026-05-22 21:07:06 [INFO] Slider trouvé oui
+2026-05-22 21:07:06 [INFO] Valeur slider avant : 0 (min=0 max=2)
+2026-05-22 21:07:06 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 21:07:06 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 21:07:06 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 21:07:07 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 21:07:07 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 21:07:08 [INFO] APPLY clicked=True
+2026-05-22 21:07:08 [INFO] Appliquer cliqué
+2026-05-22 21:07:08 [INFO] Action terminée
+2026-05-22 22:04:56 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 22:04:56 [INFO] Début action mode performance aperçu
+2026-05-22 22:04:56 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 22:04:57 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 22:04:57 [INFO] Panneau NVIDIA ouvert
+2026-05-22 22:04:57 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 22:04:59 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 22:04:59 [INFO] Radio préférence performance trouvée oui
+2026-05-22 22:04:59 [INFO] Radio préférence performance sélectionnée
+2026-05-22 22:04:59 [INFO] Slider trouvé oui
+2026-05-22 22:04:59 [INFO] Valeur slider avant : 2 (min=0 max=2)
+2026-05-22 22:05:00 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 22:05:00 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 22:05:00 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 22:05:01 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 22:05:01 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 22:05:02 [INFO] APPLY clicked=True
+2026-05-22 22:05:02 [INFO] Appliquer cliqué
+2026-05-22 22:05:02 [INFO] Action terminée
+2026-05-23 10:10:17 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-23 10:10:17 [INFO] Début action mode performance aperçu
+2026-05-23 10:10:17 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-23 10:10:17 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 10:10:18 [INFO] Panneau NVIDIA ouvert
+2026-05-23 10:10:18 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-23 10:10:19 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-23 10:10:19 [INFO] Radio préférence performance trouvée oui
+2026-05-23 10:10:20 [INFO] Radio préférence performance sélectionnée
+2026-05-23 10:10:20 [INFO] Slider trouvé oui
+2026-05-23 10:10:20 [INFO] Valeur slider avant : 2 (min=0 max=2)
+2026-05-23 10:10:20 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-23 10:10:21 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-23 10:10:21 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-23 10:10:21 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-23 10:10:22 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-23 10:10:22 [INFO] APPLY clicked=True
+2026-05-23 10:10:23 [INFO] Appliquer cliqué
+2026-05-23 10:10:23 [INFO] Action terminée
+2026-05-23 19:08:13 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-23 19:08:13 [INFO] Début action mode performance aperçu
+2026-05-23 19:08:13 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-23 19:08:13 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 19:08:14 [INFO] Panneau NVIDIA ouvert
+2026-05-23 19:08:14 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-23 19:08:15 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-23 19:08:15 [INFO] Radio préférence performance trouvée oui
+2026-05-23 19:08:16 [INFO] Radio préférence performance sélectionnée
+2026-05-23 19:08:16 [INFO] Slider trouvé oui
+2026-05-23 19:08:16 [INFO] Valeur slider avant : 2 (min=0 max=2)
+2026-05-23 19:08:16 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-23 19:08:17 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-23 19:08:17 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-23 19:08:17 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-23 19:08:18 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-23 19:08:18 [INFO] APPLY clicked=True
+2026-05-23 19:08:19 [INFO] Appliquer cliqué
+2026-05-23 19:08:19 [INFO] Action terminée
+2026-05-24 11:30:36 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-24 11:30:36 [INFO] Début action mode performance aperçu
+2026-05-24 11:30:36 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-24 11:30:37 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-24 11:30:37 [INFO] Panneau NVIDIA ouvert
+2026-05-24 11:30:37 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-24 11:30:39 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-24 11:30:39 [INFO] Radio préférence performance trouvée oui
+2026-05-24 11:30:39 [INFO] Radio préférence performance sélectionnée
+2026-05-24 11:30:39 [INFO] Slider trouvé oui
+2026-05-24 11:30:39 [INFO] Valeur slider avant : 2 (min=0 max=2)
+2026-05-24 11:30:40 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-24 11:30:40 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-24 11:30:40 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-24 11:30:41 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-24 11:30:41 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-24 11:30:42 [INFO] APPLY clicked=True
+2026-05-24 11:30:42 [INFO] Appliquer cliqué
+2026-05-24 11:30:42 [INFO] Action terminée
+2026-05-25 19:37:17 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-25 19:37:17 [INFO] Début action mode performance aperçu
+2026-05-25 19:37:18 [INFO] Recherche nvcplui.exe
+2026-05-25 19:37:18 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:18 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:18 [INFO] Chemin testé : C:\Windows\System32\nvcplui.exe
+2026-05-25 19:37:18 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation (scan récursif)
+2026-05-25 19:37:18 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation (scan récursif)
+2026-05-25 19:37:18 [ERROR] Aucun nvcplui.exe trouvé — chemins testés : 5
+2026-05-25 19:37:18 [INFO]   testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:18 [INFO]   testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:18 [INFO]   testé : C:\Windows\System32\nvcplui.exe
+2026-05-25 19:37:18 [INFO]   testé : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-25 19:37:18 [INFO]   testé : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-25 19:37:18 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-25 19:37:18 [ERROR] nvcplui.exe not found
+2026-05-25 19:37:18 [ERROR] Mode performance NVIDIA : contrôle panneau introuvable
+2026-06-01 20:36:52 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-06-01 20:36:52 [INFO] Début action mode performance aperçu
+2026-06-01 20:36:53 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-06-01 20:36:53 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:36:53 [INFO] Panneau NVIDIA ouvert
+2026-06-01 20:36:54 [INFO] CLICK mouse at 151,259 name=Régler les paramètres d'image avec Aperçu
+2026-06-01 20:36:55 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-06-01 20:36:55 [INFO] Radio préférence performance trouvée oui
+2026-06-01 20:36:55 [INFO] Radio préférence performance sélectionnée
+2026-06-01 20:36:56 [INFO] Slider trouvé oui
+2026-06-01 20:36:56 [INFO] Valeur slider avant : 0 (min=0 max=2)
+2026-06-01 20:36:56 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-06-01 20:36:56 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-06-01 20:36:56 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-06-01 20:36:57 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-06-01 20:36:57 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-06-01 20:36:58 [INFO] APPLY clicked=True
+2026-06-01 20:36:58 [INFO] Appliquer cliqué
+2026-06-01 20:36:58 [INFO] Action terminée

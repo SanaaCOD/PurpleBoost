@@ -1,0 +1,3 @@
+﻿[2026-05-24 12:05:47] [DEVICE] Scan started
+[2026-05-24 12:05:48] [DEVICE] Found controller: name=Contrôleur de jeu HID vid=054C pid=0CE6 instanceId=HID\VID_054C&PID_0CE6&MI_03\7&519DE54&0&0000
+[2026-05-24 12:05:48] [DEVICE] Wrote 1 device(s) to C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\controller-overclocker-detect.json

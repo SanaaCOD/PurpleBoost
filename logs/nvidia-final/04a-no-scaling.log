@@ -1,0 +1,167 @@
+2026-05-22 16:33:15 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 16:33:15 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 16:33:15 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 16:33:16 [INFO] PAGE=desktop size and position
+2026-05-22 16:33:16 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 16:33:17 [INFO] TARGET=no scaling radio
+2026-05-22 16:33:18 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 16:33:18 [INFO] RADIO selected=False
+2026-05-22 16:33:18 [WARN] APPLY button not found
+2026-05-22 16:33:18 [WARN] APPLY button not clicked
+2026-05-22 16:35:59 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 16:35:59 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 16:35:59 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 16:36:00 [INFO] PAGE=desktop size and position
+2026-05-22 16:36:00 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 16:36:01 [INFO] TARGET=no scaling radio
+2026-05-22 16:36:02 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 16:36:02 [INFO] RADIO selected=False
+2026-05-22 16:36:03 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 16:36:03 [INFO] APPLY clicked=True
+2026-05-22 16:36:05 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 19:37:09 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 19:37:09 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 19:37:09 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:37:10 [INFO] PAGE=desktop size and position
+2026-05-22 19:37:10 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 19:37:11 [INFO] TARGET=no scaling radio
+2026-05-22 19:37:12 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 19:37:13 [INFO] RADIO selected=False
+2026-05-22 19:37:13 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 19:37:13 [INFO] APPLY clicked=True
+2026-05-22 19:37:15 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 20:10:55 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 20:10:55 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:10:56 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:56 [INFO] PAGE=desktop size and position
+2026-05-22 20:10:56 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 20:10:58 [INFO] TARGET=no scaling radio
+2026-05-22 20:10:58 [ERROR] Bouton « Pas de mise à l'échelle » introuvable
+2026-05-22 20:11:49 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 20:11:49 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:11:49 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:11:50 [INFO] PAGE=desktop size and position
+2026-05-22 20:11:50 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 20:11:51 [INFO] TARGET=no scaling radio
+2026-05-22 20:11:52 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 20:11:52 [INFO] RADIO selected=False
+2026-05-22 20:11:52 [WARN] APPLY button not found
+2026-05-22 20:11:52 [WARN] APPLY button not clicked
+2026-05-22 20:20:44 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 20:20:44 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:20:44 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:20:45 [INFO] PAGE=desktop size and position
+2026-05-22 20:20:45 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 20:20:46 [INFO] TARGET=no scaling radio
+2026-05-22 20:20:47 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 20:20:47 [INFO] RADIO selected=False
+2026-05-22 20:20:48 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:20:48 [INFO] APPLY clicked=True
+2026-05-22 20:20:50 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 20:31:19 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 20:31:19 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:31:19 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:31:20 [INFO] PAGE=desktop size and position
+2026-05-22 20:31:20 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 20:31:21 [INFO] TARGET=no scaling radio
+2026-05-22 20:31:21 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 20:31:22 [INFO] RADIO selected=False
+2026-05-22 20:31:22 [WARN] APPLY button not found
+2026-05-22 20:31:22 [WARN] APPLY button not clicked
+2026-05-22 20:32:29 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 20:32:29 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:32:30 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:32:30 [INFO] PAGE=desktop size and position
+2026-05-22 20:32:30 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 20:32:32 [INFO] TARGET=no scaling radio
+2026-05-22 20:32:32 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 20:32:33 [INFO] RADIO selected=False
+2026-05-22 20:32:33 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:32:33 [INFO] APPLY clicked=True
+2026-05-22 20:32:35 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 21:00:26 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 21:00:26 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 21:00:26 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:00:27 [INFO] PAGE=desktop size and position
+2026-05-22 21:00:27 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 21:00:28 [INFO] TARGET=no scaling radio
+2026-05-22 21:00:29 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 21:00:29 [INFO] RADIO selected=False
+2026-05-22 21:00:29 [WARN] APPLY button not found
+2026-05-22 21:00:29 [WARN] APPLY button not clicked
+2026-05-22 21:06:39 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 21:06:39 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 21:06:39 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:06:40 [INFO] PAGE=desktop size and position
+2026-05-22 21:06:40 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 21:06:41 [INFO] TARGET=no scaling radio
+2026-05-22 21:06:42 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 21:06:42 [INFO] RADIO selected=False
+2026-05-22 21:06:42 [WARN] APPLY button not found
+2026-05-22 21:06:42 [WARN] APPLY button not clicked
+2026-05-22 22:04:38 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 22:04:38 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 22:04:38 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 22:04:39 [INFO] PAGE=desktop size and position
+2026-05-22 22:04:39 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 22:04:40 [INFO] TARGET=no scaling radio
+2026-05-22 22:04:41 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 22:04:41 [INFO] RADIO selected=False
+2026-05-22 22:04:42 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 22:04:42 [INFO] APPLY clicked=True
+2026-05-22 22:04:44 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-23 10:09:43 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-23 10:09:43 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-23 10:09:44 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 10:09:44 [INFO] PAGE=desktop size and position
+2026-05-23 10:09:44 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-23 10:09:46 [INFO] TARGET=no scaling radio
+2026-05-23 10:09:46 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-23 10:09:47 [INFO] RADIO selected=False
+2026-05-23 10:09:47 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-23 10:09:47 [INFO] APPLY clicked=True
+2026-05-23 10:09:49 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-23 19:07:50 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-23 19:07:50 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-23 19:07:51 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 19:07:51 [INFO] PAGE=desktop size and position
+2026-05-23 19:07:51 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-23 19:07:53 [INFO] TARGET=no scaling radio
+2026-05-23 19:07:53 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-23 19:07:54 [INFO] RADIO selected=False
+2026-05-23 19:07:54 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-23 19:07:54 [INFO] APPLY clicked=True
+2026-05-23 19:07:56 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-24 11:30:14 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-24 11:30:14 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-24 11:30:15 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-24 11:30:15 [INFO] PAGE=desktop size and position
+2026-05-24 11:30:15 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-24 11:30:17 [INFO] TARGET=no scaling radio
+2026-05-24 11:30:17 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-24 11:30:18 [INFO] RADIO selected=False
+2026-05-24 11:30:18 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-24 11:30:18 [INFO] APPLY clicked=True
+2026-05-24 11:30:20 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-25 19:35:50 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-25 19:35:50 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-25 19:35:51 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-25 19:35:51 [INFO] PAGE=desktop size and position
+2026-05-25 19:35:51 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-25 19:35:52 [INFO] TARGET=no scaling radio
+2026-05-25 19:35:53 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-25 19:35:54 [INFO] RADIO selected=False
+2026-05-25 19:35:54 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-25 19:35:54 [INFO] APPLY clicked=True
+2026-05-25 19:35:56 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-06-01 20:36:34 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-06-01 20:36:35 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-06-01 20:36:35 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:36:35 [INFO] PAGE=desktop size and position
+2026-06-01 20:36:36 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-06-01 20:36:37 [INFO] TARGET=no scaling radio
+2026-06-01 20:36:37 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-06-01 20:36:38 [INFO] RADIO selected=False
+2026-06-01 20:36:38 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-06-01 20:36:39 [INFO] APPLY clicked=True
+2026-06-01 20:36:40 [INFO] no-scaling: LEFT puis ENTER après Appliquer

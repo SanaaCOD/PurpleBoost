@@ -1,0 +1,152 @@
+[08:26:47] === Début nettoyage GPU automatique ===
+[08:26:47] SafeRebootGuard : actif
+[08:26:47] GPU détecté : NVIDIA GeForce RTX 4070 SUPER
+[08:26:47] Exécution : cmd /c taskkill /IM "NVIDIA App.exe" /F >nul 2>&1
+[08:26:47] Code retour : 128
+[08:26:47] Exécution : cmd /c taskkill /IM "NVIDIA Share.exe" /F >nul 2>&1
+[08:26:47] Code retour : 128
+[08:26:47] Exécution : cmd /c taskkill /IM "NVIDIA Web Helper.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "nvcontainer.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "NVIDIA Overlay.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "RadeonSoftware.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "AMDRSServ.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "amdow.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "ArcControl.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "igfxEM.exe" /F >nul 2>&1
+[08:26:48] Code retour : 128
+[08:26:48] Exécution : cmd /c taskkill /IM "igfxCUIService.exe" /F >nul 2>&1
+[08:26:49] Code retour : 128
+[08:26:49] Exécution : cmd /c taskkill /IM "MSIAfterburner.exe" /F >nul 2>&1
+[08:26:49] Code retour : 0
+[08:26:49] Exécution : cmd /c taskkill /IM "RTSS.exe" /F >nul 2>&1
+[08:26:49] Code retour : 128
+[08:26:49] Chemin DDU : C:\Users\Sanaa\AppData\Local\Unreal\Tools\DDU\DDU v18.0.8.9\Display Driver Uninstaller.exe
+[08:26:49] Exécution : cmd /c ""C:\Users\Sanaa\AppData\Local\Unreal\Tools\DDU\DDU v18.0.8.9\Display Driver Uninstaller.exe" /?"
+[16:53:17] === Début nettoyage GPU automatique ===
+[16:53:17] SafeRebootGuard : actif
+[16:53:17] GPU détecté : NVIDIA GeForce RTX 4070 SUPER
+[16:53:17] Exécution : cmd /c taskkill /IM "NVIDIA App.exe" /F >nul 2>&1
+[16:53:18] Code retour : 128
+[16:53:18] Exécution : cmd /c taskkill /IM "NVIDIA Share.exe" /F >nul 2>&1
+[16:53:18] Code retour : 128
+[16:53:18] Exécution : cmd /c taskkill /IM "NVIDIA Web Helper.exe" /F >nul 2>&1
+[16:53:18] Code retour : 128
+[16:53:18] Exécution : cmd /c taskkill /IM "nvcontainer.exe" /F >nul 2>&1
+[16:53:18] Code retour : 128
+[16:53:18] Exécution : cmd /c taskkill /IM "NVIDIA Overlay.exe" /F >nul 2>&1
+[16:53:18] Code retour : 128
+[16:53:19] Exécution : cmd /c taskkill /IM "RadeonSoftware.exe" /F >nul 2>&1
+[16:53:19] Code retour : 128
+[16:53:19] Exécution : cmd /c taskkill /IM "AMDRSServ.exe" /F >nul 2>&1
+[16:53:19] Code retour : 128
+[16:53:19] Exécution : cmd /c taskkill /IM "amdow.exe" /F >nul 2>&1
+[16:53:20] Code retour : 128
+[16:53:20] Exécution : cmd /c taskkill /IM "ArcControl.exe" /F >nul 2>&1
+[16:53:20] Code retour : 128
+[16:53:20] Exécution : cmd /c taskkill /IM "igfxEM.exe" /F >nul 2>&1
+[16:53:20] Code retour : 128
+[16:53:20] Exécution : cmd /c taskkill /IM "igfxCUIService.exe" /F >nul 2>&1
+[16:53:20] Code retour : 128
+[16:53:20] Exécution : cmd /c taskkill /IM "MSIAfterburner.exe" /F >nul 2>&1
+[16:53:20] Code retour : 0
+[16:53:20] Exécution : cmd /c taskkill /IM "RTSS.exe" /F >nul 2>&1
+[16:53:21] Code retour : 128
+[16:53:21] Chemin DDU : C:\Users\Sanaa\AppData\Local\Unreal\Tools\DDU\DDU v18.0.8.9\Display Driver Uninstaller.exe
+[16:53:21] Exécution : cmd /c ""C:\Users\Sanaa\AppData\Local\Unreal\Tools\DDU\DDU v18.0.8.9\Display Driver Uninstaller.exe" /?"
+[18:13:35] Chemin Unreal.hta=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Unreal.hta
+[18:13:35] Directory.GetCurrentDirectory()=C:\Windows\System32
+[18:13:35] Dossiers DDU testés (15) : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\ddu | C:\Windows\System32\tools\DDU | C:\Windows\System32\tool\DDU | C:\Windows\System32\tools\ddu | C:\Windows\System32\tool\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tools\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tool\ddu | C:\Windows\tools\DDU | C:\Windows\tool\DDU | C:\Windows\tools\ddu | C:\Windows\tool\ddu
+[18:13:35] Fichiers .exe trouvés : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[18:13:35] Raccourcis .lnk trouvés : (aucun)
+[18:13:35] CHEMIN_DDU_FINAL=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:21:56] APP_BASE_DIR (persisté ProgramData)=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+[09:21:59] APP_BASE_DIR (persisté ProgramData)=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+[09:22:02] === Diagnostic recherche DDU ===
+[09:22:02] AppContext.BaseDirectory (équiv.)=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+[09:22:02] Chemin réel exécutable lanceur=(non trouvé)
+[09:22:02] Chemin Unreal.hta=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Unreal.hta
+[09:22:02] Directory.GetCurrentDirectory()=C:\Windows\System32
+[09:22:02] Dossiers DDU testés (15) : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\ddu | C:\Windows\System32\tools\DDU | C:\Windows\System32\tool\DDU | C:\Windows\System32\tools\ddu | C:\Windows\System32\tool\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tools\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tool\ddu | C:\Windows\tools\DDU | C:\Windows\tool\DDU | C:\Windows\tools\ddu | C:\Windows\tool\ddu
+[09:22:02] Fichiers .exe trouvés : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:02] Raccourcis .lnk trouvés : (aucun)
+[09:22:03] CHEMIN_DDU_FINAL=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:09] === Diagnostic recherche DDU ===
+[09:22:09] AppContext.BaseDirectory (équiv.)=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+[09:22:10] Chemin réel exécutable lanceur=(non trouvé)
+[09:22:10] Chemin Unreal.hta=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Unreal.hta
+[09:22:10] Directory.GetCurrentDirectory()=C:\Windows\System32
+[09:22:10] Dossiers DDU testés (15) : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\ddu | C:\Windows\System32\tools\DDU | C:\Windows\System32\tool\DDU | C:\Windows\System32\tools\ddu | C:\Windows\System32\tool\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tools\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tool\ddu | C:\Windows\tools\DDU | C:\Windows\tool\DDU | C:\Windows\tools\ddu | C:\Windows\tool\ddu
+[09:22:10] Fichiers .exe trouvés : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:10] Raccourcis .lnk trouvés : (aucun)
+[09:22:10] CHEMIN_DDU_FINAL=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:12] Tentative point de restauration système…
+[09:22:12] Exécution : powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\ProgramData\Unreal\Logs\ddu-restore-point.ps1"
+[09:22:17] Code retour : 0
+[09:22:17] Point de restauration : code 0
+[09:22:17] === Début nettoyage DDU NVIDIA (silencieux) ===
+[09:22:17] HEURE_DEBUT=2026-05-17T07:22:17.563Z
+[09:22:17] ARGUMENTS=-silent -logging -nosafemodemsg -cleannvidia
+[09:22:17] SafeRebootGuard : actif
+[09:22:18] GPU matériel : NVIDIA GeForce RTX 4070 SUPER
+[09:22:18] === Diagnostic recherche DDU ===
+[09:22:18] AppContext.BaseDirectory (équiv.)=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+[09:22:18] Chemin réel exécutable lanceur=(non trouvé)
+[09:22:18] Chemin Unreal.hta=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Unreal.hta
+[09:22:18] Directory.GetCurrentDirectory()=C:\Windows\System32
+[09:22:18] Dossiers DDU testés (15) : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tool\ddu | C:\Windows\System32\tools\DDU | C:\Windows\System32\tool\DDU | C:\Windows\System32\tools\ddu | C:\Windows\System32\tool\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tools\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tool\DDU | C:\Users\Sanaa\.cursor\projects\empty-window\tools\ddu | C:\Users\Sanaa\.cursor\projects\empty-window\tool\ddu | C:\Windows\tools\DDU | C:\Windows\tool\DDU | C:\Windows\tools\ddu | C:\Windows\tool\ddu
+[09:22:18] Fichiers .exe trouvés : C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe | C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:19] Raccourcis .lnk trouvés : (aucun)
+[09:22:19] CHEMIN_DDU_FINAL=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:19] Exécution : cmd /c taskkill /IM "NVIDIA App.exe" /F >nul 2>&1
+[09:22:35] Code retour : 128
+[09:22:35] Exécution : cmd /c taskkill /IM "NVIDIA Share.exe" /F >nul 2>&1
+[09:22:35] Code retour : 128
+[09:22:35] Exécution : cmd /c taskkill /IM "NVIDIA Web Helper.exe" /F >nul 2>&1
+[09:22:36] Code retour : 128
+[09:22:36] Exécution : cmd /c taskkill /IM "nvcontainer.exe" /F >nul 2>&1
+[09:22:36] Code retour : 128
+[09:22:36] Exécution : cmd /c taskkill /IM "NVIDIA Overlay.exe" /F >nul 2>&1
+[09:22:36] Code retour : 128
+[09:22:36] Exécution : cmd /c taskkill /IM "nvsphelper64.exe" /F >nul 2>&1
+[09:22:37] Code retour : 128
+[09:22:37] Exécution : cmd /c taskkill /IM "NVIDIA Control Panel.exe" /F >nul 2>&1
+[09:22:37] Code retour : 128
+[09:22:37] Exécution : cmd /c taskkill /IM "NVIDIA GeForce Experience.exe" /F >nul 2>&1
+[09:22:37] Code retour : 128
+[09:22:37] Exécution : cmd /c taskkill /IM "GeForceExperience.exe" /F >nul 2>&1
+[09:22:38] Code retour : 128
+[09:22:38] Exécution : cmd /c taskkill /IM "NVIDIA Notification.exe" /F >nul 2>&1
+[09:22:38] Code retour : 128
+[09:22:41] --- Validation Display (avant DDU) ---
+[09:22:41] Pilotes Display (Win32_PnPSignedDriver PNPClass=Display) : (aucun pilote Display signé)
+[09:22:41] Provider Display NVIDIA actif=non
+[09:22:41] Provider Display Microsoft=non
+[09:22:41] Microsoft Basic Display Adapter=non
+[09:22:41] nvlddmkm actif=oui (Running / Manual)
+[09:22:41] CHEMIN_DDU_UTILISE=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU\Display Driver Uninstaller.exe
+[09:22:41] ARGUMENTS_DDU=-silent -logging -nosafemodemsg -cleannvidia
+[09:22:42] WORKING_DIRECTORY=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\DDU
+[09:22:42] Exécution : powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\ProgramData\Unreal\Logs\ddu-silent-nvidia-run.ps1"
+[09:23:27] Code retour : 0
+[09:23:27] HEURE_FIN=2026-05-17T07:23:27.348Z
+[09:23:27] EXIT_CODE=0
+[09:23:27] DDU_LANCE=oui | DDU_TERMINE=oui
+[09:23:27] DDU terminé — Code 0 (GUI=false)
+[09:23:28] --- Validation Display (après DDU) ---
+[09:23:28] Pilotes Display (Win32_PnPSignedDriver PNPClass=Display) : (aucun pilote Display signé)
+[09:23:28] Provider Display NVIDIA actif=non
+[09:23:28] Provider Display Microsoft=non
+[09:23:28] Microsoft Basic Display Adapter=non
+[09:23:28] nvlddmkm actif=oui (Running / Manual)
+[09:23:29] PILOTE_DISPLAY_NVIDIA_ACTIF=non
+[09:23:29] RESULTAT_FINAL=pilote Display NVIDIA retiré
+[09:23:29] SUCCES=succès confirmé (pilote Display NVIDIA inactif)
+[09:23:29] SafeRebootGuard : désactivé
+[09:23:29] === Fin nettoyage DDU NVIDIA ===

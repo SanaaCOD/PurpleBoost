@@ -1,0 +1,85 @@
+﻿2026-05-20 18:23:06 No Scaling UI fallback: starting
+2026-05-20 18:23:06 No scaling option found (display nav): no
+2026-05-20 18:23:06 No scaling applied: Failed
+2026-05-20 18:23:07 Inverse Telecine OFF: starting
+2026-05-20 18:23:09 Video image settings page found: no
+2026-05-20 18:23:10 Inverse Telecine OFF failed: nav_page
+2026-05-20 18:23:32 No Scaling UI fallback: starting
+2026-05-20 18:23:33 No scaling option found (display nav): yes
+2026-05-20 18:23:34 No scaling option found (page nav): no
+2026-05-20 18:23:34 No scaling applied: Failed
+2026-05-20 18:24:09 Inverse Telecine OFF: starting
+2026-05-20 18:24:11 Video image settings page found: no
+2026-05-20 18:24:11 Inverse Telecine OFF failed: nav_page
+2026-05-20 18:27:11 Preview Performance mode: starting
+2026-05-20 18:27:11 ACTION=apply_preview_performance_advanced3d
+2026-05-20 18:27:11 TIMEOUT_SECONDS=120
+2026-05-20 18:27:11 Window found: Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:27:11 NVIDIA Control Panel opened
+2026-05-20 18:27:11 WINDOW_TITLE=Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:27:12 LANGUAGE_DETECTED=fr
+2026-05-20 18:27:14 Adjust image settings with preview page found: yes
+2026-05-20 18:27:14 PREVIEW_PAGE found name=   “Adjust image settings with preview”
+2026-05-20 18:27:14 WARN=Preview page invoke/selection failed, continuing
+2026-05-20 18:27:16 PREFERENCE_RADIO found name=Nvidia décrit bien cette page : l’option “Use my preference emphasizing” active le curseur Performance/Quality, et l’option “Use the advanced 3D image settings” renvoie ensuite vers les réglages 3D avancés. Le mode Performance correspond au meilleur framerate possible côté curseur. 
+2026-05-20 18:27:16 Use my preference emphasizing selected: Failed
+2026-05-20 18:27:16 RESULT ok=False verified=False exit=1 reason=preference_radio_select_failed message=SÃ©lection radio prÃ©fÃ©rence impossible
+2026-05-20 18:27:37 Preview Performance mode: starting
+2026-05-20 18:27:37 ACTION=apply_preview_performance_advanced3d
+2026-05-20 18:27:37 TIMEOUT_SECONDS=120
+2026-05-20 18:27:37 Window found: Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:27:37 NVIDIA Control Panel opened
+2026-05-20 18:27:37 WINDOW_TITLE=Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:27:38 LANGUAGE_DETECTED=fr
+2026-05-20 18:27:39 Adjust image settings with preview page found: yes
+2026-05-20 18:27:39 PREVIEW_PAGE found name=   “Adjust image settings with preview”
+2026-05-20 18:27:39 WARN=Preview page invoke/selection failed, continuing
+2026-05-20 18:27:42 PREFERENCE_RADIO found name=Nvidia décrit bien cette page : l’option “Use my preference emphasizing” active le curseur Performance/Quality, et l’option “Use the advanced 3D image settings” renvoie ensuite vers les réglages 3D avancés. Le mode Performance correspond au meilleur framerate possible côté curseur. 
+2026-05-20 18:27:42 Use my preference emphasizing selected: Failed
+2026-05-20 18:27:42 RESULT ok=False verified=False exit=1 reason=preference_radio_select_failed message=SÃ©lection radio prÃ©fÃ©rence impossible
+2026-05-20 18:27:55 Preview Performance mode: starting
+2026-05-20 18:27:55 ACTION=apply_preview_performance_advanced3d
+2026-05-20 18:27:55 TIMEOUT_SECONDS=120
+2026-05-20 18:27:55 Window found: Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:27:55 NVIDIA Control Panel opened
+2026-05-20 18:27:55 WINDOW_TITLE=Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:27:56 LANGUAGE_DETECTED=fr
+2026-05-20 18:27:57 Adjust image settings with preview page found: yes
+2026-05-20 18:27:57 PREVIEW_PAGE found name=   “Adjust image settings with preview”
+2026-05-20 18:27:57 WARN=Preview page invoke/selection failed, continuing
+2026-05-20 18:27:59 PREFERENCE_RADIO found name=Nvidia décrit bien cette page : l’option “Use my preference emphasizing” active le curseur Performance/Quality, et l’option “Use the advanced 3D image settings” renvoie ensuite vers les réglages 3D avancés. Le mode Performance correspond au meilleur framerate possible côté curseur. 
+2026-05-20 18:27:59 Use my preference emphasizing selected: Failed
+2026-05-20 18:27:59 RESULT ok=False verified=False exit=1 reason=preference_radio_select_failed message=SÃ©lection radio prÃ©fÃ©rence impossible
+2026-05-20 18:28:15 No Scaling UI fallback: starting
+2026-05-20 18:28:16 No scaling option found (display nav): yes
+2026-05-20 18:28:17 No scaling option found (page nav): no
+2026-05-20 18:28:17 No scaling applied: Failed
+2026-05-20 18:28:18 Inverse Telecine OFF: starting
+2026-05-20 18:28:20 Video image settings page found: no
+2026-05-20 18:28:20 Inverse Telecine OFF failed: nav_page
+2026-05-20 18:28:22 Preview Performance mode: starting
+2026-05-20 18:28:22 ACTION=apply_preview_performance_advanced3d
+2026-05-20 18:28:22 TIMEOUT_SECONDS=120
+2026-05-20 18:28:22 Window found: Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:28:22 NVIDIA Control Panel opened
+2026-05-20 18:28:22 WINDOW_TITLE=Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:28:23 LANGUAGE_DETECTED=fr
+2026-05-20 18:28:24 Adjust image settings with preview page found: yes
+2026-05-20 18:28:24 PREVIEW_PAGE found name=   “Adjust image settings with preview”
+2026-05-20 18:28:24 WARN=Preview page invoke/selection failed, continuing
+2026-05-20 18:28:26 PREFERENCE_RADIO found name=Nvidia décrit bien cette page : l’option “Use my preference emphasizing” active le curseur Performance/Quality, et l’option “Use the advanced 3D image settings” renvoie ensuite vers les réglages 3D avancés. Le mode Performance correspond au meilleur framerate possible côté curseur. 
+2026-05-20 18:28:26 Use my preference emphasizing selected: Failed
+2026-05-20 18:28:26 RESULT ok=False verified=False exit=1 reason=preference_radio_select_failed message=SÃ©lection radio prÃ©fÃ©rence impossible
+2026-05-20 18:28:48 Preview Performance mode: starting
+2026-05-20 18:28:48 ACTION=apply_preview_performance_advanced3d
+2026-05-20 18:28:48 TIMEOUT_SECONDS=120
+2026-05-20 18:28:49 Window found: Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:28:49 NVIDIA Control Panel opened
+2026-05-20 18:28:49 WINDOW_TITLE=Optimisation panneau Nvidia - Google Chrome
+2026-05-20 18:28:49 LANGUAGE_DETECTED=fr
+2026-05-20 18:28:51 Adjust image settings with preview page found: yes
+2026-05-20 18:28:51 PREVIEW_PAGE found name=   “Adjust image settings with preview”
+2026-05-20 18:28:51 WARN=Preview page invoke/selection failed, continuing
+2026-05-20 18:28:53 PREFERENCE_RADIO found name=Nvidia décrit bien cette page : l’option “Use my preference emphasizing” active le curseur Performance/Quality, et l’option “Use the advanced 3D image settings” renvoie ensuite vers les réglages 3D avancés. Le mode Performance correspond au meilleur framerate possible côté curseur. 
+2026-05-20 18:28:53 Use my preference emphasizing selected: Failed
+2026-05-20 18:28:53 RESULT ok=False verified=False exit=1 reason=preference_radio_select_failed message=SÃ©lection radio prÃ©fÃ©rence impossible

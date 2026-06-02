@@ -1,0 +1,4321 @@
+=== HEALTHCHECK 2026-05-20T14:40:53.952Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T14:42:55.140Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T14:44:25.876Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T14:49:58.533Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T14:50:58.129Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T14:53:11.470Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T14:53:58.129Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:05:39.220Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:14:53.176Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:23:25.782Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:27:25.515Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:34:16.713Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:42:40.954Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:45:39.875Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:47:25.472Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:48:27.439Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T15:53:18.360Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:03:25.957Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:08:39.629Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:13:07.675Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:17:17.466Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:17:43.378Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:23:23.080Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:27:27.159Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:47:31.048Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T16:58:06.351Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T17:03:02.251Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T17:04:01.283Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T17:08:35.376Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T17:09:53.675Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T20:47:22.396Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T20:51:00.050Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T20:58:42.644Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:07:09.484Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:11:35.612Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:17:42.977Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:22:27.551Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:27:23.067Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:31:44.813Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:35:21.329Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:37:29.189Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:40:22.845Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:45:41.473Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:48:02.785Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:48:54.401Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:51:03.321Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:52:44.725Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:52:57.707Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:53:23.480Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:53:48.399Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:54:19.063Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:54:59.267Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-20T21:56:00.789Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-21T05:37:37.600Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-21T05:40:18.834Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-21T05:54:29.121Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T04:27:00.289Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T04:33:18.271Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T04:41:22.885Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T04:44:30.490Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T04:50:56.112Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T04:54:34.299Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:02:44.542Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:10:07.797Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:12:11.946Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:15:02.844Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:20:19.044Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:50:20.982Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:53:38.100Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T05:58:02.877Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:00:08.359Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:04:55.585Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:06:56.931Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:10:25.467Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:12:35.208Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:24:28.857Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:31:32.816Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:36:19.490Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:41:01.405Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:43:00.724Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:44:57.828Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T06:58:48.101Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:02:55.725Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:05:23.630Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:07:42.604Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:10:15.345Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:11:24.623Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:13:01.198Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:13:44.917Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:15:16.468Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:15:32.967Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:18:26.630Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:21:25.711Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T07:23:52.941Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T14:32:18.561Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T16:36:09.163Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T17:24:28.000Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T17:36:40.350Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:10:28.680Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:11:22.173Z ===
+DDU module: OK
+=== HEALTHCHECK 2026-05-22T18:11:22.252Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:20:15.190Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:28:12.641Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:28:40.956Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:30:51.412Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:32:01.580Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T18:59:56.839Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:01:32.805Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:06:09.368Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:10:42.315Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:12:06.947Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:14:35.130Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:15:12.503Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:17:13.664Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:20:34.167Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:53:25.512Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T19:56:12.033Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:06:08.472Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:11:27.441Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:19:46.157Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:20:44.255Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:38:36.888Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:39:37.301Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T20:46:53.725Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:06:24.180Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:13:15.758Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:14:43.858Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:17:03.370Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:21:31.895Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:24:57.698Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:29:34.225Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:30:46.459Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:31:11.009Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:36:31.649Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:37:35.557Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:39:43.840Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:39:59.618Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:43:14.960Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:43:37.529Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T21:44:03.373Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-22T22:18:30.588Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T05:44:00.477Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T05:56:53.670Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:04:28.503Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:07:22.827Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:11:12.313Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:21:00.524Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:21:36.267Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:30:42.494Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:32:32.872Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:36:09.336Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:38:24.385Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:49:29.440Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T06:57:14.221Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T07:12:06.391Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T07:21:56.783Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T07:32:52.236Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T07:42:34.412Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T07:49:51.896Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T08:01:14.989Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T08:17:11.567Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T15:31:15.461Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T15:45:20.332Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T15:48:10.322Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T15:58:47.373Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T16:21:49.786Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T16:35:58.507Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T16:38:32.626Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T16:55:16.964Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T16:55:47.181Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T17:02:10.952Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T21:49:45.326Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T22:06:20.271Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T22:18:19.002Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T22:25:31.839Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T22:45:42.778Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T23:02:05.353Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T23:07:49.193Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-23T23:16:45.505Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T06:09:43.131Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T06:17:20.737Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T06:34:20.789Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T07:34:01.704Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:14:51.462Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:25:04.426Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:33:00.480Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:33:37.619Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:36:27.486Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:45:50.685Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T08:57:27.489Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T09:22:55.224Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T09:39:33.643Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T09:46:11.256Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:03:43.132Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:07:22.956Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:08:51.109Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:12:06.420Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:14:55.091Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:24:06.843Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:27:17.504Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:29:33.624Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:31:13.661Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:36:47.959Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:39:23.458Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:48:10.798Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:48:55.534Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T10:59:00.800Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T11:16:47.097Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T11:25:37.309Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T11:29:30.304Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T11:45:52.441Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T11:50:34.040Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T11:56:24.563Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:05:18.752Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:06:32.910Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:09:55.230Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:10:29.330Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:11:17.488Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:26:51.484Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:29:34.819Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:36:08.423Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:42:41.229Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T12:56:22.332Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:01:35.532Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:09:51.406Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:20:33.954Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:26:25.710Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:42:49.252Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:48:32.806Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:50:36.016Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:52:07.690Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T13:58:37.363Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:07:04.362Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:10:48.870Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:24:22.684Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:34:36.345Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:40:11.596Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:44:08.440Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T14:52:25.441Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T15:02:22.752Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T20:22:23.839Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T20:22:47.754Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T20:39:01.575Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T20:55:54.512Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T20:58:04.616Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T21:08:15.685Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T21:15:34.507Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T21:19:27.083Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T21:19:44.733Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T21:22:09.365Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-24T21:32:09.116Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T05:02:39.639Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T05:03:29.001Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T05:31:01.787Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T05:44:47.938Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T05:45:10.266Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe dÃ©tectÃ©)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+RÃ©solution max: OK (helper prÃ©sent)
+FrÃ©quence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau ratÃ© absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T06:07:13.628Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T06:07:45.131Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T06:24:48.987Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T06:42:54.363Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-25T17:35:07.195Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T16:03:27.481Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T16:55:23.400Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T16:56:13.629Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T16:56:20.037Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T17:10:22.286Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T17:11:43.400Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T17:15:33.694Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T17:19:00.571Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T17:19:59.927Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-26T17:26:15.903Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-30T19:10:06.934Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-30T19:16:43.854Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-30T19:17:24.308Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-30T19:21:39.463Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-05-30T19:23:38.796Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-01T18:35:46.469Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T15:32:00.224Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T15:36:00.650Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T15:41:14.288Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T15:43:09.144Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T15:49:50.238Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T15:59:08.208Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:07:29.559Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:08:14.384Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:14:23.290Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:14:41.426Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:20:13.405Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:20:24.766Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:20:46.267Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T16:45:40.814Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:08:11.886Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:19:55.397Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:20:56.451Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:21:20.505Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:22:13.396Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:22:37.289Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:24:30.962Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:26:08.650Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:28:02.941Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:30:47.954Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:39:18.827Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:53:27.951Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T17:55:24.928Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T18:01:20.325Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T18:03:23.578Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T20:57:42.118Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T21:03:24.745Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===
+=== HEALTHCHECK 2026-06-02T21:04:32.706Z ===
+DDU module: OK
+NVCleanInstall module: OK (exe détecté)
+Nvidia Profile Inspector / NIP: OK
+NPI silent import validated
+Résolution max: OK (helper présent)
+Fréquence max: OK
+Nvidia module (Automation V2): OK
+Legacy panneau raté absent: OK
+DDU module detected: yes
+NVCleanInstall module detected: yes
+Nvidia module detected: yes
+Existing automation preserved: yes
+=== END HEALTHCHECK ===

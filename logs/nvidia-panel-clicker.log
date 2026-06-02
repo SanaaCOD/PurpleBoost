@@ -1,0 +1,1168 @@
+2026-05-22 07:50:28 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 07:50:28 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-22 07:50:28 [ERROR] nvcplui.exe not found
+2026-05-22 07:50:28 [ERROR] Panneau NVIDIA introuvable
+2026-05-22 07:50:36 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 07:50:36 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:50:36 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:50:37 [INFO] PAGE=video image settings
+2026-05-22 07:50:37 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 07:50:38 [INFO] TARGET=inverse telecine checkbox
+2026-05-22 07:50:38 [WARN] CHECKBOX not found — forced click skipped
+2026-05-22 07:50:51 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:50:51 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:50:52 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:50:52 [INFO] PAGE=desktop size and position
+2026-05-22 07:50:52 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:50:54 [INFO] TARGET=no scaling radio
+2026-05-22 07:50:54 [INFO] CLICK mouse at 446,502 name=Pas de mise à l'échelle
+2026-05-22 07:50:54 [INFO] RADIO selected=False
+2026-05-22 07:50:54 [WARN] APPLY button not found
+2026-05-22 07:50:54 [WARN] APPLY button not clicked
+2026-05-22 07:51:08 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:51:09 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:51:09 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:51:09 [INFO] PAGE=desktop size and position
+2026-05-22 07:51:10 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:51:11 [INFO] TARGET=no scaling radio
+2026-05-22 07:51:11 [INFO] CLICK mouse at 620,502 name=Pas de mise à l'échelle
+2026-05-22 07:51:12 [INFO] RADIO selected=False
+2026-05-22 07:51:12 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 07:51:12 [INFO] APPLY clicked=True
+2026-05-22 07:53:43 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:53:43 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:53:43 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:53:44 [INFO] PAGE=desktop size and position
+2026-05-22 07:53:44 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:53:45 [INFO] TARGET=no scaling radio
+2026-05-22 07:53:46 [INFO] CLICK mouse at 1142,502 name=Pas de mise à l'échelle
+2026-05-22 07:53:46 [INFO] RADIO selected=False
+2026-05-22 07:53:46 [WARN] APPLY button not found
+2026-05-22 07:53:46 [WARN] APPLY button not clicked
+2026-05-22 07:53:59 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:53:59 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:54:00 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:54:00 [INFO] PAGE=desktop size and position
+2026-05-22 07:54:01 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:54:02 [INFO] TARGET=no scaling radio
+2026-05-22 07:54:02 [INFO] CLICK mouse at 1142,502 name=Pas de mise à l'échelle
+2026-05-22 07:54:03 [INFO] RADIO selected=False
+2026-05-22 07:54:03 [WARN] APPLY button not found
+2026-05-22 07:54:03 [WARN] APPLY button not clicked
+2026-05-22 07:54:08 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:54:09 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:54:09 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:54:09 [INFO] PAGE=desktop size and position
+2026-05-22 07:54:10 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:54:11 [INFO] TARGET=no scaling radio
+2026-05-22 07:54:11 [INFO] CLICK mouse at 1142,502 name=Pas de mise à l'échelle
+2026-05-22 07:54:12 [INFO] RADIO selected=False
+2026-05-22 07:54:12 [WARN] APPLY button not found
+2026-05-22 07:54:12 [WARN] APPLY button not clicked
+2026-05-22 07:58:09 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:58:09 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:58:09 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:58:10 [INFO] PAGE=desktop size and position
+2026-05-22 07:58:10 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:58:11 [INFO] TARGET=no scaling radio
+2026-05-22 07:58:12 [INFO] CLICK mouse at 1142,502 name=Pas de mise à l'échelle
+2026-05-22 07:58:12 [INFO] Pas de mise à l'échelle cliqué
+2026-05-22 07:58:12 [INFO] RADIO selected=False
+2026-05-22 07:58:12 [WARN] APPLY button not found
+2026-05-22 07:58:12 [WARN] Appliquer cliqué=non
+2026-05-22 07:58:32 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 07:58:32 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:58:33 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:58:33 [INFO] PAGE=desktop size and position
+2026-05-22 07:58:33 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 07:58:34 [INFO] TARGET=no scaling radio
+2026-05-22 07:58:35 [INFO] CLICK mouse at 1142,502 name=Pas de mise à l'échelle
+2026-05-22 07:58:35 [INFO] Pas de mise à l'échelle cliqué
+2026-05-22 07:58:35 [INFO] RADIO selected=False
+2026-05-22 07:58:35 [WARN] APPLY button not found
+2026-05-22 07:58:35 [WARN] Appliquer cliqué=non
+2026-05-22 07:58:39 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 07:58:39 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 07:58:39 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 07:58:40 [INFO] PAGE=video image settings
+2026-05-22 07:58:40 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 07:58:41 [INFO] TARGET=inverse telecine checkbox
+2026-05-22 07:58:41 [WARN] CHECKBOX not found — forced click skipped
+2026-05-22 08:00:13 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 08:00:14 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:00:14 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:00:14 [INFO] PAGE=desktop size and position
+2026-05-22 08:00:15 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:00:16 [INFO] TARGET=no scaling radio
+2026-05-22 08:00:16 [INFO] CLICK mouse at 1229,502 name=Pas de mise à l'échelle
+2026-05-22 08:00:17 [INFO] RADIO selected=False
+2026-05-22 08:00:17 [WARN] APPLY button not found
+2026-05-22 08:00:17 [WARN] APPLY button not clicked
+2026-05-22 08:05:03 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 08:05:03 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:05:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:05:04 [INFO] PAGE=desktop size and position
+2026-05-22 08:05:04 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:05:05 [INFO] TARGET=no scaling radio
+2026-05-22 08:05:05 [INFO] CLICK mouse at 446,502 name=Pas de mise à l'échelle
+2026-05-22 08:05:06 [INFO] RADIO selected=False
+2026-05-22 08:05:06 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:05:07 [INFO] APPLY clicked=True
+2026-05-22 08:07:02 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 08:07:03 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:07:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:07:03 [INFO] PAGE=desktop size and position
+2026-05-22 08:07:04 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:07:05 [INFO] TARGET=no scaling radio
+2026-05-22 08:07:05 [INFO] CLICK mouse at 620,502 name=Pas de mise à l'échelle
+2026-05-22 08:07:06 [INFO] RADIO selected=False
+2026-05-22 08:07:06 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:07:06 [INFO] APPLY clicked=True
+2026-05-22 08:07:08 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 08:10:32 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 08:10:32 [INFO] Début action téléciné inversée
+2026-05-22 08:10:32 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:10:33 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:10:33 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:10:33 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:10:34 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:10:35 [WARN] Téléciné inversée introuvable dans le panneau
+2026-05-22 08:10:35 [ERROR] Utiliser la téléciné inversée introuvable
+2026-05-22 08:12:40 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 08:12:40 [INFO] Début action téléciné inversée
+2026-05-22 08:12:40 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:12:40 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:12:41 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:12:41 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:12:42 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:12:42 [INFO] position fenêtre NVIDIA left=-8 top=-8 width=2576 height=1408
+2026-05-22 08:12:43 [INFO] Clic zone contenu rel=1494,591
+2026-05-22 08:12:43 [WARN] Téléciné inversée introuvable dans la zone contenu
+2026-05-22 08:12:43 [ERROR] Utiliser la téléciné inversée introuvable
+2026-05-22 08:24:35 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 08:24:35 [INFO] Début action téléciné inversée
+2026-05-22 08:24:35 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:24:36 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:24:36 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:24:37 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:24:37 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:24:38 [INFO] Page vidéo atteinte
+2026-05-22 08:24:38 [INFO] position fenêtre NVIDIA left=-8 top=-8 width=2576 height=1408
+2026-05-22 08:24:38 [INFO] Bloc Désentrelacement trouvé
+2026-05-22 08:24:38 [WARN] Case « Utiliser téléciné inversé » introuvable (bloc Désentrelacement)
+2026-05-22 08:24:38 [ERROR] Utiliser la téléciné inversé introuvable
+2026-05-22 08:24:45 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 08:24:45 [INFO] Début action téléciné inversée
+2026-05-22 08:24:45 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:24:46 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:24:46 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:24:46 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:24:47 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:24:48 [INFO] Page vidéo atteinte
+2026-05-22 08:24:48 [INFO] position fenêtre NVIDIA left=-8 top=-8 width=2576 height=1408
+2026-05-22 08:24:48 [INFO] Bloc Désentrelacement trouvé
+2026-05-22 08:24:48 [WARN] Case « Utiliser téléciné inversé » introuvable (bloc Désentrelacement)
+2026-05-22 08:24:48 [ERROR] Utiliser la téléciné inversé introuvable
+2026-05-22 08:31:43 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 08:31:43 [INFO] Début action téléciné inversée
+2026-05-22 08:31:43 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:31:44 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:31:44 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:31:45 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:31:45 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:31:46 [INFO] Page vidéo atteinte
+2026-05-22 08:31:46 [INFO] CheckBox trouvées :
+2026-05-22 08:31:46 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 08:31:46 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 08:31:46 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 08:31:46 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 08:31:46 [INFO] État avant : cochée
+2026-05-22 08:31:46 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 08:31:46 [INFO] Action : décochée
+2026-05-22 08:31:47 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:31:48 [INFO] APPLY clicked=True
+2026-05-22 08:31:48 [INFO] Appliquer cliqué
+2026-05-22 08:31:49 [INFO] LEFT + ENTER envoyés
+2026-05-22 08:31:49 [INFO] Action téléciné terminée
+2026-05-22 08:32:05 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 08:32:05 [INFO] Début action téléciné inversée
+2026-05-22 08:32:05 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:32:05 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:32:06 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:32:06 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:32:06 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:32:08 [INFO] Page vidéo atteinte
+2026-05-22 08:32:08 [INFO] CheckBox trouvées :
+2026-05-22 08:32:08 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 08:32:08 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 08:32:08 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 08:32:08 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 08:32:08 [INFO] État avant : cochée
+2026-05-22 08:32:08 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 08:32:08 [INFO] Action : décochée
+2026-05-22 08:32:09 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:32:09 [INFO] APPLY clicked=True
+2026-05-22 08:32:10 [INFO] Appliquer cliqué
+2026-05-22 08:32:11 [INFO] LEFT + ENTER envoyés
+2026-05-22 08:32:11 [INFO] Action téléciné terminée
+2026-05-22 08:36:25 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 08:36:25 [INFO] Début action mode performance aperçu
+2026-05-22 08:36:25 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:36:25 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:36:26 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:36:26 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 08:36:27 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 08:36:27 [INFO] Radio préférence performance trouvée oui
+2026-05-22 08:36:28 [INFO] Radio préférence performance sélectionnée
+2026-05-22 08:36:28 [INFO] Slider trouvé oui
+2026-05-22 08:36:28 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 08:36:28 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 08:36:29 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 08:36:29 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 08:36:29 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 08:36:30 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:36:30 [INFO] APPLY clicked=True
+2026-05-22 08:36:31 [INFO] Appliquer cliqué
+2026-05-22 08:36:31 [INFO] Action terminée
+2026-05-22 08:41:08 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 08:41:08 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 08:41:08 [INFO] Étape 1/3 : mode performance NVIDIA
+2026-05-22 08:41:08 [INFO] Début action mode performance aperçu
+2026-05-22 08:41:08 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:41:09 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:41:09 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:41:10 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 08:41:11 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 08:41:11 [INFO] Radio préférence performance trouvée oui
+2026-05-22 08:41:11 [INFO] Radio préférence performance sélectionnée
+2026-05-22 08:41:12 [INFO] Slider trouvé oui
+2026-05-22 08:41:12 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 08:41:12 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 08:41:12 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 08:41:12 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 08:41:13 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 08:41:14 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:41:14 [INFO] APPLY clicked=True
+2026-05-22 08:41:14 [INFO] Appliquer cliqué
+2026-05-22 08:41:14 [INFO] Action terminée
+2026-05-22 08:41:14 [INFO] Résultat étape 1 : success=True uiStatus=panel_action_sent message=Mode performance NVIDIA : action panneau envoyée
+2026-05-22 08:41:14 [INFO] Pause 1000 ms
+2026-05-22 08:41:15 [INFO] Étape 2/3 : téléciné inversée
+2026-05-22 08:41:15 [INFO] Début action téléciné inversée
+2026-05-22 08:41:15 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:41:16 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:41:16 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:41:16 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:41:17 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:41:18 [INFO] Page vidéo atteinte
+2026-05-22 08:41:26 [INFO] Checkbox téléciné trouvée non
+2026-05-22 08:41:26 [INFO] CheckBox trouvées :
+2026-05-22 08:41:26 [INFO]   (aucune CheckBox dans le panneau)
+2026-05-22 08:41:26 [ERROR] Checkbox téléciné introuvable
+2026-05-22 08:41:26 [INFO] Résultat étape 2 : success=False uiStatus=error message=Checkbox téléciné introuvable
+2026-05-22 08:41:26 [ERROR] Réglages panneau NVIDIA : erreur étape 2 (téléciné inversée) — Checkbox téléciné introuvable
+2026-05-22 08:43:05 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 08:43:05 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 08:43:05 [INFO] Étape 1/3 : pas de mise à l'échelle
+2026-05-22 08:43:05 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:43:06 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:43:06 [INFO] PAGE=desktop size and position
+2026-05-22 08:43:06 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:43:08 [INFO] TARGET=no scaling radio
+2026-05-22 08:43:08 [INFO] CLICK mouse at 1229,502 name=Pas de mise à l'échelle
+2026-05-22 08:43:08 [INFO] RADIO selected=False
+2026-05-22 08:43:08 [WARN] APPLY button not found
+2026-05-22 08:43:08 [WARN] APPLY button not clicked
+2026-05-22 08:43:08 [INFO] Résultat étape 1 : success=True uiStatus=panel_action_sent message=Pas de mise à l'échelle : action panneau envoyée — vérification visuelle requise
+2026-05-22 08:43:08 [INFO] Pause 1000 ms
+2026-05-22 08:43:09 [INFO] Étape 2/3 : mode performance NVIDIA
+2026-05-22 08:43:09 [INFO] Début action mode performance aperçu
+2026-05-22 08:43:09 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:43:10 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:43:10 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:43:11 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 08:43:12 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 08:43:12 [INFO] Radio préférence performance trouvée oui
+2026-05-22 08:43:12 [INFO] Radio préférence performance sélectionnée
+2026-05-22 08:43:13 [INFO] Slider trouvé oui
+2026-05-22 08:43:13 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 08:43:13 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 08:43:13 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 08:43:13 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 08:43:14 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 08:43:14 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:43:15 [INFO] APPLY clicked=True
+2026-05-22 08:43:15 [INFO] Appliquer cliqué
+2026-05-22 08:43:15 [INFO] Action terminée
+2026-05-22 08:43:15 [INFO] Résultat étape 2 : success=True uiStatus=panel_action_sent message=Mode performance NVIDIA : action panneau envoyée
+2026-05-22 08:43:15 [INFO] Pause 1000 ms
+2026-05-22 08:43:16 [INFO] Étape 3/3 : téléciné inversée
+2026-05-22 08:43:16 [INFO] Début action téléciné inversée
+2026-05-22 08:43:16 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:43:17 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:43:17 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:43:17 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:43:18 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:43:19 [INFO] Page vidéo atteinte
+2026-05-22 08:43:27 [INFO] Checkbox téléciné trouvée non
+2026-05-22 08:43:27 [INFO] CheckBox trouvées :
+2026-05-22 08:43:27 [INFO]   (aucune CheckBox dans le panneau)
+2026-05-22 08:43:27 [ERROR] Checkbox téléciné introuvable
+2026-05-22 08:43:27 [INFO] Résultat étape 3 : success=False uiStatus=error message=Checkbox téléciné introuvable
+2026-05-22 08:43:27 [ERROR] Réglages panneau NVIDIA : erreur étape 3 (téléciné inversée) — Checkbox téléciné introuvable
+2026-05-22 08:45:02 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 08:45:02 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 08:45:02 [INFO] Étape 1/3 : pas de mise à l'échelle
+2026-05-22 08:45:02 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:45:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:45:03 [INFO] PAGE=desktop size and position
+2026-05-22 08:45:03 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:45:05 [INFO] TARGET=no scaling radio
+2026-05-22 08:45:05 [INFO] CLICK mouse at 1316,502 name=Pas de mise à l'échelle
+2026-05-22 08:45:06 [INFO] RADIO selected=False
+2026-05-22 08:45:06 [WARN] APPLY button not found
+2026-05-22 08:45:06 [WARN] APPLY button not clicked
+2026-05-22 08:45:06 [INFO] Résultat étape 1 : success=True uiStatus=panel_action_sent message=Pas de mise à l'échelle : action panneau envoyée — vérification visuelle requise
+2026-05-22 08:45:06 [INFO] Pause 4000 ms après pas de mise à l'échelle
+2026-05-22 08:45:10 [INFO] Étape 2/3 : mode performance NVIDIA
+2026-05-22 08:45:10 [INFO] Début action mode performance aperçu
+2026-05-22 08:45:10 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:45:10 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:45:10 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:45:11 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 08:45:12 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 08:45:12 [INFO] Radio préférence performance trouvée oui
+2026-05-22 08:45:12 [INFO] Radio préférence performance sélectionnée
+2026-05-22 08:45:12 [INFO] Slider trouvé oui
+2026-05-22 08:45:12 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 08:45:13 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 08:45:13 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 08:45:13 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 08:45:14 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 08:45:14 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 08:45:15 [INFO] APPLY clicked=True
+2026-05-22 08:45:15 [INFO] Appliquer cliqué
+2026-05-22 08:45:15 [INFO] Action terminée
+2026-05-22 08:45:15 [INFO] Résultat étape 2 : success=True uiStatus=panel_action_sent message=Mode performance NVIDIA : action panneau envoyée
+2026-05-22 08:45:15 [INFO] Pause 1000 ms
+2026-05-22 08:45:16 [INFO] Étape 3/3 : téléciné inversée
+2026-05-22 08:45:16 [INFO] Début action téléciné inversée
+2026-05-22 08:45:16 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:45:17 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:45:17 [INFO] Panneau NVIDIA ouvert
+2026-05-22 08:45:17 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 08:45:18 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 08:45:19 [INFO] Page vidéo atteinte
+2026-05-22 08:45:27 [INFO] Checkbox téléciné trouvée non
+2026-05-22 08:45:27 [INFO] CheckBox trouvées :
+2026-05-22 08:45:27 [INFO]   (aucune CheckBox dans le panneau)
+2026-05-22 08:45:27 [ERROR] Checkbox téléciné introuvable
+2026-05-22 08:45:27 [INFO] Résultat étape 3 : success=False uiStatus=error message=Checkbox téléciné introuvable
+2026-05-22 08:45:27 [ERROR] Réglages panneau NVIDIA : erreur étape 3 (téléciné inversée) — Checkbox téléciné introuvable
+2026-05-22 08:58:53 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 08:58:53 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 08:58:53 [INFO] Début étape 1 : pas de mise à l'échelle
+2026-05-22 08:58:53 [INFO] Fonction individuelle appelée : RunNoScaling (--task no-scaling, même exécutable que bouton individuel)
+2026-05-22 08:58:53 [INFO] Processus enfant : "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker\NvidiaPanelClicker.exe" --json --purpleboost-root "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost" --task no-scaling --result-file "C:\Users\Sanaa\AppData\Local\Temp\nv-panel-no-scaling-0efabb383c284d9c99e7e44cb37ea9cb.json"
+2026-05-22 08:58:53 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 08:58:53 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:58:53 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:58:54 [INFO] PAGE=desktop size and position
+2026-05-22 08:58:54 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:58:55 [INFO] TARGET=no scaling radio
+2026-05-22 08:58:55 [INFO] CLICK mouse at 1403,502 name=Pas de mise à l'échelle
+2026-05-22 08:58:56 [INFO] RADIO selected=False
+2026-05-22 08:58:56 [WARN] APPLY button not found
+2026-05-22 08:58:56 [WARN] APPLY button not clicked
+2026-05-22 08:58:56 [INFO] Pas de mise à l'échelle cliqué : non
+2026-05-22 08:58:56 [INFO] Appliquer cliqué : oui
+2026-05-22 08:58:56 [INFO] LEFT + ENTER envoyé : non
+2026-05-22 08:58:56 [INFO] Étape 1 terminée : non
+2026-05-22 08:58:56 [INFO] Résultat étape 1 : success=True message=Pas de mise à l'échelle : action panneau envoyée — vérification visuelle requise
+2026-05-22 08:58:56 [ERROR] Réglages panneau NVIDIA : erreur étape 1 (pas de mise à l'échelle) — Pas de mise à l'échelle : action panneau envoyée — vérification visuelle requise
+2026-05-22 08:59:06 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 08:59:06 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 08:59:06 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 08:59:07 [INFO] PAGE=desktop size and position
+2026-05-22 08:59:07 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 08:59:08 [INFO] TARGET=no scaling radio
+2026-05-22 08:59:08 [INFO] CLICK mouse at 1403,502 name=Pas de mise à l'échelle
+2026-05-22 08:59:09 [INFO] RADIO selected=False
+2026-05-22 08:59:09 [WARN] APPLY button not found
+2026-05-22 08:59:09 [WARN] APPLY button not clicked
+2026-05-22 09:03:12 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:03:12 [INFO] Début action pas de mise à l'échelle
+2026-05-22 09:03:12 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:03:13 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:03:14 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:03:15 [INFO] Page taille/position bureau atteinte
+2026-05-22 09:03:15 [ERROR] Bouton « Pas de mise à l'échelle » introuvable
+2026-05-22 09:03:25 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:03:25 [INFO] Début action pas de mise à l'échelle
+2026-05-22 09:03:25 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:03:25 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:03:26 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:03:27 [INFO] Page taille/position bureau atteinte
+2026-05-22 09:03:27 [ERROR] Bouton « Pas de mise à l'échelle » introuvable
+2026-05-22 09:05:29 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:05:29 [INFO] Début action pas de mise à l'échelle
+2026-05-22 09:05:29 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:05:29 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:05:30 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:05:31 [INFO] Page taille/position bureau atteinte
+2026-05-22 09:05:31 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:31 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:31 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:31 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:32 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:32 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:32 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:32 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:32 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:32 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:32 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:32 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:33 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:33 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:33 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:33 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:33 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:33 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:34 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:34 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:34 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:34 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:34 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:34 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:34 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:34 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:35 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:35 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:35 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:35 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:35 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:35 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:36 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:36 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:36 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:36 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:36 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:36 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:36 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:36 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:37 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:37 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:37 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:37 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:37 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:37 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:38 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:38 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:38 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:38 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:38 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:38 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:38 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:38 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:39 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:39 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:39 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:39 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:39 [ERROR] Bouton « Pas de mise à l'échelle » introuvable
+2026-05-22 09:05:42 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:05:42 [INFO] Début action pas de mise à l'échelle
+2026-05-22 09:05:42 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:05:42 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:05:43 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:05:44 [INFO] Page taille/position bureau atteinte
+2026-05-22 09:05:44 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:44 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:45 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:45 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:45 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:45 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:45 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:45 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:45 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:45 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:46 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:46 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:46 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:46 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:46 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:46 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:47 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:47 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:47 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:47 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:47 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:47 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:47 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:47 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:48 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:48 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:48 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:48 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:48 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:48 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:49 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:49 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:49 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:49 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:49 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:49 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:49 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:49 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:50 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:50 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:50 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:50 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:50 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:50 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:51 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:51 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:51 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:51 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:51 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:51 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:51 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:51 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:52 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:52 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:52 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:52 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:52 [INFO] Nombre de RadioButton trouvés : 0
+2026-05-22 09:05:52 [INFO] Liste des RadioButton trouvés : (aucun)
+2026-05-22 09:05:53 [ERROR] Bouton « Pas de mise à l'échelle » introuvable
+2026-05-22 09:07:50 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:07:50 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:07:50 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:07:51 [INFO] PAGE=desktop size and position
+2026-05-22 09:07:51 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:07:52 [INFO] TARGET=no scaling radio
+2026-05-22 09:07:53 [INFO] CLICK mouse at 1403,502 name=Pas de mise à l'échelle
+2026-05-22 09:07:53 [INFO] RADIO selected=False
+2026-05-22 09:07:53 [WARN] APPLY button not found
+2026-05-22 09:07:53 [WARN] APPLY button not clicked
+2026-05-22 09:08:28 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:08:28 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:08:29 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:08:29 [INFO] PAGE=desktop size and position
+2026-05-22 09:08:29 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:08:30 [INFO] TARGET=no scaling radio
+2026-05-22 09:08:31 [INFO] CLICK mouse at 1403,502 name=Pas de mise à l'échelle
+2026-05-22 09:08:31 [INFO] RADIO selected=False
+2026-05-22 09:08:31 [WARN] APPLY button not found
+2026-05-22 09:08:31 [WARN] APPLY button not clicked
+2026-05-22 09:10:22 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:10:22 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:10:22 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:10:23 [INFO] PAGE=desktop size and position
+2026-05-22 09:10:23 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:10:24 [INFO] TARGET=no scaling radio
+2026-05-22 09:10:25 [INFO] CLICK mouse at 1403,502 name=Pas de mise à l'échelle
+2026-05-22 09:10:25 [INFO] RADIO selected=False
+2026-05-22 09:10:25 [WARN] APPLY button not found
+2026-05-22 09:10:25 [WARN] APPLY button not clicked
+2026-05-22 09:11:28 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:11:28 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:11:29 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:11:29 [INFO] PAGE=desktop size and position
+2026-05-22 09:11:30 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:11:31 [INFO] TARGET=no scaling radio
+2026-05-22 09:11:31 [INFO] CLICK mouse at 1403,502 name=Pas de mise à l'échelle
+2026-05-22 09:11:32 [INFO] RADIO selected=False
+2026-05-22 09:11:32 [WARN] APPLY button not found
+2026-05-22 09:11:32 [WARN] APPLY button not clicked
+2026-05-22 09:13:07 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:13:07 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:13:07 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:13:08 [INFO] PAGE=desktop size and position
+2026-05-22 09:13:08 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:13:09 [INFO] TARGET=no scaling radio
+2026-05-22 09:13:10 [INFO] CLICK mouse at 376,502 name=Pas de mise à l'échelle
+2026-05-22 09:13:10 [INFO] RADIO selected=False
+2026-05-22 09:13:11 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:13:11 [INFO] APPLY clicked=True
+2026-05-22 09:13:13 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 09:13:51 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:13:51 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:13:52 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:13:52 [INFO] PAGE=desktop size and position
+2026-05-22 09:13:52 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:13:54 [INFO] TARGET=no scaling radio
+2026-05-22 09:13:54 [INFO] CLICK mouse at 353,502 name=Pas de mise à l'échelle (rel rect=328,489,2847x26)
+2026-05-22 09:13:55 [INFO] RADIO selected=False
+2026-05-22 09:13:55 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:13:55 [INFO] APPLY clicked=True
+2026-05-22 09:13:57 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 09:15:23 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 09:15:23 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 09:15:23 [INFO] Étape 1/3 : pas de mise à l'échelle
+2026-05-22 09:15:23 [INFO] Processus enfant : "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker\NvidiaPanelClicker.exe" --json --purpleboost-root "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost" --task no-scaling --result-file "C:\Users\Sanaa\AppData\Local\Temp\nv-panel-no-scaling-156c5154e5dc4997bf06fca0edf6d7bb.json"
+2026-05-22 09:15:23 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:15:23 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-22 09:15:23 [ERROR] nvcplui.exe not found
+2026-05-22 09:15:23 [ERROR] Panneau NVIDIA introuvable
+2026-05-22 09:15:23 [INFO] Pas de mise à l'échelle cliqué : non
+2026-05-22 09:15:23 [INFO] Appliquer cliqué : oui
+2026-05-22 09:15:23 [INFO] LEFT + ENTER envoyé : oui
+2026-05-22 09:15:23 [INFO] Étape 1 terminée : non
+2026-05-22 09:15:23 [INFO] Résultat étape 1 : success=False message=Panneau NVIDIA introuvable
+2026-05-22 09:15:23 [ERROR] Réglages panneau NVIDIA : erreur étape 1 (pas de mise à l'échelle) — Panneau NVIDIA introuvable
+2026-05-22 09:15:40 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 09:15:40 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 09:15:40 [INFO] Étape 1/3 : pas de mise à l'échelle
+2026-05-22 09:15:40 [INFO] Processus enfant : "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker\NvidiaPanelClicker.exe" --json --purpleboost-root "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost" --task no-scaling --result-file "C:\Users\Sanaa\AppData\Local\Temp\nv-panel-no-scaling-93421c05f09d40d2baf03306ec39c97e.json"
+2026-05-22 09:15:40 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:15:40 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-22 09:15:40 [ERROR] nvcplui.exe not found
+2026-05-22 09:15:40 [ERROR] Panneau NVIDIA introuvable
+2026-05-22 09:15:40 [INFO] Pas de mise à l'échelle cliqué : non
+2026-05-22 09:15:40 [INFO] Appliquer cliqué : oui
+2026-05-22 09:15:40 [INFO] LEFT + ENTER envoyé : oui
+2026-05-22 09:15:40 [INFO] Étape 1 terminée : non
+2026-05-22 09:15:40 [INFO] Résultat étape 1 : success=False message=Panneau NVIDIA introuvable
+2026-05-22 09:15:40 [ERROR] Réglages panneau NVIDIA : erreur étape 1 (pas de mise à l'échelle) — Panneau NVIDIA introuvable
+2026-05-22 09:15:48 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 09:15:48 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 09:15:48 [INFO] Étape 1/3 : pas de mise à l'échelle
+2026-05-22 09:15:48 [INFO] Processus enfant : "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker\NvidiaPanelClicker.exe" --json --purpleboost-root "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost" --task no-scaling --result-file "C:\Users\Sanaa\AppData\Local\Temp\nv-panel-no-scaling-049907c38bbe45829bc94b75d8a29304.json"
+2026-05-22 09:15:48 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:15:48 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:15:48 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:15:49 [INFO] PAGE=desktop size and position
+2026-05-22 09:15:49 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:15:50 [INFO] TARGET=no scaling radio
+2026-05-22 09:15:50 [INFO] CLICK mouse at 339,502 name=Pas de mise à l'échelle (rel rect=328,489,237x26)
+2026-05-22 09:15:51 [INFO] RADIO selected=False
+2026-05-22 09:15:51 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:15:52 [INFO] APPLY clicked=True
+2026-05-22 09:15:53 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 09:15:54 [INFO] Pas de mise à l'échelle cliqué : non
+2026-05-22 09:15:54 [INFO] Appliquer cliqué : oui
+2026-05-22 09:15:54 [INFO] LEFT + ENTER envoyé : oui
+2026-05-22 09:15:54 [INFO] Étape 1 terminée : non
+2026-05-22 09:15:54 [INFO] Résultat étape 1 : success=True message=Pas de mise à l'échelle : action panneau envoyée — vérification visuelle requise
+2026-05-22 09:15:54 [ERROR] Réglages panneau NVIDIA : erreur étape 1 (pas de mise à l'échelle) — Pas de mise à l'échelle : action panneau envoyée — vérification visuelle requise
+2026-05-22 09:18:32 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 09:18:32 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 09:18:32 [INFO] Étape 1 : lancement process no-scaling
+2026-05-22 09:18:32 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:18:32 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:18:32 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:18:33 [INFO] PAGE=desktop size and position
+2026-05-22 09:18:33 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:18:34 [INFO] TARGET=no scaling radio
+2026-05-22 09:18:35 [INFO] CLICK mouse at 353,502 name=Pas de mise à l'échelle (rel rect=328,489,933x26)
+2026-05-22 09:18:35 [INFO] RADIO selected=False
+2026-05-22 09:18:36 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:18:36 [INFO] APPLY clicked=True
+2026-05-22 09:18:38 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 09:18:38 [INFO] Étape 1 : process terminé exitCode=0
+2026-05-22 09:18:38 [INFO] Pause 6000 ms
+2026-05-22 09:18:44 [INFO] Étape 2 : lancement process preview-performance
+2026-05-22 09:18:44 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 09:18:44 [INFO] Début action mode performance aperçu
+2026-05-22 09:18:44 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:18:44 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:18:45 [INFO] Panneau NVIDIA ouvert
+2026-05-22 09:18:45 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 09:18:46 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 09:18:46 [INFO] Radio préférence performance trouvée oui
+2026-05-22 09:18:46 [INFO] Radio préférence performance sélectionnée
+2026-05-22 09:18:47 [INFO] Slider trouvé oui
+2026-05-22 09:18:47 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 09:18:47 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 09:18:48 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 09:18:48 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 09:18:48 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 09:18:49 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:18:49 [INFO] APPLY clicked=True
+2026-05-22 09:18:49 [INFO] Appliquer cliqué
+2026-05-22 09:18:49 [INFO] Action terminée
+2026-05-22 09:18:49 [INFO] Étape 2 : process terminé exitCode=0
+2026-05-22 09:18:49 [INFO] Pause 1000 ms
+2026-05-22 09:18:50 [INFO] Étape 3 : lancement process inverse-telecine
+2026-05-22 09:18:50 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 09:18:51 [INFO] Début action téléciné inversée
+2026-05-22 09:18:51 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:18:51 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:18:51 [INFO] Panneau NVIDIA ouvert
+2026-05-22 09:18:52 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 09:18:52 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 09:18:53 [INFO] Page vidéo atteinte
+2026-05-22 09:19:01 [INFO] Checkbox téléciné trouvée non
+2026-05-22 09:19:01 [INFO] CheckBox trouvées :
+2026-05-22 09:19:01 [INFO]   (aucune CheckBox dans le panneau)
+2026-05-22 09:19:01 [ERROR] Checkbox téléciné introuvable
+2026-05-22 09:19:01 [INFO] Étape 3 : process terminé exitCode=1
+2026-05-22 09:19:01 [INFO] Action combinée terminée (exit1=0 exit2=0 exit3=1)
+2026-05-22 09:21:30 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 09:21:30 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 09:21:30 [INFO] Étape 1 : lancement process no-scaling
+2026-05-22 09:21:30 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:21:30 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:21:31 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:21:31 [INFO] PAGE=desktop size and position
+2026-05-22 09:21:32 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:21:33 [INFO] TARGET=no scaling radio
+2026-05-22 09:21:33 [INFO] CLICK mouse at 353,502 name=Pas de mise à l'échelle (rel rect=328,489,1803x26)
+2026-05-22 09:21:34 [INFO] RADIO selected=False
+2026-05-22 09:21:34 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:21:34 [INFO] APPLY clicked=True
+2026-05-22 09:21:36 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 09:21:36 [INFO] Étape 1 : process terminé exitCode=0
+2026-05-22 09:21:36 [INFO] Étape 1 terminée
+2026-05-22 09:21:36 [INFO] Recherche confirmation NVIDIA
+2026-05-22 09:21:44 [INFO] Aucune confirmation NVIDIA détectée
+2026-05-22 09:21:44 [INFO] Confirmation détectée non
+2026-05-22 09:21:45 [INFO] Étape 2 : lancement process preview-performance
+2026-05-22 09:21:45 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 09:21:45 [INFO] Début action mode performance aperçu
+2026-05-22 09:21:45 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:21:45 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:21:46 [INFO] Panneau NVIDIA ouvert
+2026-05-22 09:21:46 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 09:21:47 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 09:21:47 [INFO] Radio préférence performance trouvée oui
+2026-05-22 09:21:47 [INFO] Radio préférence performance sélectionnée
+2026-05-22 09:21:48 [INFO] Slider trouvé oui
+2026-05-22 09:21:48 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 09:21:48 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 09:21:49 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 09:21:49 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 09:21:49 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 09:21:50 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:21:50 [INFO] APPLY clicked=True
+2026-05-22 09:21:50 [INFO] Appliquer cliqué
+2026-05-22 09:21:50 [INFO] Action terminée
+2026-05-22 09:21:50 [INFO] Étape 2 : process terminé exitCode=0
+2026-05-22 09:21:50 [INFO] Recherche confirmation NVIDIA
+2026-05-22 09:21:55 [INFO] Confirmation détectée oui
+2026-05-22 09:21:56 [INFO] Confirmation NVIDIA détectée — LEFT + ENTER envoyé
+2026-05-22 09:21:58 [INFO] Étape 3 : lancement process inverse-telecine
+2026-05-22 09:21:58 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 09:21:58 [INFO] Début action téléciné inversée
+2026-05-22 09:21:58 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:21:58 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:21:59 [INFO] Panneau NVIDIA ouvert
+2026-05-22 09:21:59 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 09:21:59 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 09:22:00 [INFO] Page vidéo atteinte
+2026-05-22 09:22:00 [INFO] CheckBox trouvées :
+2026-05-22 09:22:00 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 09:22:00 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 09:22:00 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 09:22:00 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 09:22:01 [INFO] État avant : cochée
+2026-05-22 09:22:01 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 09:22:01 [INFO] Action : décochée
+2026-05-22 09:22:02 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:22:02 [INFO] APPLY clicked=True
+2026-05-22 09:22:02 [INFO] Appliquer cliqué
+2026-05-22 09:22:04 [INFO] LEFT + ENTER envoyés
+2026-05-22 09:22:04 [INFO] Action téléciné terminée
+2026-05-22 09:22:04 [INFO] Étape 3 : process terminé exitCode=0
+2026-05-22 09:22:04 [INFO] Recherche confirmation NVIDIA
+2026-05-22 09:22:12 [INFO] Aucune confirmation NVIDIA détectée
+2026-05-22 09:22:12 [INFO] Confirmation détectée non
+2026-05-22 09:22:12 [INFO] Action combinée terminée (exit1=0 exit2=0 exit3=0)
+2026-05-22 09:23:57 [INFO] === NvidiaPanelClicker === task=apply-panel-nvidia-settings
+2026-05-22 09:23:57 [INFO] Début action combinée panneau NVIDIA
+2026-05-22 09:23:57 [INFO] Ouverture panneau NVIDIA depuis bouton combiné
+2026-05-22 09:23:57 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:23:57 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:23:58 [INFO] Panneau NVIDIA prêt
+2026-05-22 09:23:58 [INFO] Étape 1/3 : pas de mise à l'échelle
+2026-05-22 09:23:58 [INFO] Étape 1/3 : lancement process no-scaling
+2026-05-22 09:23:58 [INFO] === NvidiaPanelClicker === task=no-scaling
+2026-05-22 09:23:58 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:23:58 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:23:59 [INFO] PAGE=desktop size and position
+2026-05-22 09:23:59 [INFO] CLICK mouse at 139,211 name=Régler la taille et la position du bureau
+2026-05-22 09:24:00 [INFO] TARGET=no scaling radio
+2026-05-22 09:24:01 [INFO] CLICK mouse at 353,502 name=Pas de mise à l'échelle (rel rect=328,489,2847x26)
+2026-05-22 09:24:01 [INFO] RADIO selected=False
+2026-05-22 09:24:02 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:24:02 [INFO] APPLY clicked=True
+2026-05-22 09:24:04 [INFO] no-scaling: LEFT puis ENTER après Appliquer
+2026-05-22 09:24:04 [INFO] Étape 1/3 : process terminé exitCode=0
+2026-05-22 09:24:04 [INFO] Étape 1 terminée
+2026-05-22 09:24:04 [INFO] Recherche confirmation NVIDIA
+2026-05-22 09:24:17 [INFO] Aucune confirmation NVIDIA détectée
+2026-05-22 09:24:17 [INFO] Confirmation détectée non
+2026-05-22 09:24:17 [INFO] Confirmation NVIDIA vérifiée
+2026-05-22 09:24:17 [INFO] Pause 4000 ms après étape 1
+2026-05-22 09:24:21 [INFO] Étape 2/3 : mode performance NVIDIA
+2026-05-22 09:24:21 [INFO] Étape 2/3 : lancement process preview-performance
+2026-05-22 09:24:21 [INFO] === NvidiaPanelClicker === task=preview-performance
+2026-05-22 09:24:21 [INFO] Début action mode performance aperçu
+2026-05-22 09:24:21 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:24:22 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:24:22 [INFO] Panneau NVIDIA ouvert
+2026-05-22 09:24:22 [INFO] CLICK mouse at 151,275 name=Régler les paramètres d'image avec Aperçu
+2026-05-22 09:24:23 [INFO] Page « Régler les paramètres d'image avec aperçu » atteinte
+2026-05-22 09:24:23 [INFO] Radio préférence performance trouvée oui
+2026-05-22 09:24:24 [INFO] Radio préférence performance sélectionnée
+2026-05-22 09:24:24 [INFO] Slider trouvé oui
+2026-05-22 09:24:24 [INFO] Valeur slider avant : 1 (min=0 max=2)
+2026-05-22 09:24:24 [INFO] Slider RangeValue → Performance (minimum)=0
+2026-05-22 09:24:25 [INFO] Valeur slider après : 0 (min=0 max=2)
+2026-05-22 09:24:25 [INFO] Radio paramètres 3D avancés trouvée oui
+2026-05-22 09:24:26 [INFO] Radio paramètres 3D avancés sélectionnée
+2026-05-22 09:24:26 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:24:26 [INFO] APPLY clicked=True
+2026-05-22 09:24:27 [INFO] Appliquer cliqué
+2026-05-22 09:24:27 [INFO] Action terminée
+2026-05-22 09:24:27 [INFO] Étape 2/3 : process terminé exitCode=0
+2026-05-22 09:24:27 [INFO] Recherche confirmation NVIDIA
+2026-05-22 09:24:32 [INFO] Confirmation détectée oui
+2026-05-22 09:24:32 [INFO] Confirmation NVIDIA détectée — LEFT + ENTER envoyé
+2026-05-22 09:24:33 [INFO] Confirmation NVIDIA vérifiée
+2026-05-22 09:24:33 [INFO] Pause 1000 ms
+2026-05-22 09:24:34 [INFO] Étape 3/3 : téléciné inversée
+2026-05-22 09:24:34 [INFO] Étape 3/3 : lancement process inverse-telecine
+2026-05-22 09:24:34 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 09:24:34 [INFO] Début action téléciné inversée
+2026-05-22 09:24:34 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 09:24:35 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 09:24:35 [INFO] Panneau NVIDIA ouvert
+2026-05-22 09:24:35 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 09:24:36 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 09:24:37 [INFO] Page vidéo atteinte
+2026-05-22 09:24:37 [INFO] CheckBox trouvées :
+2026-05-22 09:24:37 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 09:24:37 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 09:24:37 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 09:24:37 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 09:24:37 [INFO] État avant : cochée
+2026-05-22 09:24:37 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 09:24:37 [INFO] Action : décochée
+2026-05-22 09:24:38 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 09:24:38 [INFO] APPLY clicked=True
+2026-05-22 09:24:39 [INFO] Appliquer cliqué
+2026-05-22 09:24:40 [INFO] LEFT + ENTER envoyés
+2026-05-22 09:24:40 [INFO] Action téléciné terminée
+2026-05-22 09:24:40 [INFO] Étape 3/3 : process terminé exitCode=0
+2026-05-22 09:24:40 [INFO] Recherche confirmation NVIDIA
+2026-05-22 09:24:53 [INFO] Aucune confirmation NVIDIA détectée
+2026-05-22 09:24:53 [INFO] Confirmation détectée non
+2026-05-22 09:24:53 [INFO] Confirmation NVIDIA vérifiée
+2026-05-22 09:24:53 [INFO] Action combinée terminée (exit1=0 exit2=0 exit3=0)
+2026-05-22 19:24:55 [INFO] === NvidiaPanelClicker === task=ensure-panel-open
+2026-05-22 19:24:55 [INFO] Étape panneau NVIDIA : ouverture panneau
+2026-05-22 19:24:55 [INFO] Panneau NVIDIA déjà ouvert : non
+2026-05-22 19:24:55 [INFO] Recherche nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation (scan récursif)
+2026-05-22 19:24:55 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation (scan récursif)
+2026-05-22 19:24:55 [ERROR] Aucun nvcplui.exe trouvé — chemins testés : 5
+2026-05-22 19:24:55 [INFO]   testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO]   testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO]   testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 19:24:55 [INFO]   testé : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-22 19:24:55 [INFO]   testé : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-22 19:24:55 [ERROR] Panneau NVIDIA introuvable — nvcplui.exe non trouvé
+2026-05-22 19:36:45 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 19:36:45 [INFO] OPEN_PANEL start
+2026-05-22 19:36:45 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 19:36:45 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 19:36:47 [INFO] fenêtre trouvée : oui
+2026-05-22 19:36:47 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:36:49 [INFO] OPEN_PANEL success
+2026-05-22 19:37:05 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 19:37:05 [INFO] OPEN_PANEL start
+2026-05-22 19:37:05 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 19:37:05 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 19:37:05 [INFO] fenêtre trouvée : oui
+2026-05-22 19:37:05 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:37:07 [INFO] OPEN_PANEL success
+2026-05-22 20:10:23 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:10:23 [INFO] OPEN_PANEL start
+2026-05-22 20:10:23 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 20:10:23 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 20:10:23 [INFO] fenêtre trouvée : oui
+2026-05-22 20:10:23 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:25 [INFO] OPEN_PANEL success
+2026-05-22 20:10:32 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:10:32 [INFO] OPEN_PANEL start
+2026-05-22 20:10:32 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 20:10:32 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:10:33 [INFO] fenêtre trouvée : oui
+2026-05-22 20:10:33 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:35 [INFO] OPEN_PANEL success
+2026-05-22 20:10:51 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:10:51 [INFO] OPEN_PANEL start
+2026-05-22 20:10:51 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 20:10:51 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 20:10:51 [INFO] fenêtre trouvée : oui
+2026-05-22 20:10:52 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:53 [INFO] OPEN_PANEL success
+2026-05-22 20:11:25 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:11:25 [INFO] OPEN_PANEL start
+2026-05-22 20:11:25 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 20:11:25 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:11:26 [INFO] fenêtre trouvée : oui
+2026-05-22 20:11:27 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:11:28 [INFO] OPEN_PANEL success
+2026-05-22 20:11:45 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:11:45 [INFO] OPEN_PANEL start
+2026-05-22 20:11:45 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 20:11:45 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 20:11:45 [INFO] fenêtre trouvée : oui
+2026-05-22 20:11:45 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:11:47 [INFO] OPEN_PANEL success
+2026-05-22 20:20:20 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:20:20 [INFO] OPEN_PANEL start
+2026-05-22 20:20:20 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 20:20:20 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:20:21 [INFO] fenêtre trouvée : oui
+2026-05-22 20:20:21 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:20:23 [INFO] OPEN_PANEL success
+2026-05-22 20:20:40 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:20:40 [INFO] OPEN_PANEL start
+2026-05-22 20:20:40 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 20:20:40 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 20:20:40 [INFO] fenêtre trouvée : oui
+2026-05-22 20:20:40 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:20:42 [INFO] OPEN_PANEL success
+2026-05-22 20:30:54 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:30:54 [INFO] OPEN_PANEL start
+2026-05-22 20:30:54 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 20:30:54 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:30:56 [INFO] fenêtre trouvée : oui
+2026-05-22 20:30:56 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:30:57 [INFO] OPEN_PANEL success
+2026-05-22 20:31:14 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:31:14 [INFO] OPEN_PANEL start
+2026-05-22 20:31:14 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 20:31:14 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 20:31:14 [INFO] fenêtre trouvée : oui
+2026-05-22 20:31:15 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:31:16 [INFO] OPEN_PANEL success
+2026-05-22 20:32:05 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:32:05 [INFO] OPEN_PANEL start
+2026-05-22 20:32:05 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 20:32:05 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:32:06 [INFO] fenêtre trouvée : oui
+2026-05-22 20:32:07 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:32:08 [INFO] OPEN_PANEL success
+2026-05-22 20:32:25 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:32:25 [INFO] OPEN_PANEL start
+2026-05-22 20:32:25 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 20:32:25 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 20:32:25 [INFO] fenêtre trouvée : oui
+2026-05-22 20:32:25 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:32:27 [INFO] OPEN_PANEL success
+2026-05-22 21:00:02 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:00:02 [INFO] OPEN_PANEL start
+2026-05-22 21:00:02 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 21:00:02 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 21:00:03 [INFO] fenêtre trouvée : oui
+2026-05-22 21:00:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:00:05 [INFO] OPEN_PANEL success
+2026-05-22 21:00:22 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:00:22 [INFO] OPEN_PANEL start
+2026-05-22 21:00:22 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 21:00:22 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 21:00:22 [INFO] fenêtre trouvée : oui
+2026-05-22 21:00:22 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:00:24 [INFO] OPEN_PANEL success
+2026-05-22 21:01:23 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-22 21:01:23 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-22 21:01:23 [INFO] Panneau NVIDIA fermé : oui
+2026-05-22 21:06:15 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:06:15 [INFO] OPEN_PANEL start
+2026-05-22 21:06:15 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 21:06:15 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 21:06:16 [INFO] fenêtre trouvée : oui
+2026-05-22 21:06:16 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:06:18 [INFO] OPEN_PANEL success
+2026-05-22 21:06:35 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:06:35 [INFO] OPEN_PANEL start
+2026-05-22 21:06:35 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 21:06:35 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 21:06:35 [INFO] fenêtre trouvée : oui
+2026-05-22 21:06:35 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:06:37 [INFO] OPEN_PANEL success
+2026-05-22 21:07:37 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-22 21:07:37 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-22 21:07:37 [INFO] Unreal laissé ouvert
+2026-05-22 21:07:38 [INFO] nvcplui.exe fermé non
+2026-05-22 21:07:38 [INFO] Panneau NVIDIA fermé : oui
+2026-05-22 22:04:14 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 22:04:15 [INFO] OPEN_PANEL start
+2026-05-22 22:04:15 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-22 22:04:15 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 22:04:15 [INFO] fenêtre trouvée : oui
+2026-05-22 22:04:15 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-22 22:04:17 [INFO] OPEN_PANEL success
+2026-05-22 22:04:34 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 22:04:34 [INFO] OPEN_PANEL start
+2026-05-22 22:04:34 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-22 22:04:34 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-22 22:04:34 [INFO] fenêtre trouvée : oui
+2026-05-22 22:04:34 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-22 22:04:36 [INFO] OPEN_PANEL success
+2026-05-22 22:05:26 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-22 22:05:26 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-22 22:05:26 [INFO] Unreal laissé ouvert
+2026-05-22 22:05:26 [INFO] nvcplui.exe fermé non
+2026-05-22 22:05:26 [INFO] Panneau NVIDIA fermé : oui
+2026-05-23 08:03:55 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 08:03:55 [INFO] OPEN_PANEL start
+2026-05-23 08:03:55 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-23 08:03:55 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 08:04:04 [INFO] fenêtre trouvée : non
+2026-05-23 08:04:04 [INFO] méthode testée : Méthode 5 — PATH nvcplui.exe
+2026-05-23 08:04:04 [INFO] chemin lancé : nvcplui.exe
+2026-05-23 08:04:04 [WARN] lancement échoué : An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-23 08:04:12 [INFO] fenêtre trouvée : non
+2026-05-23 08:04:12 [ERROR] OPEN_PANEL error
+2026-05-23 08:04:12 [ERROR] Panneau NVIDIA : aucune méthode n'a ouvert la fenêtre
+2026-05-23 08:04:32 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 08:04:32 [INFO] OPEN_PANEL start
+2026-05-23 08:04:32 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-23 08:04:32 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 08:04:40 [INFO] fenêtre trouvée : non
+2026-05-23 08:04:40 [INFO] méthode testée : Méthode 5 — PATH nvcplui.exe
+2026-05-23 08:04:40 [INFO] chemin lancé : nvcplui.exe
+2026-05-23 08:04:40 [WARN] lancement échoué : An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-23 08:04:48 [INFO] fenêtre trouvée : non
+2026-05-23 08:04:48 [ERROR] OPEN_PANEL error
+2026-05-23 08:04:48 [ERROR] Panneau NVIDIA : aucune méthode n'a ouvert la fenêtre
+2026-05-23 08:04:49 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-23 08:04:49 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-23 08:04:53 [INFO] [NVIDIA Control Panel] Aucune licence détectée, continuité normale.
+2026-05-23 08:05:24 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 08:05:24 [INFO] OPEN_PANEL start
+2026-05-23 08:05:24 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-23 08:05:24 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 08:05:32 [INFO] fenêtre trouvée : non
+2026-05-23 08:05:32 [INFO] méthode testée : Méthode 5 — PATH nvcplui.exe
+2026-05-23 08:05:32 [INFO] chemin lancé : nvcplui.exe
+2026-05-23 08:05:32 [WARN] lancement échoué : An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-23 08:05:40 [INFO] fenêtre trouvée : non
+2026-05-23 08:05:40 [ERROR] OPEN_PANEL error
+2026-05-23 08:05:40 [ERROR] Panneau NVIDIA : aucune méthode n'a ouvert la fenêtre
+2026-05-23 08:05:43 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-23 08:05:43 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-23 08:05:43 [INFO] Unreal laissé ouvert
+2026-05-23 08:05:43 [INFO] nvcplui.exe fermé non
+2026-05-23 08:05:43 [INFO] Panneau NVIDIA fermé : oui (déjà absent)
+2026-05-23 10:09:16 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 10:09:16 [INFO] OPEN_PANEL start
+2026-05-23 10:09:16 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-23 10:09:16 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 10:09:16 [INFO] fenêtre trouvée : oui
+2026-05-23 10:09:16 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 10:09:18 [INFO] OPEN_PANEL success
+2026-05-23 10:09:19 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-23 10:09:19 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-23 10:09:20 [INFO] [NVIDIA Control Panel] Licence détectée.
+2026-05-23 10:09:21 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 10:09:21 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-23 10:09:39 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 10:09:39 [INFO] OPEN_PANEL start
+2026-05-23 10:09:39 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-23 10:09:39 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-23 10:09:39 [INFO] fenêtre trouvée : oui
+2026-05-23 10:09:40 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 10:09:41 [INFO] OPEN_PANEL success
+2026-05-23 10:10:46 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-23 10:10:46 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-23 10:10:46 [INFO] Unreal laissé ouvert
+2026-05-23 10:10:47 [INFO] nvcplui.exe fermé non
+2026-05-23 10:10:47 [INFO] Panneau NVIDIA fermé : oui
+2026-05-23 19:07:22 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 19:07:22 [INFO] OPEN_PANEL start
+2026-05-23 19:07:22 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-23 19:07:22 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 19:07:23 [INFO] fenêtre trouvée : oui
+2026-05-23 19:07:23 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 19:07:24 [INFO] OPEN_PANEL success
+2026-05-23 19:07:25 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-23 19:07:25 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-23 19:07:26 [INFO] [NVIDIA Control Panel] Licence détectée.
+2026-05-23 19:07:27 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 19:07:27 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-23 19:07:46 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 19:07:46 [INFO] OPEN_PANEL start
+2026-05-23 19:07:46 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-23 19:07:46 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-23 19:07:46 [INFO] fenêtre trouvée : oui
+2026-05-23 19:07:46 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 19:07:48 [INFO] OPEN_PANEL success
+2026-05-23 19:08:46 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-23 19:08:46 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-23 19:08:46 [INFO] Unreal laissé ouvert
+2026-05-23 19:08:46 [INFO] nvcplui.exe fermé non
+2026-05-23 19:08:46 [INFO] Panneau NVIDIA fermé : oui (déjà absent)
+2026-05-24 11:29:45 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-24 11:29:45 [INFO] OPEN_PANEL start
+2026-05-24 11:29:45 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-24 11:29:45 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-24 11:29:45 [INFO] fenêtre trouvée : oui
+2026-05-24 11:29:45 [INFO] WINDOW rect=-8,-8 1936x1096
+2026-05-24 11:29:47 [INFO] OPEN_PANEL success
+2026-05-24 11:29:48 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-24 11:29:48 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-24 11:29:49 [INFO] [NVIDIA Control Panel] Licence détectée.
+2026-05-24 11:29:49 [INFO] WINDOW rect=-8,-8 1936x1096
+2026-05-24 11:29:50 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-24 11:30:10 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-24 11:30:10 [INFO] OPEN_PANEL start
+2026-05-24 11:30:10 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-24 11:30:10 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-24 11:30:10 [INFO] fenêtre trouvée : oui
+2026-05-24 11:30:11 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-24 11:30:12 [INFO] OPEN_PANEL success
+2026-05-24 11:31:10 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-24 11:31:10 [INFO] Fermeture panneau NVIDIA demandée
+2026-05-24 11:31:10 [INFO] Unreal laissé ouvert
+2026-05-24 11:31:11 [INFO] nvcplui.exe fermé non
+2026-05-24 11:31:11 [INFO] Panneau NVIDIA fermé : oui
+2026-05-25 19:35:22 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-25 19:35:22 [INFO] OPEN_PANEL start
+2026-05-25 19:35:22 [INFO] méthode testée : Méthode 4 — explorer shell AppsFolder
+2026-05-25 19:35:22 [INFO] chemin lancé : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-25 19:35:22 [INFO] fenêtre trouvée : oui
+2026-05-25 19:35:22 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-25 19:35:24 [INFO] OPEN_PANEL success
+2026-05-25 19:35:25 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-25 19:35:25 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-25 19:35:26 [INFO] [NVIDIA Control Panel] Licence détectée.
+2026-05-25 19:35:26 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-25 19:35:26 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-25 19:35:46 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-25 19:35:46 [INFO] OPEN_PANEL start
+2026-05-25 19:35:46 [INFO] méthode testée : fenêtre déjà ouverte
+2026-05-25 19:35:46 [INFO] chemin lancé : (aucun — réutilisation)
+2026-05-25 19:35:46 [INFO] fenêtre trouvée : oui
+2026-05-25 19:35:46 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-25 19:35:48 [INFO] OPEN_PANEL success
+2026-06-01 20:36:05 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-06-01 20:36:05 [INFO] OPEN_PANEL start
+2026-06-01 20:36:05 [INFO] méthode testée : fenêtre déjà ouverte
+2026-06-01 20:36:05 [INFO] chemin lancé : (aucun — réutilisation)
+2026-06-01 20:36:05 [INFO] fenêtre trouvée : oui
+2026-06-01 20:36:05 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:36:07 [INFO] OPEN_PANEL success
+2026-06-01 20:36:08 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-06-01 20:36:08 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-06-01 20:36:12 [INFO] [NVIDIA Control Panel] Aucune licence détectée, continuité normale.
+2026-06-01 20:36:30 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-06-01 20:36:30 [INFO] OPEN_PANEL start
+2026-06-01 20:36:30 [INFO] méthode testée : fenêtre déjà ouverte
+2026-06-01 20:36:30 [INFO] chemin lancé : (aucun — réutilisation)
+2026-06-01 20:36:30 [INFO] fenêtre trouvée : oui
+2026-06-01 20:36:31 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:36:32 [INFO] OPEN_PANEL success
+2026-06-01 20:37:18 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-06-01 20:37:18 [INFO] Fermeture panneau NVIDIA demandée
+2026-06-01 20:37:18 [INFO] Unreal laissé ouvert
+2026-06-01 20:37:18 [INFO] nvcplui.exe fermé non
+2026-06-01 20:37:18 [INFO] Panneau NVIDIA fermé : oui (déjà absent)

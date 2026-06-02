@@ -1,0 +1,28 @@
+2026-05-20 17:37:07 [INFO] === NvidiaAutomationV2 ===
+2026-05-20 17:37:07 [INFO] Args: --apply-digital-vibrance --json --purpleboost-root C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\..\..\PurpleBoost
+2026-05-20 17:37:07 [INFO] Digital Vibrance: ApplyDigitalVibrance80Absolute
+2026-05-20 17:37:07 [INFO] NVAPI DISP_GetGDIPrimaryDisplayId resolved id=0x1E9D8A31
+2026-05-20 17:37:07 [INFO] NVAPI delegates: DVC=True DVCex=True ColorControl=True GDIprimary=True GPUdisplays=True
+2026-05-20 17:37:07 [INFO] NVAPI initialized
+2026-05-20 17:37:07 [INFO] GDI primary displayId: 0x80061086 status=0 (OK)
+2026-05-20 17:37:07 [INFO] displayId=0x80061086 name=- active=True primary=True source=GDI primary
+2026-05-20 17:37:07 [INFO] Primary display: \\.\DISPLAY1
+2026-05-20 17:37:07 [INFO] Windows primary device: \\.\DISPLAY1
+2026-05-20 17:37:07 [INFO] GetDisplayIdByDisplayName(\\.\DISPLAY1) id=0x80061086 status=0 (OK)
+2026-05-20 17:37:07 [INFO] EnumPhysicalGPUs status=0 count=1 (OK)
+2026-05-20 17:37:07 [INFO] NvAPI error message: NVAPI_INCOMPATIBLE_STRUCT_VERSION
+2026-05-20 17:37:07 [INFO] GPU[0] GetConnectedDisplayIds status=-9 (-9) NVAPI_INCOMPATIBLE_STRUCT_VERSION
+2026-05-20 17:37:07 [INFO] GetAssociatedNvidiaDisplayHandle status=0 handle=3724541953
+2026-05-20 17:37:07 [INFO] Enumerated Nvidia displayIds: 0x80061086[primary][active][connected] src=GDI primary
+2026-05-20 17:37:07 [INFO] NvAPI error message: NVAPI_INCOMPATIBLE_STRUCT_VERSION
+2026-05-20 17:37:07 [INFO] GetDVCInfo displayId-as-outputId ver=0x100001 status=-9 (-9) NVAPI_INCOMPATIBLE_STRUCT_VERSION
+2026-05-20 17:37:07 [INFO] GetDVCInfo displayId-as-outputId ver=0x10010 status=0 (OK)
+2026-05-20 17:37:07 [INFO] Current Digital Vibrance before apply: apiLevel=0
+2026-05-20 17:37:07 [INFO] Digital Vibrance target panel percent: 80
+2026-05-20 17:37:07 [INFO] Digital Vibrance raw value sent to NVAPI: 60
+2026-05-20 17:37:07 [INFO] SetDVCLevel status=0 raw=60 (OK)
+2026-05-20 17:37:08 [INFO] GetDVCInfo displayId-as-outputId ver=0x10010 status=0 (OK)
+2026-05-20 17:37:08 [INFO] Digital Vibrance raw readback: 60
+2026-05-20 17:37:08 [INFO] Digital Vibrance expected raw: 60
+2026-05-20 17:37:08 [INFO] Digital Vibrance panel readback (info): 80%
+2026-05-20 17:37:08 [INFO] Digital Vibrance applied: OK (sent=60 readback=60)

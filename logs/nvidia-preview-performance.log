@@ -1,0 +1,57 @@
+﻿2026-05-19 21:16:51 === nvidia preview performance ===
+2026-05-19 21:16:51 ACTION=apply_preview_performance
+2026-05-19 21:16:51 TIMEOUT_SECONDS=15
+2026-05-19 21:16:51 FAIL=nvcplui.exe introuvable
+2026-05-19 21:16:51 RESULT applied=False verified=False state=Unavailable exit=1 reason=nvcplui_not_found
+2026-05-19 21:21:02 === nvidia preview performance ===
+2026-05-19 21:21:02 ACTION=apply_preview_performance
+2026-05-19 21:21:02 TIMEOUT_SECONDS=20
+2026-05-19 21:21:03 METHOD=1 classic nvcplui paths
+2026-05-19 21:21:03 METHOD=1 check path=C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe exists=False
+2026-05-19 21:21:03 METHOD=1 check path=C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe exists=False
+2026-05-19 21:21:03 METHOD=1 Classic nvcplui path not found
+2026-05-19 21:21:03 METHOD=1 recursive search under Program Files\NVIDIA Corporation (depth 8)
+2026-05-19 21:21:03 METHOD=1 skip missing root=C:\Program Files (x86)\NVIDIA Corporation
+2026-05-19 21:21:03 METHOD=1 no nvcplui.exe under NVIDIA Corporation
+2026-05-19 21:21:03 METHOD=2 Searching NVIDIA Control Panel via Get-StartApps
+2026-05-19 21:21:04 METHOD=2 Get-StartApps entry name=NVIDIA Control Panel AppID=NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-19 21:21:04 METHOD=2 Get-StartApps entry name=Virtual IO Control Panel AppID={7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\VB\Voicemeeter\VBVoicemeeterVAIO_ControlPanel.exe
+2026-05-19 21:21:04 METHOD=2 Found StartApp: NVIDIA Control Panel / AppID=NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-19 21:21:04 METHOD=2 selected AppID=NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel name=NVIDIA Control Panel
+2026-05-19 21:21:04 METHOD=2 Launching via shell:AppsFolder
+2026-05-19 21:21:04 METHOD=2 command=explorer.exe "shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel"
+2026-05-19 21:21:04 METHOD=2 launch started
+2026-05-19 21:21:04 LAUNCH_OK method=method2_start_apps detail=NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-19 21:21:04 Waiting for NVIDIA Control Panel window (up to deadline)
+2026-05-19 21:21:05 Window found: Panneau de configuration NVIDIA Panneau de configuration NVIDIA Panneau de configuration NVIDIA
+2026-05-19 21:21:06 WINDOW_TITLE=Panneau de configuration NVIDIA Panneau de configuration NVIDIA Panneau de configuration NVIDIA
+2026-05-19 21:21:06 LANGUAGE_DETECTED=unknown
+2026-05-19 21:21:06 FAIL=Preview page not found
+2026-05-19 21:21:06 RESULT applied=False verified=False state=Unavailable exit=1 reason=preview_page_not_found
+2026-05-19 21:25:53 === nvidia preview performance ===
+2026-05-19 21:25:53 ACTION=apply_preview_performance
+2026-05-19 21:25:53 TIMEOUT_SECONDS=25
+2026-05-19 21:25:53 Trying classic nvcplui.exe path
+2026-05-19 21:25:53 Classic path=C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-19 21:25:53 Classic nvcplui.exe not found
+2026-05-19 21:25:53 Trying NVIDIA Control Panel AppID
+2026-05-19 21:25:53 Launch command: explorer.exe shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-19 21:25:53 NVIDIA Control Panel launch requested
+2026-05-19 21:25:53 Waiting for NVIDIA Control Panel window
+2026-05-19 21:25:55 Window found: Panneau de configuration NVIDIA
+2026-05-19 21:25:55 WINDOW_TITLE=Panneau de configuration NVIDIA
+2026-05-19 21:25:55 LANGUAGE_DETECTED=fr
+2026-05-19 21:25:56 FAIL=Preview page not found
+2026-05-19 21:25:56 DIAGNOSE=begin element dump (keyword filter)
+2026-05-19 21:25:56 DIAG {"Name":"Régler les paramètres d\u0027image avec Aperçu","ControlType":"ControlType.Text","AutomationId":"4109","ClassName":"Static","IsEnabled":true,"IsOffscreen":false,"Patterns":""}
+2026-05-19 21:25:56 DIAG {"Name":"Régler les paramètres d\u0027image vidéo","ControlType":"ControlType.Text","AutomationId":"4115","ClassName":"Static","IsEnabled":true,"IsOffscreen":false,"Patterns":""}
+2026-05-19 21:25:56 DIAG {"Name":"Régler les paramètres d\u0027image avec Aperçu","ControlType":"ControlType.TreeItem","AutomationId":"","ClassName":"","IsEnabled":true,"IsOffscreen":false,"Patterns":"SelectionItemPatternIdentifiers.Pattern,ExpandCollapsePatternIdentifiers.Pattern,ScrollItemPatternIdentifiers.Pattern"}
+2026-05-19 21:25:56 DIAG {"Name":"Régler les paramètres d\u0027image vidéo","ControlType":"ControlType.TreeItem","AutomationId":"","ClassName":"","IsEnabled":true,"IsOffscreen":false,"Patterns":"SelectionItemPatternIdentifiers.Pattern,ExpandCollapsePatternIdentifiers.Pattern,ScrollItemPatternIdentifiers.Pattern"}
+2026-05-19 21:25:56 DIAG {"Name":"Performances :","ControlType":"ControlType.Text","AutomationId":"964","ClassName":"Static","IsEnabled":true,"IsOffscreen":false,"Patterns":""}
+2026-05-19 21:25:56 DIAG {"Name":"Performances :","ControlType":"ControlType.Text","AutomationId":"292","ClassName":"Static","IsEnabled":true,"IsOffscreen":false,"Patterns":""}
+2026-05-19 21:25:56 DIAG {"Name":"Si vous déplacez le curseur vers Performances, la fréquence de rafraîchissement sera plus élevée mais les courbes seront déformées.\n\nSi vous déplacez le curseur vers Qualité, les courbes seront affinées.","ControlType":"ControlType.Hyperlink","AutomationId":"318","ClassName":"SysLink","IsEnabled":true,"IsOffscreen":false,"Patterns":""}
+2026-05-19 21:25:56 DIAG {"Name":"Utiliser les paramètres d\u0027image 3D avancés","ControlType":"ControlType.RadioButton","AutomationId":"321","ClassName":"Button","IsEnabled":true,"IsOffscreen":false,"Patterns":"SelectionItemPatternIdentifiers.Pattern"}
+2026-05-19 21:25:56 DIAG {"Name":"Performances","ControlType":"ControlType.Text","AutomationId":"298","ClassName":"Static","IsEnabled":false,"IsOffscreen":false,"Patterns":""}
+2026-05-19 21:25:56 DIAG {"Name":"Performances","ControlType":"ControlType.Slider","AutomationId":"297","ClassName":"msctls_trackbar32","IsEnabled":false,"IsOffscreen":false,"Patterns":"RangeValuePatternIdentifiers.Pattern"}
+2026-05-19 21:25:56 DIAGNOSE=end count=10
+2026-05-19 21:25:56 RESULT applied=False verified=False state=Unavailable exit=1 reason=preview_page_not_found

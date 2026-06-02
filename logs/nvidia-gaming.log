@@ -1,0 +1,2396 @@
+DATE=2026-05-20T14:28:08.525Z
+ACTION=apply_nvidia_gaming_base
+STEP=ApplyNipProfile
+NIP_EXIT=0 ok=true
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+RESULT=ok
+DATE=2026-05-20T14:34:58.004Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_EXIT=0 ok=true
+HTA_NIP=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+DATE=2026-05-20T14:36:02.962Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_EXIT=0 ok=true
+HTA_NIP=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=1
+RESULT=v2_error
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T14:41:05.944Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_EXIT=0 ok=true
+HTA_NIP=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+HEALTHCHECK resolution=OK refresh=OK
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T14:44:30.976Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_EXIT=18 ok=false
+HTA_NIP=Failed
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=1
+RESULT=v2_error
+DATE=2026-05-20T14:44:39.306Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_EXIT=18 ok=false
+HTA_NIP=Failed
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+DATE=2026-05-20T14:44:54.139Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_EXIT=18 ok=false
+HTA_NIP=Failed
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+HEALTHCHECK resolution=OK refresh=OK
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T14:51:03.580Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T14:54:01.675Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+DATE=2026-05-20T15:05:54.145Z
+ACTION=apply_nvidia_gaming_v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T15:14:57.340Z
+ACTION=apply_nvidia_gaming_hta_display+v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+HTA_RESOLUTION=Success
+STEP=ApplyMaxRefreshRate
+HTA_REFRESH=Success
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=test_digital_vibrance_80
+VIBRANCE_V2=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=digital_vibrance_raw_test raw=60
+DV_RAW_TEST requested=60
+ACTION=digital_vibrance_raw_test raw=40
+DV_RAW_TEST requested=40
+ACTION=digital_vibrance_raw_test raw=0
+DV_RAW_TEST requested=0
+ACTION=digital_vibrance_raw_test raw=40
+DV_RAW_TEST requested=40
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=digital_vibrance_raw_test raw=60
+DV_RAW_TEST requested=60
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=digital_vibrance_raw_test raw=38
+DV_RAW_TEST requested=38
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=disable_gsync_test
+GSYNC_OFF_TEST=starting
+GSYNC_OFF_TEST=missing_tool
+DATE=2026-05-20T16:03:46.414Z
+ACTION=apply_nvidia_gaming_hta_display+v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+HTA_RESOLUTION=Success
+STEP=ApplyMaxRefreshRate
+HTA_REFRESH=Success
+STEP=ApplyDigitalVibrance80 order=4
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+ACTION=disable_gsync_test
+GSYNC_OFF_TEST=starting
+GSYNC_OFF_TEST=missing_tool
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_digital_vibrance_80_test
+DV80_TEST=starting
+DV80_TEST=ok
+DATE=2026-05-20T16:08:57.716Z
+ACTION=apply_nvidia_gaming_hta_display+v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+HTA_RESOLUTION=Success
+STEP=ApplyMaxRefreshRate
+HTA_REFRESH=Success
+STEP=ApplyDigitalVibrance80 order=4
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+DATE=2026-05-20T16:09:41.143Z
+ACTION=apply_nvidia_gaming_hta_display+v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+HTA_NIP=Success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+HTA_RESOLUTION=Success
+STEP=ApplyMaxRefreshRate
+HTA_REFRESH=Success
+STEP=ApplyDigitalVibrance80 order=4
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T16:13:11.456Z
+Full Nvidia Optimization: starting
+ACTION=apply_nvidia_gaming_hta_display+v2
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP profile: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Max resolution: OK
+STEP=ApplyMaxRefreshRate
+Max refresh rate: OK
+V2_RUN=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe fallback=0
+RESULT=v2_error
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T16:17:47.161Z
+Full Nvidia Optimization: starting
+ACTION=apply_nvidia_gaming_hta_host_full
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP profile step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Max resolution step: OK
+STEP=ApplyMaxRefreshRate
+Max refresh rate step: OK
+V2_EXEC=nvidia-host-full args=--apply-host-full
+G-Sync OFF step: Skipped
+Digital Vibrance 80 step: OK
+Full Nvidia Optimization: completed
+RESULT=v2_ok_warnings gsync=missing
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+V2_EXEC=nvidia-no-scaling args=--apply-no-scaling-only
+V2_EXEC=nvidia-inverse-telecine args=--disable-inverse-telecine-only
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_preview_performance_advanced3d_test
+V2_EXEC=nvidia-preview-perf args=--apply-preview-performance-advanced3d-only
+PREVIEW_PERF_TEST=failed
+DATE=2026-05-20T16:27:53.388Z
+Full Nvidia Optimization: starting
+ACTION=apply_nvidia_gaming_hta_host_full
+V2_EXEC=nvidia-preview-perf args=--apply-preview-performance-advanced3d-only
+Preview Performance step: Échec
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP profile step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Max resolution step: OK
+STEP=ApplyMaxRefreshRate
+Max refresh rate step: OK
+V2_EXEC=nvidia-host-full args=--apply-host-full
+ACTION=apply_preview_performance_advanced3d_test
+V2_EXEC=nvidia-preview-perf args=--apply-preview-performance-advanced3d-only
+PREVIEW_PERF_TEST=failed
+G-Sync OFF step: Skipped
+No Scaling step: Failed
+Inverse Telecine step: Échec
+Digital Vibrance 80 step: OK
+Full Nvidia Optimization: completed
+RESULT=v2_ok_warnings gsync=missing
+ACTION=apply_preview_performance_advanced3d_test
+V2_EXEC=nvidia-preview-perf args=--apply-preview-performance-advanced3d-only
+PREVIEW_PERF_TEST=failed
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=diagnose_nvidia_panel
+V2_EXEC=nvidia-panel-diag args=--diagnose-nvidia-panel-only
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T17:03:32.249Z
+Full Nvidia Optimization: starting
+ACTION=apply_nvidia_gaming_hta_host_full
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP profile step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Max resolution step: OK
+STEP=ApplyMaxRefreshRate
+Max refresh rate step: OK
+V2_EXEC=nvidia-host-full args=--apply-host-full
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T17:04:03.742Z
+Full Nvidia Optimization: starting
+ACTION=apply_nvidia_gaming_hta_host_full
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP profile step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Max resolution step: OK
+STEP=ApplyMaxRefreshRate
+Max refresh rate step: OK
+V2_EXEC=nvidia-host-full args=--apply-host-full
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T17:08:37.937Z
+Full Nvidia Optimization: starting
+ACTION=apply_nvidia_gaming_hta_host_full
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP profile step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Max resolution step: OK
+STEP=ApplyMaxRefreshRate
+Max refresh rate step: OK
+V2_EXEC=nvidia-host-full args=--apply-host-full
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T17:09:57.800Z
+Full Nvidia Optimization stable mode started
+ACTION=apply_nvidia_gaming_stable_sequence
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Resolution step: OK
+STEP=ApplyMaxRefreshRate
+Refresh rate step: OK
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+G-Sync step: Failed
+Applying Digital Vibrance 80 final step
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+Digital Vibrance 80 step: OK
+Digital Vibrance RAW 38 sent
+Full Nvidia Optimization stable mode completed
+RESULT=v2_ok
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T20:51:20.826Z
+Full Nvidia Optimization stable mode started
+ACTION=apply_nvidia_gaming_stable_sequence
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP step: OK
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Resolution step: OK
+STEP=ApplyMaxRefreshRate
+Refresh rate step: OK
+V2_EXEC_ASYNC=nvidia-final-three args=--apply-final-three-settings-only --nip-already-applied
+V2_EXEC_ASYNC=nvidia-final-three args=--apply-final-three-settings-only --nip-already-applied
+Performance3D step: erreur
+InverseTelecine step: manuel requis
+NoScaling step: manuel requis
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+G-Sync step: Failed
+Applying Digital Vibrance 80 final step
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+Digital Vibrance 80 step: OK
+Digital Vibrance RAW 38 sent
+Full Nvidia Optimization stable mode completed
+RESULT=v2_partial_dv_ok
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=nvidia_snapshot_before
+V2_EXEC_ASYNC=nvidia-snap-before args=--nvidia-snapshot-before
+snapshot avant créé: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia_snapshot_before.json
+ACTION=nvidia_snapshot_after_diff
+V2_EXEC_ASYNC=nvidia-snap-after args=--nvidia-snapshot-after
+V2_EXEC_ASYNC=nvidia-snap-diff args=--nvidia-snapshot-diff
+nombre de changements détectés: 4
+chemins: logs/nvidia_snapshot_diff.json
+aucune modification appliquée
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T21:07:19.156Z
+Full Nvidia Optimization stable mode started
+ACTION=apply_nvidia_gaming_stable_sequence
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP step: OK
+V2_EXEC_ASYNC=nvidia-it-registry args=--disable-inverse-telecine-registry-only
+V2_EXEC_ASYNC=nvidia-it-registry args=--disable-inverse-telecine-registry-only
+Inverse telecine step: Failed
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Resolution step: OK
+STEP=ApplyMaxRefreshRate
+Refresh rate step: OK
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+G-Sync step: Failed
+Applying Digital Vibrance 80 final step
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+Digital Vibrance 80 step: OK
+Digital Vibrance RAW 38 sent
+Full Nvidia Optimization stable mode completed
+RESULT=v2_ok
+Loader stopped
+Button re-enabled
+DATE=2026-05-20T21:08:28.549Z
+Full Nvidia Optimization stable mode started
+ACTION=apply_nvidia_gaming_stable_sequence
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP step: OK
+V2_EXEC_ASYNC=nvidia-it-registry args=--disable-inverse-telecine-registry-only
+V2_EXEC_ASYNC=nvidia-it-registry args=--disable-inverse-telecine-registry-only
+Inverse telecine step: Failed
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Resolution step: OK
+STEP=ApplyMaxRefreshRate
+Refresh rate step: OK
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+G-Sync step: Failed
+Applying Digital Vibrance 80 final step
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+Digital Vibrance 80 step: OK
+Digital Vibrance RAW 38 sent
+Full Nvidia Optimization stable mode completed
+RESULT=v2_ok
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=nvidia_ui_panel_diagnostic
+V2_EXEC_ASYNC=nvidia-ui-diag args=--nvidia-ui-panel-diagnostic-only
+UI_DUMP elements=89
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=test_nvidia_panel_restore
+V2_EXEC_ASYNC=nvidia-restore-test args=--test-nvidia-panel-restore-only
+RESTORE_TEST=OK fenêtre visible (Win32)
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+UI_FALLBACK_WARN=fichier résultat absent
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+UI_FALLBACK_WARN=fichier résultat absent
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+UI_FALLBACK_WARN=fichier résultat absent
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_partial
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+ACTION=apply_nvidia_ui_fallback_two
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+V2_EXEC_ASYNC=nvidia-ui-fallback-two args=--apply-nvidia-ui-fallback-two-only
+RESULT=ui_fallback_two_failed
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-20T21:56:30.878Z
+Full Nvidia Optimization stable mode started
+ACTION=apply_nvidia_gaming_stable_sequence
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP step: OK
+V2_EXEC_ASYNC=nvidia-it-registry args=--disable-inverse-telecine-registry-only
+V2_EXEC_ASYNC=nvidia-it-registry args=--disable-inverse-telecine-registry-only
+Inverse telecine step: Failed
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+Resolution step: OK
+STEP=ApplyMaxRefreshRate
+Refresh rate step: OK
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+G-Sync step: Failed
+Applying Digital Vibrance 80 final step
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+Digital Vibrance 80 step: OK
+Digital Vibrance RAW 38 sent
+Full Nvidia Optimization stable mode completed
+RESULT=v2_ok
+Loader stopped
+Button re-enabled
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+V2_EXEC_ASYNC=nvidia-inverse-telecine args=--disable-inverse-telecine-registry-only
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+V3_EXEC=nv-v3-audit --v3-audit
+V3_EXEC=nv-v3-it --v3-test-inverse-telecine
+V3_IT status=erreur verified=false
+V3_EXEC=nv-v3-scale --v3-test-no-scaling
+V3_SCALE status=ignoré verified=false
+V3_EXEC=nv-v3-audit --v3-audit
+V3_EXEC=nv-v3-it --v3-test-inverse-telecine
+V3_IT status=erreur verified=false
+V3_EXEC=nv-v3-scale --v3-test-no-scaling
+V3_SCALE status=ignoré verified=false
+V3_EXEC=nv-v3-perf --v3-performance-forensic-before
+V3_PERF status=diagnostic requis
+V3_EXEC=nv-v3-scale --v3-test-no-scaling
+V3_SCALE status=ignoré verified=false
+V3_EXEC=nv-v3-audit --v3-audit
+V3_EXEC=nv-v3-it --v3-test-inverse-telecine
+V3_IT status=erreur verified=false
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+V3_EXEC=nv-v3-audit --v3-audit
+V3_EXEC=nv-v3-it --v3-test-inverse-telecine
+V3_IT status=erreur verified=false
+V3_EXEC=nv-v3-scale --v3-test-no-scaling
+V3_SCALE status=erreur verified=false
+V3_EXEC=nv-v3-perf --v3-performance-forensic-after-diff
+V3_PERF status=différence trouvée
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+V3_DIRECT action=performance-after exe=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-v3-diagnostics\NvidiaV3Diagnostics.exe
+V3_PERF status=diagnostic_required
+V3_DIRECT action=inverse-telecine exe=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-v3-diagnostics\NvidiaV3Diagnostics.exe
+V3_IT ok=false
+V3_DIRECT action=no-scaling exe=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-v3-diagnostics\NvidiaV3Diagnostics.exe
+V3_SCALE ok=false
+V3_DIRECT action=inverse-telecine exe=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-v3-diagnostics\NvidiaV3Diagnostics.exe
+V3_IT ok=false
+V3_DIRECT action=performance-after exe=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-v3-diagnostics\NvidiaV3Diagnostics.exe
+V3_PERF status=diagnostic_required
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT=appliqué Téléciné inversée désactivée (4/4 confirmée(s))
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT=appliqué Téléciné inversée désactivée (4/4 confirmée(s))
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT=appliqué Téléciné inversée désactivée (4/4 confirmée(s))
+NV_EXTRA=performance_nip
+V2_EXEC_ASYNC=nv-extra-nip args=--apply-nip
+NV_EXTRA_NIP=appliqué Profil NVIDIA appliqué via .nip
+NV_EXTRA=no_scaling
+DISPLAY_HELPER=nv-extra-scale args=--scaling-only --json
+NV_EXTRA_SCALE=ignoré
+NV_EXTRA=no_scaling
+DISPLAY_HELPER=nv-extra-scale args=--scaling-only --json
+NV_EXTRA_SCALE=ignoré
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT=appliqué Téléciné inversée désactivée (4/4 confirmée(s))
+NV_EXTRA=no_scaling
+DISPLAY_HELPER=nv-extra-scale args=--scaling-only --json
+NV_EXTRA_SCALE=ignoré
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT=appliqué Téléciné inversée désactivée (4/4 confirmée(s))
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT status=applied verified=true evidence=yes
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT status=applied verified=true evidence=yes
+NV_EXTRA=performance_not_implemented
+NV_EXTRA=no_scaling
+DISPLAY_HELPER=nv-extra-scale args=--scaling-only --json
+NV_EXTRA_SCALE status=not_implemented verified=false
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT status=applied verified=true evidence=yes
+NV_EXTRA=performance_not_implemented
+NV_EXTRA=no_scaling
+DISPLAY_HELPER=nv-extra-scale args=--scaling-only --json
+NV_EXTRA_SCALE status=not_implemented verified=false
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=performance_not_implemented
+NV_EXTRA=inverse_telecine
+V2_EXEC_ASYNC=nv-extra-it args=--disable-inverse-telecine-registry-only
+NV_EXTRA_IT status=ignored verified=false evidence=yes
+NV_EXTRA=no_scaling
+DISPLAY_HELPER=nv-extra-scale args=--scaling-only --json
+NV_EXTRA_SCALE status=ignored verified=false
+NV_EXTRA=performance_not_implemented
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=performance_image_settings_apply
+PERF_REG_SCAN=nv-extra-perf-apply args=--apply-image-settings --json
+NV_EXTRA_PERF status=applied verified=true
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=performance_image_settings_apply
+PERF_REG_SCAN=nv-extra-perf-apply args=--apply-image-settings --json
+NV_EXTRA_PERF status=ignored verified=false
+NV_EXTRA=performance_image_settings_apply
+PERF_REG_SCAN=nv-extra-perf-apply args=--apply-image-settings --json
+NV_EXTRA_PERF status=ignored verified=false
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=nvtweak_capture_before
+PERF_REG_SCAN=nv-nvtweak-before args=--capture-nvtweak --phase before --json
+NV_EXTRA_NVTWEAK before ok=true
+NV_EXTRA=nvtweak_capture_after
+PERF_REG_SCAN=nv-nvtweak-after args=--capture-nvtweak --phase after --json
+NV_EXTRA_NVTWEAK after changed=0
+NV_EXTRA=nvtweak_capture_before
+PERF_REG_SCAN=nv-nvtweak-before args=--capture-nvtweak --phase before --json
+NV_EXTRA_NVTWEAK before ok=true
+NV_EXTRA=nvtweak_capture_after
+PERF_REG_SCAN=nv-nvtweak-after args=--capture-nvtweak --phase after --json
+NV_EXTRA_NVTWEAK after changed=0
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA=inverse_telecine_admin
+NV_EXTRA_IT admin ShellExecute runas result=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nv-extra-it-result.json
+NV_EXTRA_IT status=applied verified=true changed=true
+NV_EXTRA=inverse_telecine_admin
+NV_EXTRA_IT admin ShellExecute runas result=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nv-extra-it-result.json
+NV_EXTRA_IT status=ignored verified=false changed=false
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=bad
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=warn
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=bad
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=warn
+NV_PANEL=inverse_telecine
+NV_PANEL_CLICKER=nv-panel-it task=inverse-telecine
+NV_PANEL_IT tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=preview_performance
+NV_PANEL_CLICKER=nv-panel-perf task=preview-performance
+NV_PANEL_PERF tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=bad
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=bad
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=no_scaling
+NV_PANEL_CLICKER=nv-panel-scale task=no-scaling
+NV_PANEL_SCALE tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=bad
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_PANEL=combined_settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED tone=warn
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-22T14:32:23.392Z
+ACTION=apply_nvidia_full_optimization
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP status=error
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=error
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+DATE=2026-05-22T14:32:58.357Z
+ACTION=apply_nvidia_full_optimization
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP status=error
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=sent
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+DATE=2026-05-22T14:35:41.556Z
+ACTION=apply_nvidia_full_optimization
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP status=error
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=sent
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-22T16:37:15.073Z
+ACTION=apply_nvidia_full_optimization
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP status=error
+NV_PANEL_ENSURE start
+NV_PANEL_CLICKER=nv-panel-ensure task=ensure-panel-open
+NV_PANEL_ENSURE failed=Panneau NVIDIA : nvcplui.exe introuvable (Program Files)
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-22T17:24:38.270Z
+ACTION=apply_nvidia_full_optimization
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP status=error
+NV_PANEL_ENSURE start
+NV_PANEL_CLICKER=nv-panel-ensure task=ensure-panel-open
+NV_PANEL_ENSURE failed=Panneau NVIDIA introuvable — nvcplui.exe non trouvé
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-22T17:36:43.965Z
+ACTION=apply_nvidia_full_optimization
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+STEP=ApplyMaxResolution
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+STEP=ApplyMaxRefreshRate
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP status=error
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=sent
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+DATE=2026-05-22T18:10:20.434Z
+ACTION=apply_nvidia_full_optimization
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-22T18:10:31.524Z
+ACTION=apply_nvidia_full_optimization
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+DATE=2026-05-22T18:11:24.954Z
+ACTION=apply_nvidia_full_optimization
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+STEP=ApplyNipProfile
+NIP_V2_SILENT=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-automation-v2\NvidiaAutomationV2.exe
+NIP_EXIT=Success ok=true
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+Available display modes found: 322
+Selected max resolution: 2560x1440
+Selected max refresh rate: 240 Hz
+Resolution applied: OK
+Refresh rate applied: OK
+Current mode after apply: 2560x1440 @ 240 Hz
+DISPLAY_RESULT verified=true res=2560x1440 hz=240Hz
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=sent
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+FOCUS=Unreal HTA foreground
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-22T18:20:19.302Z
+ACTION=apply_nvidia_full_optimization
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=sent
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-22T18:30:53.937Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=experimental-unreal-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_EXP_PANEL=unreal-front-before-panel-settings
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-22T18:32:04.256Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=sent
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-22T19:00:00.344Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=error
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-22T19:06:13.346Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=error
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-22T20:04:13.830Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=applied
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-23T06:03:53.994Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-23T06:04:31.249Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL error tag=nv-panel-open-start
+NV_PANEL_OPEN_START warn=Panneau NVIDIA : aucune méthode n'a ouvert la fenêtre
+NV_PANEL_LICENSE check start
+NV_PANEL_CLICKER=nv-panel-license task=accept-panel-license
+[NVIDIA Control Panel] Aucune licence détectée, continuité normale.
+NV_PANEL_LICENSE Aucune page de licence détectée.
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=error
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=error
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL error tag=nv-panel-open-retry
+NV_PANEL_OPEN_RETRY warn=Panneau NVIDIA : aucune méthode n'a ouvert la fenêtre
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=error
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-23T08:09:15.243Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+NV_PANEL_LICENSE check start
+NV_PANEL_CLICKER=nv-panel-license task=accept-panel-license
+[NVIDIA Control Panel] Licence détectée.
+[NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+NV_PANEL_LICENSE Licence NVIDIA acceptée.
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=applied
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-23T17:07:20.798Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+NV_PANEL_LICENSE check start
+NV_PANEL_CLICKER=nv-panel-license task=accept-panel-license
+[NVIDIA Control Panel] Licence détectée.
+[NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+NV_PANEL_LICENSE Licence NVIDIA acceptée.
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=applied
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-24T09:29:42.938Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+NV_PANEL_LICENSE check start
+NV_PANEL_CLICKER=nv-panel-license task=accept-panel-license
+[NVIDIA Control Panel] Licence détectée.
+[NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+NV_PANEL_LICENSE Licence NVIDIA acceptée.
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=applied
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=true
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-05-25T17:35:20.267Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+NV_PANEL_LICENSE check start
+NV_PANEL_CLICKER=nv-panel-license task=accept-panel-license
+[NVIDIA Control Panel] Licence détectée.
+[NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+NV_PANEL_LICENSE Licence NVIDIA acceptée.
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+Unreal.hta relaunch prevented context=full-opt-start
+DATE=2026-06-01T18:36:03.247Z
+ACTION=apply_nvidia_full_optimization
+NV_EXP_PANEL_MODE=reliable-panel-front
+OPEN_PANEL appelé au début optimisation complète
+NV_PANEL_CLICKER=nv-panel-open-start task=open-panel
+OPEN_PANEL success tag=nv-panel-open-start
+NV_PANEL_LICENSE check start
+NV_PANEL_CLICKER=nv-panel-license task=accept-panel-license
+[NVIDIA Control Panel] Aucune licence détectée, continuité normale.
+NV_PANEL_LICENSE Aucune page de licence détectée.
+V2_EXEC_ASYNC=nvidia-apply-nip args=--apply-nip
+NIP_STEP status=success
+V2_EXEC_ASYNC=nvidia-dv80 args=--apply-digital-vibrance-80
+DV_STEP status=success
+DISPLAY=helper async C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-display-helper\UnrealNvidiaDisplayHelper.exe
+V2_EXEC_ASYNC=nvidia-gsync-off args=--disable-gsync-only
+DISPLAY_STEP res=success hz=success
+OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-open-retry task=open-panel
+OPEN_PANEL success tag=nv-panel-open-retry
+NV_PANEL lancement apply-panel-nvidia-settings
+NV_PANEL_CLICKER=nv-panel-combined task=apply-panel-nvidia-settings
+NV_PANEL_COMBINED status=error
+NV_PANEL_CLICKER=nv-panel-close task=close-panel
+NV_PANEL_CLOSE closed=yes nvcplui_kill=non
+Unreal.hta relaunch prevented context=focus-end
+FOCUS=current HTA window only (no mshta relaunch)
+NV_PANEL_CLOSE unreal-front=yes
+NV_FULL_OPT_JSON=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-final\nvidia-full-optimization-result.json
+NV_FULL_OPT done success=false
+Loader stopped
+Button re-enabled
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NPI silent import validated
+HEALTHCHECK resolution=OK refresh=OK
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22
+NV_EXTRA_UI_VERSION=SAFE_STATUS_2026_05_22

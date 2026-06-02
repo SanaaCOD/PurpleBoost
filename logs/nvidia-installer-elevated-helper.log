@@ -1,0 +1,233 @@
+﻿2026-05-24 00:49:53 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 00:49:53 [NVIDIA-ELEVATED] Helper started
+2026-05-24 00:49:53 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 00:49:53 Installation NVIDIA en cours...
+2026-05-24 00:49:53 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=7471570
+2026-05-24 00:49:53 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 00:49:53 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 00:49:53 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 00:56:55 [NVIDIA-ELEVATED] Helper started
+2026-05-24 00:56:55 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 00:56:55 Installation NVIDIA en cours...
+2026-05-24 00:56:55 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=7471570
+2026-05-24 00:56:55 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 00:56:55 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 00:56:55 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:56:55 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:56:56 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:56:57 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:56:57 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:56:58 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:56:58 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:56:58 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:56:59 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:00 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:00 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:01 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:01 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:01 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:02 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:03 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:03 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:04 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:04 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:04 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:05 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:06 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:06 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:07 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:07 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:07 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:08 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:09 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:09 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:10 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:10 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:10 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:11 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:12 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:12 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:13 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:13 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:14 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:14 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:15 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:15 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:16 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:16 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:17 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:17 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:18 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:18 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:19 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:19 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:20 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:20 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:21 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:21 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:22 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:22 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:23 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=-31614,-31613
+2026-05-24 00:57:23 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:24 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:57:24 [NVIDIA-ELEVATED] Click target license-accept hwnd=1448004 text='&ACCEPTER ET CONTINUER' center=1545,727
+2026-05-24 00:57:25 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:57:25 [NVIDIA-ELEVATED] State detected = InstallOptions
+2026-05-24 00:57:25 [NVIDIA-ELEVATED] Options page detected
+2026-05-24 00:57:26 [NVIDIA-ELEVATED] Click target custom-option hwnd=1578672 text='&Personnalisée (avancée)' center=1538,548
+2026-05-24 00:57:26 [NVIDIA-ELEVATED] Custom option clicked
+2026-05-24 00:57:26 [NVIDIA-ELEVATED] Click target options-next hwnd=1578786 text='&SUIVANT' center=1590,727
+2026-05-24 00:57:26 [NVIDIA-ELEVATED] Options next clicked
+2026-05-24 00:57:27 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 00:57:27 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\..\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 00:58:03 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 00:58:03 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:58:03 [NVIDIA-ELEVATED] Click target license-accept hwnd=393326 text='&ACCEPTER ET CONTINUER' center=1545,727
+2026-05-24 00:58:04 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:58:04 [NVIDIA-ELEVATED] State detected = InstallOptions
+2026-05-24 00:58:05 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 00:58:05 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:58:05 [NVIDIA-ELEVATED] Click target license-accept hwnd=923546 text='&ACCEPTER ET CONTINUER' center=1545,727
+2026-05-24 00:58:06 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:58:06 [NVIDIA-ELEVATED] State detected = InstallOptions
+2026-05-24 00:58:11 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 00:58:11 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:58:11 [NVIDIA-ELEVATED] Click target license-accept hwnd=12648930 text='&ACCEPTER ET CONTINUER' center=1545,727
+2026-05-24 00:58:12 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:58:13 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:58:13 [NVIDIA-ELEVATED] Click target license-accept hwnd=3605056 text='&ACCEPTER ET CONTINUER' center=1545,727
+2026-05-24 00:58:14 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:58:14 [NVIDIA-ELEVATED] State detected = InstallOptions
+2026-05-24 00:58:16 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 00:58:16 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\..\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 00:59:01 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 00:59:01 [NVIDIA-ELEVATED] License page detected
+2026-05-24 00:59:01 [NVIDIA-ELEVATED] Click target license-accept hwnd=2234146 text='&ACCEPTER ET CONTINUER' center=1545,727
+2026-05-24 00:59:02 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 00:59:02 [NVIDIA-ELEVATED] State detected = InstallOptions
+2026-05-24 01:00:43 [NVIDIA-ELEVATED] Helper started
+2026-05-24 01:00:43 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 01:00:44 Installation NVIDIA en cours...
+2026-05-24 01:00:44 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=7471570
+2026-05-24 01:00:44 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 01:00:44 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 01:00:44 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 01:00:44 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=2365104 text='&SUIVANT' center=1590,727
+2026-05-24 01:00:44 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 01:01:10 [NVIDIA-ELEVATED] Helper started
+2026-05-24 01:01:10 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 01:01:11 Installation NVIDIA en cours...
+2026-05-24 01:01:11 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=7471570
+2026-05-24 01:01:11 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 01:01:11 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 01:01:11 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 01:01:11 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=3932736 text='&SUIVANT' center=1590,727
+2026-05-24 01:01:11 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 01:01:12 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 01:01:12 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\..\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 01:01:52 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 01:01:52 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 01:04:48 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 01:04:48 [NVIDIA-ELEVATED] Helper started
+2026-05-24 01:04:48 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 01:04:49 Installation NVIDIA en cours...
+2026-05-24 01:04:50 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=3020632
+2026-05-24 01:04:50 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 01:04:50 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 01:04:50 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 01:04:50 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 01:04:50 [NVIDIA-ELEVATED] License page detected
+2026-05-24 01:04:51 [NVIDIA-ELEVATED] Click target license-accept hwnd=17307506 text='&ACCEPTER ET CONTINUER' center=1370,889
+2026-05-24 01:04:51 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 01:04:52 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 01:04:52 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 01:04:52 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=1513466 text='&SUIVANT' center=1414,889
+2026-05-24 01:04:52 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 01:04:53 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 01:04:53 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 01:05:41 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 01:05:41 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 01:10:40 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 01:10:40 [NVIDIA-ELEVATED] Helper started
+2026-05-24 01:10:40 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 01:10:40 Installation NVIDIA en cours...
+2026-05-24 01:10:40 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=1441914
+2026-05-24 01:10:40 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 01:10:40 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 01:10:40 [NVIDIA-ELEVATED] License page detected
+2026-05-24 01:10:41 [NVIDIA-ELEVATED] Click target license-accept hwnd=4129248 text='&ACCEPTER ET CONTINUER' center=1370,889
+2026-05-24 01:10:41 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 01:10:42 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 01:10:42 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 01:10:42 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=2687344 text='&SUIVANT' center=1414,889
+2026-05-24 01:10:42 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 01:10:44 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 01:10:44 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 01:10:52 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 01:10:52 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] Helper started
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 01:19:36 Installation NVIDIA en cours...
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=8263580
+2026-05-24 01:19:36 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] License page detected
+2026-05-24 01:19:36 [NVIDIA-ELEVATED] Click target license-accept hwnd=1775622 text='&ACCEPTER ET CONTINUER' center=1370,889
+2026-05-24 01:19:37 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 01:19:38 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 01:19:38 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 01:19:38 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=16646628 text='&SUIVANT' center=1414,889
+2026-05-24 01:19:38 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 01:19:39 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 01:19:39 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 01:19:44 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 01:19:44 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 08:13:28 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 08:13:28 [NVIDIA-ELEVATED] Helper started
+2026-05-24 08:13:28 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 08:13:29 Installation NVIDIA en cours...
+2026-05-24 08:13:29 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=853280
+2026-05-24 08:13:29 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 08:13:29 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 08:13:29 [NVIDIA-ELEVATED] License page detected
+2026-05-24 08:13:29 [NVIDIA-ELEVATED] Click target license-accept hwnd=656678 text='&ACCEPTER ET CONTINUER' center=1370,889
+2026-05-24 08:13:30 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 08:13:30 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 08:13:30 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 08:13:31 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=329062 text='&SUIVANT' center=1414,889
+2026-05-24 08:13:31 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 08:13:32 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 08:13:32 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 08:13:36 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 08:13:36 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 08:21:18 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 08:21:18 [NVIDIA-ELEVATED] Helper started
+2026-05-24 08:21:18 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 08:21:19 Installation NVIDIA en cours...
+2026-05-24 08:21:19 [NVIDIA-ELEVATED] NVIDIA installer window found: title='Programme d'installation NVIDIA' hwnd=3736890
+2026-05-24 08:21:19 [NVIDIA-INSTALLER] Wizard relay active â€” Programme d'installation NVIDIA detected after NVCleanstall
+2026-05-24 08:21:19 [NVIDIA-ELEVATED] State detected = License
+2026-05-24 08:21:19 [NVIDIA-ELEVATED] License page detected
+2026-05-24 08:21:19 [NVIDIA-ELEVATED] Click target license-accept hwnd=329102 text='&ACCEPTER ET CONTINUER' center=1370,889
+2026-05-24 08:21:20 [NVIDIA-ELEVATED] License accept clicked
+2026-05-24 08:21:20 [NVIDIA-ELEVATED] State detected = CustomOptions
+2026-05-24 08:21:20 [NVIDIA-ELEVATED] Custom options page detected
+2026-05-24 08:21:20 [NVIDIA-ELEVATED] Click target custom-options-next hwnd=329176 text='&SUIVANT' center=1414,889
+2026-05-24 08:21:20 [NVIDIA-ELEVATED] Custom options next clicked
+2026-05-24 08:21:22 [NVIDIA-ELEVATED] State detected = Unknown
+2026-05-24 08:21:22 [NVIDIA-ELEVATED] State dump written: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\logs\nvidia-installer-elevated-state-dump.txt
+2026-05-24 08:21:58 [NVIDIA-ELEVATED] Installation final state detected
+2026-05-24 08:21:58 Installation NVIDIA terminÃ©e â€” validation finale manuelle si demandÃ©e.
+2026-05-24 08:38:14 [NVIDIA-ELEVATED] Helper already elevated
+2026-05-24 08:38:14 [NVIDIA-ELEVATED] Helper started
+2026-05-24 08:38:14 [NVIDIA-ELEVATED] Running as admin=True
+2026-05-24 08:38:14 [NVIDIA-ELEVATED] Init failed: c:\Users\Sanaa\AppData\Local\Temp\csykj2hy\csykj2hy.0.cs(60) : Le nom 'GetDlgCtrlID' n'existe pas dans le contexte actuel
+
+c:\Users\Sanaa\AppData\Local\Temp\csykj2hy\csykj2hy.0.cs(59) :         if (parentHwnd == IntPtr.Zero || controlHwnd == IntPtr.Zero) return;
+
+c:\Users\Sanaa\AppData\Local\Temp\csykj2hy\csykj2hy.0.cs(60) : >>>         int id = GetDlgCtrlID(controlHwnd);
+
+c:\Users\Sanaa\AppData\Local\Temp\csykj2hy\csykj2hy.0.cs(61) :         if (id <= 0) return;
+
+2026-05-24 08:38:14 [NVIDIA-ELEVATED] Manual required: helper init failed

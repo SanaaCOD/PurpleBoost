@@ -1,0 +1,67 @@
+# HIDUSBF registry snapshot 2026-05-24 13:57:54
+
+=== HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_03\6&2BA514F0&0&0003 ===
+DeviceDesc = @input.inf,%hid.devicedesc%;USB Input Device
+LocationInformation = 0000.0014.0000.004.000.000.000.000.000
+Capabilities = 128
+Address = 7
+ContainerID = {f2967216-452a-11f1-bf07-806e6f6e6963}
+HardwareID = [USB\VID_054C&PID_0CE6&REV_0100&MI_03, USB\VID_054C&PID_0CE6&MI_03]
+CompatibleIDs = [USB\COMPAT_VID_054c&Class_03&SubClass_00&Prot_00, USB\COMPAT_VID_054c&Class_03&SubClass_00, USB\COMPAT_VID_054c&Class_03, USB\Class_03&SubClass_00&Prot_00, USB\Class_03&SubClass_00, USB\Class_03]
+ClassGUID = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Service = HidUsb
+Driver = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}\0057
+Mfg = @input.inf,%stdmfg%;(Standard system devices)
+ConfigFlags = 0
+ParentIdPrefix = 7&519de54&0
+LowerFilters = [hidusbf]
+
+=== HKLM:\SYSTEM\CurrentControlSet\Enum\HID\VID_054C&PID_0CE6&MI_03\7&519DE54&0&0000 ===
+Capabilities = 224
+Address = 1
+ConfigFlags = 0
+ContainerID = {f2967216-452a-11f1-bf07-806e6f6e6963}
+HardwareID = [HID\VID_054C&PID_0CE6&REV_0100&MI_03, HID\VID_054C&PID_0CE6&MI_03, HID\VID_054C&UP:0001_U:0005, HID_DEVICE_SYSTEM_GAME, HID_DEVICE_UP:0001_U:0005, HID_DEVICE]
+CompatibleIDs = []
+ClassGUID = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+DeviceDesc = @input.inf,%hid_device_system_game%;HID-compliant game controller
+Driver = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}\0058
+Mfg = @input.inf,%stdmfg%;(Standard system devices)
+LowerFilters = [hidusbf]
+
+=== HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6 ===
+
+=== HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_00 ===
+
+=== HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_03 ===
+
+=== HKLM:\SYSTEM\CurrentControlSet\Enum\HID\VID_054C&PID_0CE6&MI_03 ===
+
+=== HKLM:\SYSTEM\CurrentControlSet\Services\hidusbf ===
+Type = 1
+Start = 3
+ErrorControl = 1
+ImagePath = \SystemRoot\system32\DRIVERS\hidusbf.sys
+DisplayName = USB Mouse Rate Adjuster Lower Filter by SweetLow
+
+=== HKLM:\SYSTEM\CurrentControlSet\Services\HIDUSBF ===
+Type = 1
+Start = 3
+ErrorControl = 1
+ImagePath = \SystemRoot\system32\DRIVERS\hidusbf.sys
+DisplayName = USB Mouse Rate Adjuster Lower Filter by SweetLow
+
+=== HKLM:\SYSTEM\CurrentControlSet\Services\HIDUSBF\Parameters ===
+PatchUSBXHCI = 3
+PatchUSBPort = 1
+
+=== HKLM:\SYSTEM\CurrentControlSet\Control\HIDUSBF ===
+PatchUSBXHCI = 3
+PatchUSBPort = 1
+
+=== HKLM:\SYSTEM\CurrentControlSet\Services\HIDUSBF\Enum ===
+Count = 3
+NextInstance = 3
+0 = USB\VID_054C&PID_0CE6\5&30741cdd&0&4
+1 = USB\VID_054C&PID_0CE6&MI_03\6&2ba514f0&0&0003
+2 = HID\VID_054C&PID_0CE6&MI_03\7&519de54&0&0000

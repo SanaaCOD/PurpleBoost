@@ -1,0 +1,267 @@
+# HIDUSBF registry diff 2026-05-24 14:12:24
+# Vid=054C Pid=0CE6
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0004\GlobalSettings\SpdifIn]
+  SpdifInputSampleRate: [1 0 0 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_00\7&156acc9&0&0000]
+  DeviceDesc: @wdma_usb.inf,%usb\class_01.devicedesc%;USB Audio Device -> (absent)
+  Mfg: @wdma_usb.inf,%mfgname%;(Generic USB Audio) -> (absent)
+  LocationInformation: 0000.0014.0000.011.004.000.000.000.000 -> (absent)
+  CompatibleIDs: [USB\COMPAT_VID_054c&Class_01&SubClass_01&Prot_00 USB\COMPAT_VID_054c&Class_01&SubClass_01 USB\COMPAT_VID_054c&Class_01 USB\Class_01&SubClass_01&Prot_00 USB\Class_01&SubClass_01 USB\Class_01 -> (absent)
+  Address: 4 -> (absent)
+  Capabilities: 160 -> (absent)
+  Service: usbaudio -> (absent)
+  ConfigFlags: 0 -> (absent)
+  HardwareID: [USB\VID_054C&PID_0CE6&REV_0100&MI_00 USB\VID_054C&PID_0CE6&MI_00 -> (absent)
+  ClassGUID: {4d36e96c-e325-11ce-bfc1-08002be10318} -> (absent)
+  ContainerID: {bc197f67-423c-11f1-bef7-b1a30722f35c} -> (absent)
+  FriendlyName: DualSense Wireless Controller -> (absent)
+  Driver: {4d36e96c-e325-11ce-bfc1-08002be10318}\0015 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_00\6&2ba514f0&0&0000]
+  DeviceDesc: @wdma_usb.inf,%usb\class_01.devicedesc%;USB Audio Device -> (absent)
+  Mfg: @wdma_usb.inf,%mfgname%;(Generic USB Audio) -> (absent)
+  LocationInformation: 0000.0014.0000.004.000.000.000.000.000 -> (absent)
+  CompatibleIDs: [USB\COMPAT_VID_054c&Class_01&SubClass_01&Prot_00 USB\COMPAT_VID_054c&Class_01&SubClass_01 USB\COMPAT_VID_054c&Class_01 USB\Class_01&SubClass_01&Prot_00 USB\Class_01&SubClass_01 USB\Class_01 -> (absent)
+  Address: 4 -> (absent)
+  Capabilities: 160 -> (absent)
+  Service: usbaudio -> (absent)
+  ConfigFlags: 0 -> (absent)
+  HardwareID: [USB\VID_054C&PID_0CE6&REV_0100&MI_00 USB\VID_054C&PID_0CE6&MI_00 -> (absent)
+  ClassGUID: {4d36e96c-e325-11ce-bfc1-08002be10318} -> (absent)
+  ContainerID: {f2967216-452a-11f1-bf07-806e6f6e6963} -> (absent)
+  FriendlyName: DualSense Wireless Controller -> (absent)
+  Driver: {4d36e96c-e325-11ce-bfc1-08002be10318}\0016 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{6bdd1fc6-810f-11d0-bec7-08002be2092f}]
+  UpperFilters: [ksthunk -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{75416e63-5912-4dfa-ae8f-3efaccaffb14}]
+  UpperFilters: [partmgr -> (absent)
+  LowerFilters: [EhStorClass -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6\6&306893d8&0&4]
+  DeviceDesc: @usb.inf,%usb\composite.devicedesc%;USB Composite Device -> (absent)
+  Mfg: @usb.inf,%generic.mfg%;(Standard USB Host Controller) -> (absent)
+  LocationInformation: Port_#0004.Hub_#0002 -> (absent)
+  ContainerID: {bc197f67-423c-11f1-bef7-b1a30722f35c} -> (absent)
+  ParentIdPrefix: 7&156acc9&0 -> (absent)
+  Address: 4 -> (absent)
+  Capabilities: 132 -> (absent)
+  Service: usbccgp -> (absent)
+  ConfigFlags: 0 -> (absent)
+  HardwareID: [USB\VID_054C&PID_0CE6&REV_0100 USB\VID_054C&PID_0CE6 -> (absent)
+  ClassGUID: {36fc9e60-c465-11cf-8056-444553540000} -> (absent)
+  LowerFilters: [hidusbf -> (absent)
+  CompatibleIDs: [USB\COMPAT_VID_054C&DevClass_00&SubClass_00&Prot00 USB\COMPAT_VID_054C&DevClass_00&SubClass_00 USB\COMPAT_VID_054C&DevClass_00 USB\DevClass_00&SubClass_00&Prot_00 USB\DevClass_00&SubClass_00 USB\DevClass_00 USB\COMPOSITE -> (absent)
+  Driver: {36fc9e60-c465-11cf-8056-444553540000}\0015 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{36fc9e60-c465-11cf-8056-444553540000}\0015]
+  bInterval: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Services\hidusbf\Parameters]
+  PatchUSBXHCI: 3 -> (absent)
+  PatchUSBPort: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e967-e325-11ce-bfc1-08002be10318}]
+  UpperFilters: [partmgr -> (absent)
+  LowerFilters: [EhStorClass -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\HID\VID_054C&PID_0CE6&MI_03\8&23a1f713&0&0000]
+  HardwareID: [HID\VID_054C&PID_0CE6&REV_0100&MI_03 HID\VID_054C&PID_0CE6&MI_03 HID\VID_054C&UP:0001_U:0005 HID_DEVICE_SYSTEM_GAME HID_DEVICE_UP:0001_U:0005 HID_DEVICE -> (absent)
+  ClassGUID: {745a17a0-74d3-11d0-b6fe-00a0c90f57da} -> (absent)
+  Mfg: @input.inf,%stdmfg%;(Standard system devices) -> (absent)
+  Capabilities: 224 -> (absent)
+  Driver: {745a17a0-74d3-11d0-b6fe-00a0c90f57da}\0056 -> (absent)
+  ConfigFlags: 0 -> (absent)
+  Address: 1 -> (absent)
+  ContainerID: {bc197f67-423c-11f1-bef7-b1a30722f35c} -> (absent)
+  DeviceDesc: @input.inf,%hid_device_system_game%;HID-compliant game controller -> (absent)
+  CompatibleIDs: [ -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_00\7&156acc9&0&0000\Device Parameters]
+  RevisionId: 256 -> (absent)
+  ExtPropDescSemaphore: 1 -> (absent)
+  VendorRevision: 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Services\hidusbf\Enum]
+  2: HID\VID_054C&PID_0CE6&MI_03\7&519de54&0&0000 -> (absent)
+  Count: 3 -> 5
+  1: USB\VID_054C&PID_0CE6&MI_03\6&2ba514f0&0&0003 -> (absent)
+  0: USB\VID_054C&PID_0CE6\5&30741cdd&0&4 -> (absent)
+  NextInstance: 3 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6\5&30741cdd&0&4]
+  DeviceDesc: @usb.inf,%usb\composite.devicedesc%;USB Composite Device -> (absent)
+  Mfg: @usb.inf,%generic.mfg%;(Standard USB Host Controller) -> (absent)
+  LocationInformation: Port_#0004.Hub_#0001 -> (absent)
+  ParentIdPrefix: 6&2ba514f0&0 -> (absent)
+  Address: 4 -> (absent)
+  Capabilities: 132 -> (absent)
+  Service: usbccgp -> (absent)
+  ConfigFlags: 0 -> (absent)
+  HardwareID: [USB\VID_054C&PID_0CE6&REV_0100 USB\VID_054C&PID_0CE6 -> (absent)
+  ClassGUID: {36fc9e60-c465-11cf-8056-444553540000} -> (absent)
+  ContainerID: {f2967216-452a-11f1-bf07-806e6f6e6963} -> (absent)
+  CompatibleIDs: [USB\COMPAT_VID_054C&DevClass_00&SubClass_00&Prot00 USB\COMPAT_VID_054C&DevClass_00&SubClass_00 USB\COMPAT_VID_054C&DevClass_00 USB\DevClass_00&SubClass_00&Prot_00 USB\DevClass_00&SubClass_00 USB\DevClass_00 USB\COMPOSITE -> (absent)
+  Driver: {36fc9e60-c465-11cf-8056-444553540000}\0016 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0000\GlobalSettings\SpdifIn]
+  SpdifInputSampleRate: [1 0 0 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_03\6&2ba514f0&0&0003]
+  DeviceDesc: @input.inf,%hid.devicedesc%;USB Input Device -> (absent)
+  Mfg: @input.inf,%stdmfg%;(Standard system devices) -> (absent)
+  LocationInformation: 0000.0014.0000.004.000.000.000.000.000 -> (absent)
+  ParentIdPrefix: 7&519de54&0 -> (absent)
+  Address: 7 -> (absent)
+  Capabilities: 128 -> (absent)
+  Service: HidUsb -> (absent)
+  ConfigFlags: 0 -> (absent)
+  HardwareID: [USB\VID_054C&PID_0CE6&REV_0100&MI_03 USB\VID_054C&PID_0CE6&MI_03 -> (absent)
+  ClassGUID: {745a17a0-74d3-11d0-b6fe-00a0c90f57da} -> (absent)
+  ContainerID: {f2967216-452a-11f1-bf07-806e6f6e6963} -> (absent)
+  CompatibleIDs: [USB\COMPAT_VID_054c&Class_03&SubClass_00&Prot_00 USB\COMPAT_VID_054c&Class_03&SubClass_00 USB\COMPAT_VID_054c&Class_03 USB\Class_03&SubClass_00&Prot_00 USB\Class_03&SubClass_00 USB\Class_03 -> (absent)
+  Driver: {745a17a0-74d3-11d0-b6fe-00a0c90f57da}\0057 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_03\7&156acc9&0&0003\Device Parameters]
+  LegacyTouchScaling: 0 -> (absent)
+  SelectiveSuspendEnabled: [0 -> (absent)
+  AllowIdleIrpInD3: 1 -> (absent)
+  ExtPropDescSemaphore: 1 -> (absent)
+  VendorRevision: 0 -> (absent)
+  EnhancedPowerManagementEnabled: 1 -> (absent)
+  DeviceResetNotificationEnabled: 1 -> (absent)
+  RevisionId: 256 -> (absent)
+  WriteReportExSupported: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{53966cb1-4d46-4166-bf23-c522403cd495}]
+  UpperFilters: [partmgr -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\HID\VID_054C&PID_0CE6&MI_03\7&519de54&0&0000]
+  HardwareID: [HID\VID_054C&PID_0CE6&REV_0100&MI_03 HID\VID_054C&PID_0CE6&MI_03 HID\VID_054C&UP:0001_U:0005 HID_DEVICE_SYSTEM_GAME HID_DEVICE_UP:0001_U:0005 HID_DEVICE -> (absent)
+  ClassGUID: {745a17a0-74d3-11d0-b6fe-00a0c90f57da} -> (absent)
+  Mfg: @input.inf,%stdmfg%;(Standard system devices) -> (absent)
+  Capabilities: 224 -> (absent)
+  Driver: {745a17a0-74d3-11d0-b6fe-00a0c90f57da}\0058 -> (absent)
+  ConfigFlags: 0 -> (absent)
+  Address: 1 -> (absent)
+  ContainerID: {f2967216-452a-11f1-bf07-806e6f6e6963} -> (absent)
+  DeviceDesc: @input.inf,%hid_device_system_game%;HID-compliant game controller -> (absent)
+  CompatibleIDs: [ -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6\5&30741cdd&0&4\Device Parameters]
+  EnumerationRetryCount: 0 -> (absent)
+  SymbolicName: \??\USB#VID_054C&PID_0CE6#5&30741cdd&0&4#{a5dcbf10-6530-11d2-901f-00c04fb951ed} -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{ca3e7ab9-b4c3-4ae6-8251-579ef933890f}]
+  UpperFilters: [ksthunk -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{71a27cdd-812a-11d0-bec7-08002be2092f}]
+  UpperFilters: [volsnap -> (absent)
+  LowerFilters: [fvevol iorate rdyboost -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Services\hidusbf]
+  Start: 3 -> (absent)
+  Type: 1 -> (absent)
+  DisplayName: USB Mouse Rate Adjuster Lower Filter by SweetLow -> (absent)
+  ImagePath: \SystemRoot\system32\DRIVERS\hidusbf.sys -> (absent)
+  ErrorControl: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{36fc9e60-c465-11cf-8056-444553540000}\0009]
+  bInterval: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6\5&30741cdd&0&4\Device Parameters\Ceip]
+  DescriptorValidationInfo0: 0 -> (absent)
+  DescriptorValidationInfo3: 0 -> (absent)
+  PortInterconnectType: 0 -> (absent)
+  DescriptorValidationInfo2: 65536 -> (absent)
+  DescriptorValidationInfo1: 0 -> (absent)
+  DescriptorValidationInfo4: 0 -> (absent)
+  DeviceInformation: 8 -> (absent)
+  DescriptorValidationInfo6: 0 -> (absent)
+  DescriptorValidationInfo5: 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{36fc9e60-c465-11cf-8056-444553540000}\0012]
+  bInterval: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6\6&306893d8&0&4\Device Parameters\Ceip]
+  DescriptorValidationInfo0: 0 -> (absent)
+  DescriptorValidationInfo3: 0 -> (absent)
+  PortInterconnectType: 0 -> (absent)
+  DescriptorValidationInfo2: 65536 -> (absent)
+  DescriptorValidationInfo1: 0 -> (absent)
+  DescriptorValidationInfo4: 0 -> (absent)
+  DeviceInformation: 8 -> (absent)
+  DescriptorValidationInfo6: 0 -> (absent)
+  DescriptorValidationInfo5: 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{50dd5230-ba8a-11d1-bf5d-0000f805f530}]
+  UpperFilters: [scfilter -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6\6&306893d8&0&4\Device Parameters]
+  EnumerationRetryCount: 0 -> (absent)
+  SymbolicName: \??\USB#VID_054C&PID_0CE6#6&306893d8&0&4#{a5dcbf10-6530-11d2-901f-00c04fb951ed} -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96b-e325-11ce-bfc1-08002be10318}]
+  UpperFilters: [kbdclass -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_03\7&156acc9&0&0003]
+  DeviceDesc: @input.inf,%hid.devicedesc%;USB Input Device -> (absent)
+  Mfg: @input.inf,%stdmfg%;(Standard system devices) -> (absent)
+  LocationInformation: 0000.0014.0000.011.004.000.000.000.000 -> (absent)
+  ParentIdPrefix: 8&23a1f713&0 -> (absent)
+  Address: 7 -> (absent)
+  Capabilities: 128 -> (absent)
+  Service: HidUsb -> (absent)
+  ConfigFlags: 0 -> (absent)
+  HardwareID: [USB\VID_054C&PID_0CE6&REV_0100&MI_03 USB\VID_054C&PID_0CE6&MI_03 -> (absent)
+  ClassGUID: {745a17a0-74d3-11d0-b6fe-00a0c90f57da} -> (absent)
+  ContainerID: {bc197f67-423c-11f1-bef7-b1a30722f35c} -> (absent)
+  CompatibleIDs: [USB\COMPAT_VID_054c&Class_03&SubClass_00&Prot_00 USB\COMPAT_VID_054c&Class_03&SubClass_00 USB\COMPAT_VID_054c&Class_03 USB\Class_03&SubClass_00&Prot_00 USB\Class_03&SubClass_00 USB\Class_03 -> (absent)
+  Driver: {745a17a0-74d3-11d0-b6fe-00a0c90f57da}\0055 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_03\6&2ba514f0&0&0003\Device Parameters]
+  LegacyTouchScaling: 0 -> (absent)
+  SelectiveSuspendEnabled: [0 -> (absent)
+  AllowIdleIrpInD3: 1 -> (absent)
+  ExtPropDescSemaphore: 1 -> (absent)
+  VendorRevision: 0 -> (absent)
+  EnhancedPowerManagementEnabled: 1 -> (absent)
+  DeviceResetNotificationEnabled: 1 -> (absent)
+  RevisionId: 256 -> (absent)
+  WriteReportExSupported: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\HIDUSBF]
+  PatchUSBXHCI: 3 -> (absent)
+  PatchUSBPort: 1 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0000\GlobalSettings\SpdifOut]
+  ExternalSpdifReceiverSupportedSampleRates48000: [1 0 0 0 -> (absent)
+  ExternalSpdifReceiverSupportedSampleRates44100: [0 0 0 0 -> (absent)
+  ExternalSpdifReceiverSupportedSampleRates96000: [0 0 0 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{eec5ad98-8080-425f-922a-dabf3de3f69a}]
+  UpperFilters: [WpdUpFltr -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Enum\USB\VID_054C&PID_0CE6&MI_00\6&2ba514f0&0&0000\Device Parameters]
+  RevisionId: 256 -> (absent)
+  ExtPropDescSemaphore: 1 -> (absent)
+  VendorRevision: 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{53487c23-680f-4585-acc3-1f10d6777e82}]
+  UpperFilters: [partmgr -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0004\GlobalSettings\SpdifOut]
+  ExternalSpdifReceiverSupportedSampleRates48000: [1 0 0 0 -> (absent)
+  ExternalSpdifReceiverSupportedSampleRates44100: [0 0 0 0 -> (absent)
+  ExternalSpdifReceiverSupportedSampleRates96000: [0 0 0 0 -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96f-e325-11ce-bfc1-08002be10318}]
+  UpperFilters: [mouclass -> (absent)
+
+[HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}]
+  UpperFilters: [ksthunk -> (absent)
+
+# Differences count: 185

@@ -1,0 +1,39 @@
+{
+  "success": false,
+  "startedAt": "2026-06-01T18:36:03.247Z",
+  "endedAt": "2026-06-01T18:37:16.832Z",
+  "steps": {
+    "nip": {
+      "status": "success",
+      "log": "logs/nvidia-final/01-nip.log"
+    },
+    "digitalVibrance": {
+      "status": "success",
+      "value": 80,
+      "log": "logs/nvidia-final/02-digital-vibrance.log"
+    },
+    "display": {
+      "status": "success",
+      "log": "logs/nvidia-final/03-display.log",
+      "resolution": {
+        "status": "success",
+        "message": "appliquée (2560x1440)"
+      },
+      "refreshRate": {
+        "status": "success",
+        "message": "appliquée (240Hz)"
+      }
+    },
+    "panelSettings": {
+      "status": "error",
+      "label": "erreur",
+      "log": "logs/nvidia-final/04-panel-settings.log",
+      "children": {
+        "noScaling": "error",
+        "previewPerformance": "error",
+        "inverseTelecine": "error"
+      },
+      "verified": false
+    }
+  }
+}

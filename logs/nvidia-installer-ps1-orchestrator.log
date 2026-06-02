@@ -1,0 +1,298 @@
+﻿2026-05-24 10:29:34 [NVIDIA-ORCH] Orchestrator started (admin)
+2026-05-24 10:29:34 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:29:34 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:29:34 [NVIDIA-ORCH] NVIDIA window found hwnd=2164446 title='Programme d'installation NVIDIA'
+2026-05-24 10:29:34 [NVIDIA-ORCH] Page detection scores:
+2026-05-24 10:29:34 LicenseButtonVisible=true
+2026-05-24 10:29:34 HasExpress=false
+2026-05-24 10:29:34 HasCustom=false
+2026-05-24 10:29:34 HasNext=false
+2026-05-24 10:29:34 HasCustomOptionsTitle=false
+2026-05-24 10:29:34 HasCleanInstall=false
+2026-05-24 10:29:34 HasInstallButton=true
+2026-05-24 10:29:34 HasCloseButton=true
+2026-05-24 10:29:34 DetectedPage=License
+2026-05-24 10:29:35 [NVIDIA-ORCH] Page=License fingerprintLen=731
+2026-05-24 10:29:35 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:29:35 [NVIDIA-ORCH] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+2026-05-24 10:29:41 [NVIDIA-ORCH] Step 01 exit code: 0
+2026-05-24 10:29:41 [NVIDIA-ORCH] License transition complete
+2026-05-24 10:29:41 [NVIDIA-ORCH] Page detection scores:
+2026-05-24 10:29:41 LicenseButtonVisible=false
+2026-05-24 10:29:41 HasExpress=true
+2026-05-24 10:29:41 HasCustom=false
+2026-05-24 10:29:41 HasNext=true
+2026-05-24 10:29:41 HasCustomOptionsTitle=false
+2026-05-24 10:29:41 HasCleanInstall=false
+2026-05-24 10:29:41 HasInstallButton=true
+2026-05-24 10:29:41 HasCloseButton=true
+2026-05-24 10:29:41 DetectedPage=Install
+2026-05-24 10:29:41 [NVIDIA-ORCH] Page=Install fingerprintLen=520
+2026-05-24 10:29:41 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:29:41 [NVIDIA-ORCH] Running step 05: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\05-NVIDIA-Installer.ps1
+2026-05-24 10:29:47 [NVIDIA-ORCH] Step 05 exit code: 0
+2026-05-24 10:29:47 [NVIDIA-ORCH] Page detection scores:
+2026-05-24 10:29:47 LicenseButtonVisible=false
+2026-05-24 10:29:47 HasExpress=true
+2026-05-24 10:29:47 HasCustom=false
+2026-05-24 10:29:47 HasNext=true
+2026-05-24 10:29:47 HasCustomOptionsTitle=false
+2026-05-24 10:29:47 HasCleanInstall=false
+2026-05-24 10:29:47 HasInstallButton=true
+2026-05-24 10:29:47 HasCloseButton=true
+2026-05-24 10:29:47 DetectedPage=Install
+2026-05-24 10:39:51 [NVIDIA-ORCH] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 10:39:51 [NVIDIA-ORCH] ORCHESTRATOR VERSION = 2026-05-24-detection-v2
+2026-05-24 10:39:51 [NVIDIA-ORCH] ROOTDIR = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+2026-05-24 10:39:51 [NVIDIA-ORCH] PS1DIR = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 10:39:51 [NVIDIA-ORCH] Orchestrator started (admin)
+2026-05-24 10:39:51 [NVIDIA-ORCH] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 10:39:51 [NVIDIA-ORCH] ORCHESTRATOR VERSION = 2026-05-24-detection-v2
+2026-05-24 10:39:51 [NVIDIA-ORCH] ROOTDIR = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost
+2026-05-24 10:39:51 [NVIDIA-ORCH] PS1DIR = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 10:39:51 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:39:51 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:39:51 [NVIDIA-ORCH] NVIDIA window found hwnd=328098 title='Programme d'installation NVIDIA'
+2026-05-24 10:39:51 [NVIDIA-ORCH] Page detection scores:
+2026-05-24 10:39:51 LicenseButtonVisible=true
+2026-05-24 10:39:51 HasExpress=false
+2026-05-24 10:39:51 HasCustom=false
+2026-05-24 10:39:51 HasNext=true
+2026-05-24 10:39:51 HasInstallOptionsTitle=false
+2026-05-24 10:39:51 HasCustomOptionsTitle=false
+2026-05-24 10:39:51 HasCleanInstall=false
+2026-05-24 10:39:51 HasInstallButton=false
+2026-05-24 10:39:51 HasCloseButton=false
+2026-05-24 10:39:51 DetectedPage=License
+2026-05-24 10:39:51 [NVIDIA-ORCH] Page=License fingerprintLen=731
+2026-05-24 10:39:51 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:39:51 [NVIDIA-ORCH] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+2026-05-24 10:39:58 [NVIDIA-ORCH] Step 01 exit code: 0
+2026-05-24 10:39:58 [NVIDIA-ORCH] License transition complete
+2026-05-24 10:39:58 [NVIDIA-ORCH] Page detection scores:
+2026-05-24 10:39:58 LicenseButtonVisible=false
+2026-05-24 10:39:58 HasExpress=true
+2026-05-24 10:39:58 HasCustom=false
+2026-05-24 10:39:58 HasNext=true
+2026-05-24 10:39:58 HasInstallOptionsTitle=true
+2026-05-24 10:39:58 HasCustomOptionsTitle=false
+2026-05-24 10:39:58 HasCleanInstall=false
+2026-05-24 10:39:58 HasInstallButton=false
+2026-05-24 10:39:58 HasCloseButton=false
+2026-05-24 10:39:58 DetectedPage=InstallOptions
+2026-05-24 10:39:58 [NVIDIA-ORCH] Page=InstallOptions fingerprintLen=520
+2026-05-24 10:39:58 NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:39:58 [NVIDIA-ORCH] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+2026-05-24 10:40:00 [NVIDIA-ORCH] Step 02 exit code: 8
+2026-05-24 10:40:00 [NVIDIA-ORCH] Step 02 failed and page unchanged
+2026-05-24 10:40:00 [NVIDIA-ORCH] ERROR: Echec etape 02 - intervention manuelle requise.
+2026-05-24 10:40:00 NVIDIA_ORCH_RESULT=manual
+2026-05-24 10:44:36 [NVIDIA-ORCH-SIMPLE] Not admin - requesting elevation
+[NVIDIA-ORCH-SIMPLE] Not admin - requesting elevation
+2026-05-24 10:44:37 [NVIDIA-ORCH-SIMPLE] Orchestrator started
+[NVIDIA-ORCH-SIMPLE] Orchestrator started
+2026-05-24 10:44:37 [NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+[NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 10:44:37 [NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+[NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 10:44:37 NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:44:37 [NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=328098 title='Programme d'installation NVIDIA'
+[NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=328098 title='Programme d'installation NVIDIA'
+2026-05-24 10:44:37 [NVIDIA-ORCH-SIMPLE] ERROR: License page not detected
+[NVIDIA-ORCH-SIMPLE] ERROR: License page not detected
+2026-05-24 10:44:37 [NVIDIA-ORCH-SIMPLE] Visible texts:
+[NVIDIA-ORCH-SIMPLE] Visible texts:
+2026-05-24 10:44:37   - 'Vérification du système'
+  - 'Vérification du système'
+2026-05-24 10:44:37   - 'Contrat de licence'
+  - 'Contrat de licence'
+2026-05-24 10:44:37   - 'Options'
+  - 'Options'
+2026-05-24 10:44:37   - 'Installer'
+  - 'Installer'
+2026-05-24 10:44:37   - 'Terminer'
+  - 'Terminer'
+2026-05-24 10:44:37   - 'Pilote graphique NVIDIA'
+  - 'Pilote graphique NVIDIA'
+2026-05-24 10:44:37   - 'Version 596.49'
+  - 'Version 596.49'
+2026-05-24 10:44:37   - 'Le programme d'installation NVIDIA est terminé.'
+  - 'Le programme d'installation NVIDIA est terminé.'
+2026-05-24 10:44:37   - 'Liste des résultats'
+  - 'Liste des résultats'
+2026-05-24 10:44:37   - '&FERMER'
+  - '&FERMER'
+2026-05-24 10:44:37 NVIDIA_ORCH_RESULT=manual
+NVIDIA_ORCH_RESULT=manual
+NVIDIA_ORCH_RESULT=manual
+NVIDIA_TICK_RESULT=manual
+2026-05-24 10:51:36 [NVIDIA-ORCH-SIMPLE] Orchestrator started
+[NVIDIA-ORCH-SIMPLE] Orchestrator started
+2026-05-24 10:51:36 [NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+[NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 10:51:36 [NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+[NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 10:51:36 NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+2026-05-24 10:51:36 [NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=2033118 title='Programme d'installation NVIDIA'
+[NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=2033118 title='Programme d'installation NVIDIA'
+2026-05-24 10:51:36 [NVIDIA-ORCH-SIMPLE] License page detected
+[NVIDIA-ORCH-SIMPLE] License page detected
+2026-05-24 10:51:37 [NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+2026-05-24 10:51:43 [NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+2026-05-24 10:51:45 [NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+2026-05-24 10:51:47 [NVIDIA-ORCH-SIMPLE] Step 02 exit code: 8
+[NVIDIA-ORCH-SIMPLE] Step 02 exit code: 8
+2026-05-24 10:51:50 [NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+2026-05-24 10:51:55 [NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+2026-05-24 10:51:57 [NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+2026-05-24 10:51:59 [NVIDIA-ORCH-SIMPLE] Step 04 exit code: 2
+[NVIDIA-ORCH-SIMPLE] Step 04 exit code: 2
+2026-05-24 10:52:01 [NVIDIA-ORCH-SIMPLE] NVIDIA window closed, success.
+[NVIDIA-ORCH-SIMPLE] NVIDIA window closed, success.
+2026-05-24 10:52:01 NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_TICK_RESULT=finished
+2026-05-24 10:57:37 [NVIDIA-ORCH-SIMPLE] Orchestrator started
+[NVIDIA-ORCH-SIMPLE] Orchestrator started
+2026-05-24 10:57:37 [NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+[NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 10:57:37 [NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+[NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 10:57:37 NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+2026-05-24 11:00:18 [NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=3081654 title='Programme d'installation NVIDIA'
+[NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=3081654 title='Programme d'installation NVIDIA'
+2026-05-24 11:00:18 [NVIDIA-ORCH-SIMPLE] License page detected
+[NVIDIA-ORCH-SIMPLE] License page detected
+2026-05-24 11:00:19 [NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+2026-05-24 11:00:25 [NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+2026-05-24 11:00:27 [NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+2026-05-24 11:00:30 [NVIDIA-ORCH-SIMPLE] Step 02 exit code: 8
+[NVIDIA-ORCH-SIMPLE] Step 02 exit code: 8
+2026-05-24 11:00:32 [NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+2026-05-24 11:00:37 [NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+2026-05-24 11:00:39 [NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+2026-05-24 11:00:41 [NVIDIA-ORCH-SIMPLE] Step 04 exit code: 2
+[NVIDIA-ORCH-SIMPLE] Step 04 exit code: 2
+2026-05-24 11:00:43 [NVIDIA-ORCH-SIMPLE] NVIDIA window closed, success.
+[NVIDIA-ORCH-SIMPLE] NVIDIA window closed, success.
+2026-05-24 11:00:43 NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_TICK_RESULT=finished
+2026-05-24 11:24:20 [NVIDIA-ORCH-SIMPLE] Orchestrator started
+[NVIDIA-ORCH-SIMPLE] Orchestrator started
+2026-05-24 11:24:20 [NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+[NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 11:24:20 [NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+[NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 11:24:20 NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+2026-05-24 11:27:01 [NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=2425278 title='Programme d'installation NVIDIA'
+[NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=2425278 title='Programme d'installation NVIDIA'
+2026-05-24 11:27:01 [NVIDIA-ORCH-SIMPLE] License page detected
+[NVIDIA-ORCH-SIMPLE] License page detected
+2026-05-24 11:27:02 [NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+2026-05-24 11:27:08 [NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+2026-05-24 11:27:10 [NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+2026-05-24 11:27:15 [NVIDIA-ORCH-SIMPLE] Step 02 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 02 exit code: 0
+2026-05-24 11:27:18 [NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+2026-05-24 11:27:23 [NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+2026-05-24 11:27:25 [NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+2026-05-24 11:27:30 [NVIDIA-ORCH-SIMPLE] Step 04 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 04 exit code: 0
+2026-05-24 11:27:32 [NVIDIA-ORCH-SIMPLE] Running step 05: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\05-NVIDIA-Installer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 05: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\05-NVIDIA-Installer.ps1
+2026-05-24 11:27:34 [NVIDIA-ORCH-SIMPLE] Step 05 exit code: 2
+[NVIDIA-ORCH-SIMPLE] Step 05 exit code: 2
+2026-05-24 11:27:34 [NVIDIA-ORCH-SIMPLE] Waiting final page
+[NVIDIA-ORCH-SIMPLE] Waiting final page
+2026-05-24 11:27:34 NVIDIA_ORCH_RESULT=installing
+NVIDIA_ORCH_RESULT=installing
+NVIDIA_ORCH_RESULT=installing
+NVIDIA_TICK_RESULT=installing
+2026-05-24 11:29:12 [NVIDIA-ORCH-SIMPLE] Running step 06: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\06-NVIDIA-Fermer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 06: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\06-NVIDIA-Fermer.ps1
+2026-05-24 11:29:17 [NVIDIA-ORCH-SIMPLE] Step 06 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 06 exit code: 0
+2026-05-24 11:29:17 [NVIDIA-ORCH-SIMPLE] Done
+[NVIDIA-ORCH-SIMPLE] Done
+2026-05-24 11:29:17 NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_TICK_RESULT=finished
+2026-05-24 11:47:14 [NVIDIA-ORCH-SIMPLE] Orchestrator started
+[NVIDIA-ORCH-SIMPLE] Orchestrator started
+2026-05-24 11:47:14 [NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+[NVIDIA-ORCH-SIMPLE] ORCHESTRATOR FILE = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\nvidia-installer-ps1-orchestrator.ps1
+2026-05-24 11:47:14 [NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+[NVIDIA-ORCH-SIMPLE] ps1Dir = C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1
+2026-05-24 11:47:14 NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+NVIDIA_ORCH_RESULT=continue
+2026-05-24 11:50:01 [NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=2032056 title='Programme d'installation NVIDIA'
+[NVIDIA-ORCH-SIMPLE] NVIDIA window found hwnd=2032056 title='Programme d'installation NVIDIA'
+2026-05-24 11:50:01 [NVIDIA-ORCH-SIMPLE] License page detected
+[NVIDIA-ORCH-SIMPLE] License page detected
+2026-05-24 11:50:02 [NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 01: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\01-NVIDIA-Accepter-Continuer.ps1
+2026-05-24 11:50:08 [NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 01 exit code: 0
+2026-05-24 11:50:10 [NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 02: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\02-NVIDIA-Options-Personnalisee.ps1
+2026-05-24 11:50:15 [NVIDIA-ORCH-SIMPLE] Step 02 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 02 exit code: 0
+2026-05-24 11:50:17 [NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 03: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\03-NVIDIA-Options-Suivant.ps1
+2026-05-24 11:50:22 [NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 03 exit code: 0
+2026-05-24 11:50:24 [NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 04: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\04-NVIDIA-Options-Personnalisee-Suivant.ps1
+2026-05-24 11:50:30 [NVIDIA-ORCH-SIMPLE] Step 04 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 04 exit code: 0
+2026-05-24 11:50:32 [NVIDIA-ORCH-SIMPLE] Running step 05: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\05-NVIDIA-Installer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 05: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\05-NVIDIA-Installer.ps1
+2026-05-24 11:50:34 [NVIDIA-ORCH-SIMPLE] Step 05 exit code: 2
+[NVIDIA-ORCH-SIMPLE] Step 05 exit code: 2
+2026-05-24 11:50:34 [NVIDIA-ORCH-SIMPLE] Waiting final page
+[NVIDIA-ORCH-SIMPLE] Waiting final page
+2026-05-24 11:50:34 NVIDIA_ORCH_RESULT=installing
+NVIDIA_ORCH_RESULT=installing
+NVIDIA_ORCH_RESULT=installing
+NVIDIA_TICK_RESULT=installing
+2026-05-24 11:52:29 [NVIDIA-ORCH-SIMPLE] Running step 06: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\06-NVIDIA-Fermer.ps1
+[NVIDIA-ORCH-SIMPLE] Running step 06: C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\Scripts\NVIDIA-PS1\06-NVIDIA-Fermer.ps1
+2026-05-24 11:52:35 [NVIDIA-ORCH-SIMPLE] Step 06 exit code: 0
+[NVIDIA-ORCH-SIMPLE] Step 06 exit code: 0
+2026-05-24 11:52:35 [NVIDIA-ORCH-SIMPLE] Done
+[NVIDIA-ORCH-SIMPLE] Done
+2026-05-24 11:52:35 NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_ORCH_RESULT=finished
+NVIDIA_TICK_RESULT=finished

@@ -1,0 +1,768 @@
+2026-05-22 14:32:23 Début optimisation NVIDIA complète
+2026-05-22 14:32:40 Fin optimisation success=false
+2026-05-22 14:32:58 Début optimisation NVIDIA complète
+2026-05-22 14:33:47 Fin optimisation success=false
+2026-05-22 14:35:41 Début optimisation NVIDIA complète
+2026-05-22 14:36:38 Fin optimisation success=false
+2026-05-22 16:37:15 Début optimisation NVIDIA complète
+2026-05-22 16:37:32 Fin optimisation success=false
+2026-05-22 17:24:38 Début optimisation NVIDIA complète
+2026-05-22 19:24:55 [INFO] === NvidiaPanelClicker === task=ensure-panel-open
+2026-05-22 19:24:55 [INFO] Ã‰tape panneau NVIDIA : ouverture panneau
+2026-05-22 19:24:55 [INFO] Panneau NVIDIA dÃ©jÃ  ouvert : non
+2026-05-22 19:24:55 [INFO] Recherche nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testÃ© : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testÃ© : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testÃ© : C:\Windows\System32\nvcplui.exe
+2026-05-22 19:24:55 [INFO] Chemin testÃ© : C:\Program Files\NVIDIA Corporation (scan rÃ©cursif)
+2026-05-22 19:24:55 [INFO] Chemin testÃ© : C:\Program Files (x86)\NVIDIA Corporation (scan rÃ©cursif)
+2026-05-22 19:24:55 [ERROR] Aucun nvcplui.exe trouvÃ© â€” chemins testÃ©s : 5
+2026-05-22 19:24:55 [INFO]   testÃ© : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO]   testÃ© : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 19:24:55 [INFO]   testÃ© : C:\Windows\System32\nvcplui.exe
+2026-05-22 19:24:55 [INFO]   testÃ© : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-22 19:24:55 [INFO]   testÃ© : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-22 19:24:55 [ERROR] Panneau NVIDIA introuvable â€” nvcplui.exe non trouvÃ©
+2026-05-22 17:24:55 Fin optimisation success=false
+2026-05-22 17:36:43 Début optimisation NVIDIA complète
+2026-05-22 17:36:43 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 19:36:45 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 19:36:45 [INFO] OPEN_PANEL start
+2026-05-22 19:36:45 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 19:36:45 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 19:36:47 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 19:36:47 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:36:49 [INFO] OPEN_PANEL success
+2026-05-22 17:36:49 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 17:37:04 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 19:37:05 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 19:37:05 [INFO] OPEN_PANEL start
+2026-05-22 19:37:05 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 19:37:05 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 19:37:05 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 19:37:05 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:37:07 [INFO] OPEN_PANEL success
+2026-05-22 17:37:07 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 17:38:07 Fin optimisation success=false
+2026-05-22 18:10:20 Début optimisation NVIDIA complète
+2026-05-22 18:10:20 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 20:10:23 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:10:23 [INFO] OPEN_PANEL start
+2026-05-22 20:10:23 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 20:10:23 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 20:10:23 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:10:23 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:25 [INFO] OPEN_PANEL success
+2026-05-22 18:10:31 progress=0 En attente
+2026-05-22 18:10:31 progress=0 En attente
+2026-05-22 18:10:31 Début optimisation NVIDIA complète
+2026-05-22 18:10:31 progress=5 ouverture panneau NVIDIA
+2026-05-22 18:10:31 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 20:10:32 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:10:32 [INFO] OPEN_PANEL start
+2026-05-22 20:10:32 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 20:10:32 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:10:33 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:10:33 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:35 [INFO] OPEN_PANEL success
+2026-05-22 18:10:35 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 18:10:35 progress=15 profil NVIDIA (.nip)
+2026-05-22 18:10:47 progress=30 éclat numérique 80 %
+2026-05-22 18:10:49 progress=45 résolution / fréquence
+2026-05-22 18:10:50 progress=65 préparation réglages panneau NVIDIA
+2026-05-22 18:10:50 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 20:10:51 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:10:51 [INFO] OPEN_PANEL start
+2026-05-22 20:10:51 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 20:10:51 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 20:10:51 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:10:52 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:10:53 [INFO] OPEN_PANEL success
+2026-05-22 18:10:53 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 18:10:53 progress=65 réglages panneau NVIDIA — pas de mise à l'échelle
+2026-05-22 18:10:53 progress=65 no-scaling
+2026-05-22 18:11:06 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 18:11:06 progress=80 preview-performance
+2026-05-22 18:11:24 progress=0 En attente
+2026-05-22 18:11:24 progress=0 En attente
+2026-05-22 18:11:24 Début optimisation NVIDIA complète
+2026-05-22 18:11:24 progress=5 ouverture panneau NVIDIA
+2026-05-22 18:11:24 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 20:11:25 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:11:25 [INFO] OPEN_PANEL start
+2026-05-22 20:11:25 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 20:11:25 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:11:26 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:11:27 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:11:28 [INFO] OPEN_PANEL success
+2026-05-22 18:11:29 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 18:11:29 progress=15 profil NVIDIA (.nip)
+2026-05-22 18:11:41 progress=30 éclat numérique 80 %
+2026-05-22 18:11:42 progress=45 résolution / fréquence
+2026-05-22 18:11:44 progress=65 préparation réglages panneau NVIDIA
+2026-05-22 18:11:44 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 20:11:45 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:11:45 [INFO] OPEN_PANEL start
+2026-05-22 20:11:45 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 20:11:45 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 20:11:45 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:11:45 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:11:47 [INFO] OPEN_PANEL success
+2026-05-22 18:11:47 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 18:11:47 progress=65 réglages panneau NVIDIA — pas de mise à l'échelle
+2026-05-22 18:11:47 progress=65 no-scaling
+2026-05-22 18:11:59 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 18:11:59 progress=80 preview-performance
+2026-05-22 18:12:15 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-22 18:12:15 progress=95 inverse-telecine
+2026-05-22 18:13:10 progress=100 optimisation terminée
+2026-05-22 18:13:10 Fin optimisation success=true
+2026-05-22 18:13:10 Fenêtre Unreal au premier plan
+2026-05-22 18:20:19 progress=0 En attente
+2026-05-22 18:20:19 No second HTA instance should be launched
+2026-05-22 18:20:19 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-22 18:20:19 Début optimisation NVIDIA complète
+2026-05-22 18:20:19 progress=5 Ouverture panneau NVIDIA
+2026-05-22 18:20:19 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 20:20:20 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:20:20 [INFO] OPEN_PANEL start
+2026-05-22 20:20:20 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 20:20:20 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:20:21 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:20:21 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:20:23 [INFO] OPEN_PANEL success
+2026-05-22 18:20:23 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 18:20:23 progress=15 Profil NVIDIA (.nip)
+2026-05-22 18:20:36 progress=30 Éclat numérique 80 %
+2026-05-22 18:20:37 progress=45 Résolution / fréquence
+2026-05-22 18:20:39 progress=65 Réglages panneau NVIDIA
+2026-05-22 18:20:39 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 20:20:40 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:20:40 [INFO] OPEN_PANEL start
+2026-05-22 20:20:40 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 20:20:40 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 20:20:40 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:20:40 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:20:42 [INFO] OPEN_PANEL success
+2026-05-22 18:20:42 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 18:20:42 progress=65 panel settings
+2026-05-22 18:20:54 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 18:20:54 progress=80 preview-performance
+2026-05-22 18:21:10 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-22 18:21:10 progress=95 inverse-telecine
+2026-05-22 18:21:43 progress=100 Optimisation NVIDIA complète terminée
+2026-05-22 18:21:43 Fin optimisation success=true
+2026-05-22 18:21:43 No second HTA instance should be launched
+2026-05-22 18:21:43 Unreal.hta relaunch prevented (focus-end)
+2026-05-22 18:21:43 Fenêtre Unreal au premier plan (instance courante)
+2026-05-22 18:30:53 progress=0 En attente
+2026-05-22 18:30:53 No second HTA instance should be launched
+2026-05-22 18:30:53 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-22 18:30:53 Début optimisation NVIDIA complète
+2026-05-22 18:30:53 experimentalKeepUnrealInFrontDuringPanelAutomation=true
+2026-05-22 18:30:53 Mode expérimental actif — Unreal devant, panneau NVIDIA derrière
+2026-05-22 18:30:53 progress=5 Ouverture panneau NVIDIA
+2026-05-22 18:30:54 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 20:30:54 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:30:54 [INFO] OPEN_PANEL start
+2026-05-22 20:30:54 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 20:30:54 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:30:56 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:30:56 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:30:57 [INFO] OPEN_PANEL success
+2026-05-22 18:30:58 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 18:30:58 progress=15 Profil NVIDIA (.nip)
+2026-05-22 18:31:10 progress=30 Éclat numérique 80 %
+2026-05-22 18:31:12 progress=45 Résolution / fréquence
+2026-05-22 18:31:13 progress=65 Réglages panneau NVIDIA
+2026-05-22 18:31:13 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 20:31:14 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:31:14 [INFO] OPEN_PANEL start
+2026-05-22 20:31:14 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 20:31:14 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 20:31:14 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:31:15 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:31:16 [INFO] OPEN_PANEL success
+2026-05-22 18:31:17 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 18:31:17 panneau NVIDIA ouvert
+2026-05-22 18:31:17 Mode expérimental — panneau laissé ouvert derrière Unreal
+2026-05-22 18:31:17 No second HTA instance should be launched
+2026-05-22 18:31:17 Unreal.hta relaunch prevented (focus-end)
+2026-05-22 18:31:17 Fenêtre Unreal au premier plan (instance courante)
+2026-05-22 18:31:17 Unreal remis devant avant réglages panneau : oui
+2026-05-22 18:31:17 progress=65 panel settings
+2026-05-22 18:31:29 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 18:31:29 progress=80 preview-performance
+2026-05-22 18:32:04 progress=0 En attente
+2026-05-22 18:32:04 No second HTA instance should be launched
+2026-05-22 18:32:04 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-22 18:32:04 Début optimisation NVIDIA complète
+2026-05-22 18:32:04 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-22 18:32:04 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-22 18:32:04 progress=5 Ouverture panneau NVIDIA
+2026-05-22 18:32:04 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 20:32:05 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:32:05 [INFO] OPEN_PANEL start
+2026-05-22 20:32:05 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 20:32:05 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 20:32:06 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:32:07 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:32:08 [INFO] OPEN_PANEL success
+2026-05-22 18:32:09 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 18:32:09 progress=15 Profil NVIDIA (.nip)
+2026-05-22 18:32:21 progress=30 Éclat numérique 80 %
+2026-05-22 18:32:22 progress=45 Résolution / fréquence
+2026-05-22 18:32:24 progress=65 Réglages panneau NVIDIA
+2026-05-22 18:32:24 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 20:32:25 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 20:32:25 [INFO] OPEN_PANEL start
+2026-05-22 20:32:25 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 20:32:25 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 20:32:25 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 20:32:25 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:32:27 [INFO] OPEN_PANEL success
+2026-05-22 18:32:27 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 18:32:27 panneau NVIDIA ouvert
+2026-05-22 18:32:27 Unreal remis devant avant réglages panneau : non
+2026-05-22 18:32:27 progress=65 panel settings
+2026-05-22 18:32:39 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 18:32:39 progress=80 preview-performance
+2026-05-22 18:32:55 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-22 18:32:55 progress=95 inverse-telecine
+2026-05-22 18:33:31 résultat no-scaling=success
+2026-05-22 18:33:31 résultat preview-performance=success
+2026-05-22 18:33:31 résultat inverse-telecine=success
+2026-05-22 18:33:31 progress=100 Optimisation NVIDIA complète terminée
+2026-05-22 18:33:31 Fin optimisation success=true
+2026-05-22 18:33:31 No second HTA instance should be launched
+2026-05-22 18:33:31 Unreal.hta relaunch prevented (focus-end)
+2026-05-22 18:33:31 Fenêtre Unreal au premier plan (instance courante)
+2026-05-22 19:00:00 progress=0 En attente
+2026-05-22 19:00:00 No second HTA instance should be launched
+2026-05-22 19:00:00 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-22 19:00:00 Début optimisation NVIDIA complète
+2026-05-22 19:00:00 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-22 19:00:00 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-22 19:00:00 progress=5 Ouverture panneau NVIDIA
+2026-05-22 19:00:00 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 21:00:02 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:00:02 [INFO] OPEN_PANEL start
+2026-05-22 21:00:02 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 21:00:02 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 21:00:03 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 21:00:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:00:05 [INFO] OPEN_PANEL success
+2026-05-22 19:00:05 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 19:00:05 progress=15 Profil NVIDIA (.nip)
+2026-05-22 19:00:18 progress=30 Éclat numérique 80 %
+2026-05-22 19:00:19 progress=45 Résolution / fréquence
+2026-05-22 19:00:21 progress=65 Réglages panneau NVIDIA
+2026-05-22 19:00:21 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 21:00:22 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:00:22 [INFO] OPEN_PANEL start
+2026-05-22 21:00:22 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 21:00:22 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 21:00:22 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 21:00:22 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:00:24 [INFO] OPEN_PANEL success
+2026-05-22 19:00:24 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 19:00:24 panneau NVIDIA ouvert
+2026-05-22 19:00:24 Unreal remis devant avant réglages panneau : non
+2026-05-22 19:00:24 progress=65 panel settings
+2026-05-22 19:00:36 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 19:00:36 progress=80 preview-performance
+2026-05-22 19:00:52 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-22 19:00:52 progress=95 inverse-telecine
+2026-05-22 19:01:21 résultat no-scaling=applied
+2026-05-22 19:01:21 résultat preview-performance=applied
+2026-05-22 19:01:21 résultat inverse-telecine=error
+2026-05-22 19:01:21 progress=100 Optimisation NVIDIA complète terminée
+2026-05-22 19:01:21 Progression 100 %
+2026-05-22 19:01:21 Fermeture panneau NVIDIA demandée
+2026-05-22 21:01:23 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-22 21:01:23 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-22 21:01:23 [INFO] Panneau NVIDIA fermÃ© : oui
+2026-05-22 19:06:13 progress=0 En attente
+2026-05-22 19:06:13 No second HTA instance should be launched
+2026-05-22 19:06:13 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-22 19:06:13 Début optimisation NVIDIA complète
+2026-05-22 19:06:13 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-22 19:06:13 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-22 19:06:13 progress=5 Ouverture panneau NVIDIA
+2026-05-22 19:06:13 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 21:06:15 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:06:15 [INFO] OPEN_PANEL start
+2026-05-22 21:06:15 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 21:06:15 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 21:06:16 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 21:06:16 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:06:18 [INFO] OPEN_PANEL success
+2026-05-22 19:06:18 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 19:06:18 progress=15 Profil NVIDIA (.nip)
+2026-05-22 19:06:31 progress=30 Éclat numérique 80 %
+2026-05-22 19:06:32 progress=45 Résolution / fréquence
+2026-05-22 19:06:34 progress=65 Réglages panneau NVIDIA
+2026-05-22 19:06:34 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 21:06:35 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 21:06:35 [INFO] OPEN_PANEL start
+2026-05-22 21:06:35 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 21:06:35 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 21:06:35 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 21:06:35 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:06:37 [INFO] OPEN_PANEL success
+2026-05-22 19:06:37 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 19:06:37 panneau NVIDIA ouvert
+2026-05-22 19:06:37 Unreal remis devant avant réglages panneau : non
+2026-05-22 19:06:37 progress=65 panel settings
+2026-05-22 19:06:49 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 19:06:49 progress=80 preview-performance
+2026-05-22 19:07:05 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-22 19:07:05 progress=95 inverse-telecine
+2026-05-22 19:07:36 résultat no-scaling=applied
+2026-05-22 19:07:36 résultat preview-performance=applied
+2026-05-22 19:07:36 résultat inverse-telecine=error
+2026-05-22 19:07:36 progress=100 Optimisation NVIDIA complète terminée
+2026-05-22 19:07:36 Progression 100 %
+2026-05-22 19:07:36 Unreal laissé ouvert
+2026-05-22 19:07:36 Fermeture panneau NVIDIA demandée
+2026-05-22 21:07:37 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-22 21:07:37 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-22 21:07:37 [INFO] Unreal laissÃ© ouvert
+2026-05-22 21:07:38 [INFO] nvcplui.exe fermÃ© non
+2026-05-22 21:07:38 [INFO] Panneau NVIDIA fermÃ© : oui
+2026-05-22 19:07:38 nvcplui.exe fermé non
+2026-05-22 19:07:38 Panneau NVIDIA fermé : oui
+2026-05-22 19:07:38 No second HTA instance should be launched
+2026-05-22 19:07:38 Unreal.hta relaunch prevented (focus-end)
+2026-05-22 19:07:38 Fenêtre Unreal au premier plan (instance courante)
+2026-05-22 19:07:38 Unreal remis au premier plan oui
+2026-05-22 19:07:39 Fin optimisation success=false
+2026-05-22 20:04:13 progress=0 En attente
+2026-05-22 20:04:13 No second HTA instance should be launched
+2026-05-22 20:04:13 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-22 20:04:13 Début optimisation NVIDIA complète
+2026-05-22 20:04:13 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-22 20:04:13 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-22 20:04:13 progress=5 Ouverture panneau NVIDIA
+2026-05-22 20:04:14 OPEN_PANEL appelé au début optimisation complète
+2026-05-22 22:04:14 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 22:04:15 [INFO] OPEN_PANEL start
+2026-05-22 22:04:15 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-22 22:04:15 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-22 22:04:15 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 22:04:15 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-22 22:04:17 [INFO] OPEN_PANEL success
+2026-05-22 20:04:17 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-22 20:04:17 progress=15 Profil NVIDIA (.nip)
+2026-05-22 20:04:30 progress=30 Éclat numérique 80 %
+2026-05-22 20:04:31 progress=45 Résolution / fréquence
+2026-05-22 20:04:33 progress=65 Réglages panneau NVIDIA
+2026-05-22 20:04:33 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-22 22:04:34 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-22 22:04:34 [INFO] OPEN_PANEL start
+2026-05-22 22:04:34 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-22 22:04:34 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-22 22:04:34 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-22 22:04:34 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-22 22:04:36 [INFO] OPEN_PANEL success
+2026-05-22 20:04:36 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-22 20:04:36 panneau NVIDIA ouvert
+2026-05-22 20:04:36 Unreal remis devant avant réglages panneau : non
+2026-05-22 20:04:36 progress=65 panel settings
+2026-05-22 20:04:48 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-22 20:04:48 progress=80 preview-performance
+2026-05-22 20:05:04 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-22 20:05:04 progress=95 inverse-telecine
+2026-05-22 20:05:24 résultat no-scaling=applied
+2026-05-22 20:05:24 résultat preview-performance=applied
+2026-05-22 20:05:24 résultat inverse-telecine=applied
+2026-05-22 20:05:24 progress=100 Optimisation NVIDIA complète terminée
+2026-05-22 20:05:24 Progression 100 %
+2026-05-22 20:05:24 Unreal laissé ouvert
+2026-05-22 20:05:24 Fermeture panneau NVIDIA demandée
+2026-05-22 22:05:26 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-22 22:05:26 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-22 22:05:26 [INFO] Unreal laissÃ© ouvert
+2026-05-22 22:05:26 [INFO] nvcplui.exe fermÃ© non
+2026-05-22 22:05:26 [INFO] Panneau NVIDIA fermÃ© : oui
+2026-05-22 20:05:27 nvcplui.exe fermé non
+2026-05-22 20:05:27 Panneau NVIDIA fermé : oui
+2026-05-22 20:05:27 No second HTA instance should be launched
+2026-05-22 20:05:27 Unreal.hta relaunch prevented (focus-end)
+2026-05-22 20:05:27 Fenêtre Unreal au premier plan (instance courante)
+2026-05-22 20:05:27 Unreal remis au premier plan oui
+2026-05-22 20:05:27 Fin optimisation success=true
+2026-05-23 06:03:53 progress=0 En attente
+2026-05-23 06:03:53 No second HTA instance should be launched
+2026-05-23 06:03:53 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-23 06:03:54 Début optimisation NVIDIA complète
+2026-05-23 06:03:54 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-23 06:03:54 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-23 06:03:54 progress=5 Ouverture panneau NVIDIA
+2026-05-23 06:03:54 OPEN_PANEL appelé au début optimisation complète
+2026-05-23 08:03:55 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 08:03:55 [INFO] OPEN_PANEL start
+2026-05-23 08:03:55 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-23 08:03:55 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 08:04:04 [INFO] fenÃªtre trouvÃ©e : non
+2026-05-23 08:04:04 [INFO] mÃ©thode testÃ©e : MÃ©thode 5 â€” PATH nvcplui.exe
+2026-05-23 08:04:04 [INFO] chemin lancÃ© : nvcplui.exe
+2026-05-23 08:04:04 [WARN] lancement Ã©chouÃ© : An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spÃ©cifiÃ© est introuvable.
+2026-05-23 08:04:12 [INFO] fenÃªtre trouvÃ©e : non
+2026-05-23 08:04:12 [ERROR] OPEN_PANEL error
+2026-05-23 08:04:12 [ERROR] Panneau NVIDIA : aucune mÃ©thode n'a ouvert la fenÃªtre
+2026-05-23 06:04:31 progress=0 En attente
+2026-05-23 06:04:31 No second HTA instance should be launched
+2026-05-23 06:04:31 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-23 06:04:31 Début optimisation NVIDIA complète
+2026-05-23 06:04:31 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-23 06:04:31 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-23 06:04:31 progress=5 Ouverture panneau NVIDIA
+2026-05-23 06:04:31 OPEN_PANEL appelé au début optimisation complète
+2026-05-23 08:04:32 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 08:04:32 [INFO] OPEN_PANEL start
+2026-05-23 08:04:32 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-23 08:04:32 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 08:04:40 [INFO] fenÃªtre trouvÃ©e : non
+2026-05-23 08:04:40 [INFO] mÃ©thode testÃ©e : MÃ©thode 5 â€” PATH nvcplui.exe
+2026-05-23 08:04:40 [INFO] chemin lancÃ© : nvcplui.exe
+2026-05-23 08:04:40 [WARN] lancement Ã©chouÃ© : An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spÃ©cifiÃ© est introuvable.
+2026-05-23 08:04:48 [INFO] fenÃªtre trouvÃ©e : non
+2026-05-23 08:04:48 [ERROR] OPEN_PANEL error
+2026-05-23 08:04:48 [ERROR] Panneau NVIDIA : aucune mÃ©thode n'a ouvert la fenÃªtre
+2026-05-23 06:04:48 OPEN_PANEL error (OPEN_PANEL appelé au début optimisation complète)
+2026-05-23 06:04:48 OPEN_PANEL début en erreur (continue) : Panneau NVIDIA : aucune méthode n'a ouvert la fenêtre
+2026-05-23 06:04:48 Vérification licence panneau NVIDIA
+2026-05-23 08:04:49 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-23 08:04:49 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-23 08:04:53 [INFO] [NVIDIA Control Panel] Aucune licence dÃ©tectÃ©e, continuitÃ© normale.
+2026-05-23 06:04:53 [NVIDIA Control Panel] Aucune licence détectée, continuité normale.
+2026-05-23 06:04:53 progress=15 Profil NVIDIA (.nip)
+2026-05-23 06:05:20 progress=30 Éclat numérique 80 %
+2026-05-23 06:05:21 progress=45 Résolution / fréquence
+2026-05-23 06:05:23 progress=65 Réglages panneau NVIDIA
+2026-05-23 06:05:23 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-23 08:05:24 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 08:05:24 [INFO] OPEN_PANEL start
+2026-05-23 08:05:24 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-23 08:05:24 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 08:05:32 [INFO] fenÃªtre trouvÃ©e : non
+2026-05-23 08:05:32 [INFO] mÃ©thode testÃ©e : MÃ©thode 5 â€” PATH nvcplui.exe
+2026-05-23 08:05:32 [INFO] chemin lancÃ© : nvcplui.exe
+2026-05-23 08:05:32 [WARN] lancement Ã©chouÃ© : An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spÃ©cifiÃ© est introuvable.
+2026-05-23 08:05:40 [INFO] fenÃªtre trouvÃ©e : non
+2026-05-23 08:05:40 [ERROR] OPEN_PANEL error
+2026-05-23 08:05:40 [ERROR] Panneau NVIDIA : aucune mÃ©thode n'a ouvert la fenÃªtre
+2026-05-23 06:05:41 OPEN_PANEL error (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-23 06:05:41 panneau NVIDIA ouvert
+2026-05-23 06:05:41 Unreal remis devant avant réglages panneau : non
+2026-05-23 06:05:41 progress=65 panel settings
+2026-05-23 06:05:42 progress=100 Optimisation NVIDIA complète terminée
+2026-05-23 06:05:42 Progression 100 %
+2026-05-23 06:05:42 Unreal laissé ouvert
+2026-05-23 06:05:42 Fermeture panneau NVIDIA demandée
+2026-05-23 08:05:43 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-23 08:05:43 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-23 08:05:43 [INFO] Unreal laissÃ© ouvert
+2026-05-23 08:05:43 [INFO] nvcplui.exe fermÃ© non
+2026-05-23 08:05:43 [INFO] Panneau NVIDIA fermÃ© : oui (dÃ©jÃ  absent)
+2026-05-23 06:05:44 nvcplui.exe fermé non
+2026-05-23 06:05:44 Panneau NVIDIA fermé : oui
+2026-05-23 06:05:44 No second HTA instance should be launched
+2026-05-23 06:05:44 Unreal.hta relaunch prevented (focus-end)
+2026-05-23 06:05:44 Fenêtre Unreal au premier plan (instance courante)
+2026-05-23 06:05:44 Unreal remis au premier plan oui
+2026-05-23 06:05:44 Fin optimisation success=false
+2026-05-23 08:09:15 progress=0 En attente
+2026-05-23 08:09:15 No second HTA instance should be launched
+2026-05-23 08:09:15 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-23 08:09:15 Début optimisation NVIDIA complète
+2026-05-23 08:09:15 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-23 08:09:15 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-23 08:09:15 progress=5 Ouverture panneau NVIDIA
+2026-05-23 08:09:15 OPEN_PANEL appelé au début optimisation complète
+2026-05-23 10:09:16 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 10:09:16 [INFO] OPEN_PANEL start
+2026-05-23 10:09:16 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-23 10:09:16 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 10:09:16 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-23 10:09:16 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 10:09:18 [INFO] OPEN_PANEL success
+2026-05-23 08:09:18 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-23 08:09:18 Vérification licence panneau NVIDIA
+2026-05-23 10:09:19 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-23 10:09:19 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-23 10:09:20 [INFO] [NVIDIA Control Panel] Licence dÃ©tectÃ©e.
+2026-05-23 10:09:21 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 10:09:21 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliquÃ©.
+2026-05-23 08:09:22 [NVIDIA Control Panel] Licence détectée.
+2026-05-23 08:09:22 [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-23 08:09:22 progress=15 Profil NVIDIA (.nip)
+2026-05-23 08:09:34 progress=30 Éclat numérique 80 %
+2026-05-23 08:09:36 progress=45 Résolution / fréquence
+2026-05-23 08:09:38 progress=65 Réglages panneau NVIDIA
+2026-05-23 08:09:38 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-23 10:09:39 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 10:09:39 [INFO] OPEN_PANEL start
+2026-05-23 10:09:39 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-23 10:09:39 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-23 10:09:39 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-23 10:09:40 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 10:09:41 [INFO] OPEN_PANEL success
+2026-05-23 08:09:41 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-23 08:09:41 panneau NVIDIA ouvert
+2026-05-23 08:09:41 Unreal remis devant avant réglages panneau : non
+2026-05-23 08:09:41 progress=65 panel settings
+2026-05-23 08:09:53 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-23 08:09:53 progress=80 preview-performance
+2026-05-23 08:10:09 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-23 08:10:09 progress=95 inverse-telecine
+2026-05-23 08:10:45 résultat no-scaling=applied
+2026-05-23 08:10:45 résultat preview-performance=applied
+2026-05-23 08:10:45 résultat inverse-telecine=applied
+2026-05-23 08:10:45 progress=100 Optimisation NVIDIA complète terminée
+2026-05-23 08:10:45 Progression 100 %
+2026-05-23 08:10:45 Unreal laissé ouvert
+2026-05-23 08:10:45 Fermeture panneau NVIDIA demandée
+2026-05-23 10:10:46 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-23 10:10:46 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-23 10:10:46 [INFO] Unreal laissÃ© ouvert
+2026-05-23 10:10:47 [INFO] nvcplui.exe fermÃ© non
+2026-05-23 10:10:47 [INFO] Panneau NVIDIA fermÃ© : oui
+2026-05-23 08:10:48 nvcplui.exe fermé non
+2026-05-23 08:10:48 Panneau NVIDIA fermé : oui
+2026-05-23 08:10:48 No second HTA instance should be launched
+2026-05-23 08:10:48 Unreal.hta relaunch prevented (focus-end)
+2026-05-23 08:10:48 Fenêtre Unreal au premier plan (instance courante)
+2026-05-23 08:10:48 Unreal remis au premier plan oui
+2026-05-23 08:10:48 Fin optimisation success=true
+2026-05-23 17:07:20 progress=0 En attente
+2026-05-23 17:07:20 No second HTA instance should be launched
+2026-05-23 17:07:20 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-23 17:07:20 Début optimisation NVIDIA complète
+2026-05-23 17:07:20 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-23 17:07:20 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-23 17:07:20 progress=5 Ouverture panneau NVIDIA
+2026-05-23 17:07:20 OPEN_PANEL appelé au début optimisation complète
+2026-05-23 19:07:22 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 19:07:22 [INFO] OPEN_PANEL start
+2026-05-23 19:07:22 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-23 19:07:22 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-23 19:07:23 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-23 19:07:23 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 19:07:24 [INFO] OPEN_PANEL success
+2026-05-23 17:07:25 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-23 17:07:25 Vérification licence panneau NVIDIA
+2026-05-23 19:07:25 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-23 19:07:25 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-23 19:07:26 [INFO] [NVIDIA Control Panel] Licence dÃ©tectÃ©e.
+2026-05-23 19:07:27 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-23 19:07:27 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliquÃ©.
+2026-05-23 17:07:28 [NVIDIA Control Panel] Licence détectée.
+2026-05-23 17:07:28 [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-23 17:07:28 progress=15 Profil NVIDIA (.nip)
+2026-05-23 17:07:41 progress=30 Éclat numérique 80 %
+2026-05-23 17:07:43 progress=45 Résolution / fréquence
+2026-05-23 17:07:45 progress=65 Réglages panneau NVIDIA
+2026-05-23 17:07:45 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-23 19:07:46 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-23 19:07:46 [INFO] OPEN_PANEL start
+2026-05-23 19:07:46 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-23 19:07:46 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-23 19:07:46 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-23 19:07:46 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 19:07:48 [INFO] OPEN_PANEL success
+2026-05-23 17:07:48 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-23 17:07:48 panneau NVIDIA ouvert
+2026-05-23 17:07:48 Unreal remis devant avant réglages panneau : non
+2026-05-23 17:07:48 progress=65 panel settings
+2026-05-23 17:08:00 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-23 17:08:00 progress=80 preview-performance
+2026-05-23 17:08:16 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-23 17:08:16 progress=95 inverse-telecine
+2026-05-23 17:08:45 résultat no-scaling=applied
+2026-05-23 17:08:45 résultat preview-performance=applied
+2026-05-23 17:08:45 résultat inverse-telecine=applied
+2026-05-23 17:08:45 progress=100 Optimisation NVIDIA complète terminée
+2026-05-23 17:08:45 Progression 100 %
+2026-05-23 17:08:45 Unreal laissé ouvert
+2026-05-23 17:08:45 Fermeture panneau NVIDIA demandée
+2026-05-23 19:08:46 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-23 19:08:46 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-23 19:08:46 [INFO] Unreal laissÃ© ouvert
+2026-05-23 19:08:46 [INFO] nvcplui.exe fermÃ© non
+2026-05-23 19:08:46 [INFO] Panneau NVIDIA fermÃ© : oui (dÃ©jÃ  absent)
+2026-05-23 17:08:47 nvcplui.exe fermé non
+2026-05-23 17:08:47 Panneau NVIDIA fermé : oui
+2026-05-23 17:08:47 No second HTA instance should be launched
+2026-05-23 17:08:47 Unreal.hta relaunch prevented (focus-end)
+2026-05-23 17:08:47 Fenêtre Unreal au premier plan (instance courante)
+2026-05-23 17:08:47 Unreal remis au premier plan oui
+2026-05-23 17:08:47 Fin optimisation success=true
+2026-05-24 09:29:42 progress=0 En attente
+2026-05-24 09:29:42 No second HTA instance should be launched
+2026-05-24 09:29:42 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-24 09:29:42 Début optimisation NVIDIA complète
+2026-05-24 09:29:42 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-24 09:29:42 Mode fiable — panneau NVIDIA visible au premier plan
+2026-05-24 09:29:42 progress=5 Ouverture panneau NVIDIA
+2026-05-24 09:29:43 OPEN_PANEL appelé au début optimisation complète
+2026-05-24 11:29:45 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-24 11:29:45 [INFO] OPEN_PANEL start
+2026-05-24 11:29:45 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-24 11:29:45 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-24 11:29:45 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-24 11:29:45 [INFO] WINDOW rect=-8,-8 1936x1096
+2026-05-24 11:29:47 [INFO] OPEN_PANEL success
+2026-05-24 09:29:47 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-24 09:29:47 Vérification licence panneau NVIDIA
+2026-05-24 11:29:48 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-24 11:29:48 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-24 11:29:49 [INFO] [NVIDIA Control Panel] Licence dÃ©tectÃ©e.
+2026-05-24 11:29:49 [INFO] WINDOW rect=-8,-8 1936x1096
+2026-05-24 11:29:50 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliquÃ©.
+2026-05-24 09:29:51 [NVIDIA Control Panel] Licence détectée.
+2026-05-24 09:29:51 [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-24 09:29:51 progress=15 Profil NVIDIA (.nip)
+2026-05-24 09:30:04 progress=30 Éclat numérique 80 %
+2026-05-24 09:30:06 progress=45 Résolution / fréquence
+2026-05-24 09:30:09 progress=65 Réglages panneau NVIDIA
+2026-05-24 09:30:09 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-24 11:30:10 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-24 11:30:10 [INFO] OPEN_PANEL start
+2026-05-24 11:30:10 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-24 11:30:10 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-24 11:30:10 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-24 11:30:11 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-24 11:30:12 [INFO] OPEN_PANEL success
+2026-05-24 09:30:12 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-24 09:30:12 panneau NVIDIA ouvert
+2026-05-24 09:30:12 Unreal remis devant avant réglages panneau : non
+2026-05-24 09:30:12 progress=65 panel settings
+2026-05-24 09:30:24 progress=80 réglages panneau NVIDIA — mode performance
+2026-05-24 09:30:24 progress=80 preview-performance
+2026-05-24 09:30:40 progress=95 réglages panneau NVIDIA — téléciné inversée
+2026-05-24 09:30:40 progress=95 inverse-telecine
+2026-05-24 09:31:09 résultat no-scaling=applied
+2026-05-24 09:31:09 résultat preview-performance=applied
+2026-05-24 09:31:09 résultat inverse-telecine=applied
+2026-05-24 09:31:09 progress=100 Optimisation NVIDIA complète terminée
+2026-05-24 09:31:09 Progression 100 %
+2026-05-24 09:31:09 Unreal laissé ouvert
+2026-05-24 09:31:09 Fermeture panneau NVIDIA demandée
+2026-05-24 11:31:10 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-05-24 11:31:10 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-05-24 11:31:10 [INFO] Unreal laissÃ© ouvert
+2026-05-24 11:31:11 [INFO] nvcplui.exe fermÃ© non
+2026-05-24 11:31:11 [INFO] Panneau NVIDIA fermÃ© : oui
+2026-05-24 09:31:11 nvcplui.exe fermé non
+2026-05-24 09:31:11 Panneau NVIDIA fermé : oui
+2026-05-24 09:31:11 No second HTA instance should be launched
+2026-05-24 09:31:11 Unreal.hta relaunch prevented (focus-end)
+2026-05-24 09:31:11 Fenêtre Unreal au premier plan (instance courante)
+2026-05-24 09:31:11 Unreal remis au premier plan oui
+2026-05-24 09:31:12 Fin optimisation success=true
+2026-05-25 17:35:20 progress=0 En attente
+2026-05-25 17:35:20 No second HTA instance should be launched
+2026-05-25 17:35:20 Unreal.hta relaunch prevented (full-opt-start)
+2026-05-25 17:35:20 Début optimisation NVIDIA complète
+2026-05-25 17:35:20 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-05-25 17:35:20 Mode fiable  panneau NVIDIA visible au premier plan
+2026-05-25 17:35:20 progress=5 Ouverture panneau NVIDIA
+2026-05-25 17:35:20 OPEN_PANEL appelé au début optimisation complète
+2026-05-25 19:35:22 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-25 19:35:22 [INFO] OPEN_PANEL start
+2026-05-25 19:35:22 [INFO] mÃ©thode testÃ©e : MÃ©thode 4 â€” explorer shell AppsFolder
+2026-05-25 19:35:22 [INFO] chemin lancÃ© : shell:AppsFolder\NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel
+2026-05-25 19:35:22 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-25 19:35:22 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-25 19:35:24 [INFO] OPEN_PANEL success
+2026-05-25 17:35:24 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-05-25 17:35:24 Vérification licence panneau NVIDIA
+2026-05-25 19:35:25 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-05-25 19:35:25 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-05-25 19:35:26 [INFO] [NVIDIA Control Panel] Licence dÃ©tectÃ©e.
+2026-05-25 19:35:26 [INFO] WINDOW rect=-8,-8 2576x1456
+2026-05-25 19:35:26 [INFO] [NVIDIA Control Panel] Bouton Accepter et continuer cliquÃ©.
+2026-05-25 17:35:28 [NVIDIA Control Panel] Licence détectée.
+2026-05-25 17:35:28 [NVIDIA Control Panel] Bouton Accepter et continuer cliqué.
+2026-05-25 17:35:28 progress=15 Profil NVIDIA (.nip)
+2026-05-25 17:35:41 progress=30 0clat numérique 80 %
+2026-05-25 17:35:42 progress=45 Résolution / fréquence
+2026-05-25 17:35:45 progress=65 Réglages panneau NVIDIA
+2026-05-25 17:35:45 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-05-25 19:35:46 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-05-25 19:35:46 [INFO] OPEN_PANEL start
+2026-05-25 19:35:46 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-05-25 19:35:46 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-05-25 19:35:46 [INFO] fenÃªtre trouvÃ©e : oui
+2026-05-25 19:35:46 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-25 19:35:48 [INFO] OPEN_PANEL success
+2026-05-25 17:35:48 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-05-25 17:35:48 panneau NVIDIA ouvert
+2026-05-25 17:35:48 Unreal remis devant avant réglages panneau : non
+2026-05-25 17:35:48 progress=65 panel settings
+2026-05-25 17:36:00 progress=80 réglages panneau NVIDIA  mode performance
+2026-05-25 17:36:00 progress=80 preview-performance
+2026-05-25 17:36:16 progress=95 réglages panneau NVIDIA  téléciné inversée
+2026-05-25 17:36:16 progress=95 inverse-telecine
+2026-06-01 18:36:03 progress=0 En attente
+2026-06-01 18:36:03 No second HTA instance should be launched
+2026-06-01 18:36:03 Unreal.hta relaunch prevented (full-opt-start)
+2026-06-01 18:36:03 Début optimisation NVIDIA complète
+2026-06-01 18:36:03 experimentalKeepUnrealInFrontDuringPanelAutomation=false
+2026-06-01 18:36:03 Mode fiable  panneau NVIDIA visible au premier plan
+2026-06-01 18:36:03 progress=5 Ouverture panneau NVIDIA
+2026-06-01 18:36:03 OPEN_PANEL appelé au début optimisation complète
+2026-06-01 20:36:05 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-06-01 20:36:05 [INFO] OPEN_PANEL start
+2026-06-01 20:36:05 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-06-01 20:36:05 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-06-01 20:36:05 [INFO] fenÃªtre trouvÃ©e : oui
+2026-06-01 20:36:05 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:36:07 [INFO] OPEN_PANEL success
+2026-06-01 18:36:07 OPEN_PANEL success (OPEN_PANEL appelé au début optimisation complète)
+2026-06-01 18:36:07 Vérification licence panneau NVIDIA
+2026-06-01 20:36:08 [INFO] === NvidiaPanelClicker === task=accept-panel-license
+2026-06-01 20:36:08 [INFO] ACCEPT_PANEL_LICENSE start (wait 1000ms)
+2026-06-01 20:36:12 [INFO] [NVIDIA Control Panel] Aucune licence dÃ©tectÃ©e, continuitÃ© normale.
+2026-06-01 18:36:12 [NVIDIA Control Panel] Aucune licence détectée, continuité normale.
+2026-06-01 18:36:12 progress=15 Profil NVIDIA (.nip)
+2026-06-01 18:36:26 progress=30 0clat numérique 80 %
+2026-06-01 18:36:27 progress=45 Résolution / fréquence
+2026-06-01 18:36:29 progress=65 Réglages panneau NVIDIA
+2026-06-01 18:36:30 OPEN_PANEL rappelé avant apply-panel-nvidia-settings
+2026-06-01 20:36:30 [INFO] === NvidiaPanelClicker === task=open-panel
+2026-06-01 20:36:30 [INFO] OPEN_PANEL start
+2026-06-01 20:36:30 [INFO] mÃ©thode testÃ©e : fenÃªtre dÃ©jÃ  ouverte
+2026-06-01 20:36:30 [INFO] chemin lancÃ© : (aucun â€” rÃ©utilisation)
+2026-06-01 20:36:30 [INFO] fenÃªtre trouvÃ©e : oui
+2026-06-01 20:36:31 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:36:32 [INFO] OPEN_PANEL success
+2026-06-01 18:36:33 OPEN_PANEL success (OPEN_PANEL rappelé avant apply-panel-nvidia-settings)
+2026-06-01 18:36:33 panneau NVIDIA ouvert
+2026-06-01 18:36:33 Unreal remis devant avant réglages panneau : non
+2026-06-01 18:36:33 progress=65 panel settings
+2026-06-01 18:36:45 progress=80 réglages panneau NVIDIA  mode performance
+2026-06-01 18:36:45 progress=80 preview-performance
+2026-06-01 18:37:01 progress=95 réglages panneau NVIDIA  téléciné inversée
+2026-06-01 18:37:01 progress=95 inverse-telecine
+2026-06-01 18:37:16 résultat no-scaling=applied
+2026-06-01 18:37:16 résultat preview-performance=applied
+2026-06-01 18:37:16 résultat inverse-telecine=error
+2026-06-01 18:37:16 progress=100 Optimisation NVIDIA complète terminée
+2026-06-01 18:37:16 Progression 100 %
+2026-06-01 18:37:16 Unreal laissé ouvert
+2026-06-01 18:37:16 Fermeture panneau NVIDIA demandée
+2026-06-01 20:37:18 [INFO] === NvidiaPanelClicker === task=close-panel
+2026-06-01 20:37:18 [INFO] Fermeture panneau NVIDIA demandÃ©e
+2026-06-01 20:37:18 [INFO] Unreal laissÃ© ouvert
+2026-06-01 20:37:18 [INFO] nvcplui.exe fermÃ© non
+2026-06-01 20:37:18 [INFO] Panneau NVIDIA fermÃ© : oui (dÃ©jÃ  absent)
+2026-06-01 18:37:18 nvcplui.exe fermé non
+2026-06-01 18:37:18 Panneau NVIDIA fermé : oui
+2026-06-01 18:37:18 No second HTA instance should be launched
+2026-06-01 18:37:18 Unreal.hta relaunch prevented (focus-end)
+2026-06-01 18:37:18 Fenêtre Unreal au premier plan (instance courante)
+2026-06-01 18:37:18 Unreal remis au premier plan oui
+2026-06-01 18:37:18 Fin optimisation success=false

@@ -1,0 +1,650 @@
+2026-05-19 21:03:30 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:03:30 [INFO] Args: --status --json
+2026-05-19 21:03:30 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:03:30 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:03:30 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:03:30 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:03:30 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:03:30 [INFO] NVAPI disponible=True
+2026-05-19 21:03:30 [INFO] ExitCode=2 success=True
+2026-05-19 21:03:47 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:03:47 [INFO] Args: --apply-full --json --dry-run
+2026-05-19 21:03:47 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:03:47 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:03:47 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:03:47 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:03:47 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:03:47 [INFO] NVAPI disponible=True
+2026-05-19 21:03:47 [INFO] ExitCode=2 success=True
+2026-05-19 21:04:49 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:04:49 [INFO] Args: --apply-full --json
+2026-05-19 21:04:49 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:04:49 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:04:49 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:04:49 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:04:49 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:04:49 [INFO] NVAPI disponible=True
+2026-05-19 21:04:49 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:04:49 [INFO] ExitCode=2 success=True
+2026-05-19 21:07:20 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:07:20 [INFO] Args: --apply-full --json
+2026-05-19 21:07:20 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:07:20 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:07:20 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:07:21 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:07:21 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:07:21 [INFO] NVAPI disponible=True
+2026-05-19 21:07:21 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:07:21 [INFO] ExitCode=2 success=True
+2026-05-19 21:12:11 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:12:11 [INFO] Args: --apply-full --json
+2026-05-19 21:12:11 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:12:11 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:12:11 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:12:11 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:12:11 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:12:11 [INFO] NVAPI disponible=True
+2026-05-19 21:12:11 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:12:11 [INFO] ExitCode=2 success=True
+2026-05-19 21:17:38 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:17:38 [INFO] Args: --apply-full --json
+2026-05-19 21:17:38 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:17:38 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:17:38 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:17:38 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:17:38 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:17:38 [INFO] NVAPI disponible=True
+2026-05-19 21:17:38 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:17:38 [INFO] ExitCode=2 success=True
+2026-05-19 21:21:51 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:21:51 [INFO] Args: --apply-full --json
+2026-05-19 21:21:51 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:21:51 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:21:51 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:21:51 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:21:51 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:21:51 [INFO] NVAPI disponible=True
+2026-05-19 21:21:51 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:21:51 [INFO] ExitCode=2 success=True
+2026-05-19 21:22:10 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:22:10 [INFO] Args: --apply-full --json
+2026-05-19 21:22:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:22:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:22:10 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:22:10 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:22:10 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:22:10 [INFO] NVAPI disponible=True
+2026-05-19 21:22:10 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:22:10 [INFO] ExitCode=2 success=True
+2026-05-19 21:26:34 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:26:34 [INFO] Args: --apply-full --json
+2026-05-19 21:26:34 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:26:34 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:26:34 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:26:34 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:26:34 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:26:34 [INFO] NVAPI disponible=True
+2026-05-19 21:26:34 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:26:34 [INFO] ExitCode=2 success=True
+2026-05-19 21:26:52 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-19 21:26:52 [INFO] Args: --apply-full --json
+2026-05-19 21:26:52 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:26:52 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-19 21:26:52 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-19 21:26:52 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-19 21:26:52 [INFO] NVAPI displayId=2147881094
+2026-05-19 21:26:52 [INFO] NVAPI disponible=True
+2026-05-19 21:26:52 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-19 21:26:52 [INFO] ExitCode=2 success=True
+2026-05-20 16:22:43 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 16:22:43 [INFO] Args: --apply-full --json
+2026-05-20 16:22:43 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 16:22:43 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 16:22:43 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-20 16:22:43 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 16:22:43 [INFO] NVAPI displayId=2147881094
+2026-05-20 16:22:43 [INFO] NVAPI disponible=True
+2026-05-20 16:22:43 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 16:22:43 [INFO] ExitCode=2 success=True
+2026-05-20 16:28:18 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 16:28:18 [INFO] Args: --apply-full --json
+2026-05-20 16:28:18 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 16:28:18 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 16:28:18 [INFO] Mode cible : 2560x1440 @ 240 Hz
+2026-05-20 16:28:18 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 16:28:18 [INFO] NVAPI displayId=2147881094
+2026-05-20 16:28:18 [INFO] NVAPI disponible=True
+2026-05-20 16:28:18 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 16:28:18 [INFO] ExitCode=2 success=True
+2026-05-20 17:15:10 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 17:15:10 [INFO] Args: --apply-full --json
+2026-05-20 17:15:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 17:15:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 17:15:10 [INFO] Available display modes found: 322
+2026-05-20 17:15:10 [INFO] Selected max resolution: 2560x1440
+2026-05-20 17:15:10 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 17:15:12 [INFO] Resolution applied: OK
+2026-05-20 17:15:12 [INFO] Refresh rate applied: OK
+2026-05-20 17:15:12 [INFO] Current mode after apply: 2560x1440 @ 240 Hz
+2026-05-20 17:15:12 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 17:15:12 [INFO] NVAPI displayId=2147881094
+2026-05-20 17:15:12 [INFO] NVAPI disponible=True
+2026-05-20 17:15:12 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 17:15:12 [INFO] ExitCode=2 success=True
+2026-05-20 18:03:59 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 18:03:59 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 18:03:59 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:03:59 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:03:59 [INFO] Available display modes found: 322
+2026-05-20 18:03:59 [INFO] Selected max resolution: 2560x1440
+2026-05-20 18:03:59 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 18:03:59 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 18:03:59 [INFO] NVAPI displayId=2147881094
+2026-05-20 18:03:59 [INFO] NVAPI disponible=True
+2026-05-20 18:03:59 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 18:03:59 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 18:03:59 [INFO] ExitCode=2 success=True
+2026-05-20 18:09:10 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 18:09:10 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 18:09:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:09:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:09:10 [INFO] Available display modes found: 322
+2026-05-20 18:09:10 [INFO] Selected max resolution: 2560x1440
+2026-05-20 18:09:10 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 18:09:10 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 18:09:10 [INFO] NVAPI displayId=2147881094
+2026-05-20 18:09:10 [INFO] NVAPI disponible=True
+2026-05-20 18:09:10 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 18:09:10 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 18:09:10 [INFO] ExitCode=2 success=True
+2026-05-20 18:09:53 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 18:09:53 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 18:09:53 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:09:53 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:09:54 [INFO] Available display modes found: 322
+2026-05-20 18:09:54 [INFO] Selected max resolution: 2560x1440
+2026-05-20 18:09:54 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 18:09:54 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 18:09:54 [INFO] NVAPI displayId=2147881094
+2026-05-20 18:09:54 [INFO] NVAPI disponible=True
+2026-05-20 18:09:54 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 18:09:54 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 18:09:54 [INFO] ExitCode=2 success=True
+2026-05-20 18:13:24 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 18:13:24 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 18:13:24 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:13:24 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:13:24 [INFO] Available display modes found: 322
+2026-05-20 18:13:24 [INFO] Selected max resolution: 2560x1440
+2026-05-20 18:13:24 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 18:13:24 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 18:13:24 [INFO] NVAPI displayId=2147881094
+2026-05-20 18:13:24 [INFO] NVAPI disponible=True
+2026-05-20 18:13:24 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 18:13:24 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 18:13:24 [INFO] ExitCode=2 success=True
+2026-05-20 18:18:00 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 18:18:00 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 18:18:00 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:18:00 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:18:00 [INFO] Available display modes found: 322
+2026-05-20 18:18:00 [INFO] Selected max resolution: 2560x1440
+2026-05-20 18:18:00 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 18:18:00 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 18:18:00 [INFO] NVAPI displayId=2147881094
+2026-05-20 18:18:00 [INFO] NVAPI disponible=True
+2026-05-20 18:18:00 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 18:18:00 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 18:18:00 [INFO] ExitCode=2 success=True
+2026-05-20 18:28:12 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 18:28:12 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 18:28:12 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:28:12 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 18:28:12 [INFO] Available display modes found: 322
+2026-05-20 18:28:12 [INFO] Selected max resolution: 2560x1440
+2026-05-20 18:28:12 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 18:28:12 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 18:28:12 [INFO] NVAPI displayId=2147881094
+2026-05-20 18:28:12 [INFO] NVAPI disponible=True
+2026-05-20 18:28:12 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 18:28:12 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 18:28:12 [INFO] ExitCode=2 success=True
+2026-05-20 19:03:44 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 19:03:44 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 19:03:45 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:03:45 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:03:45 [INFO] Available display modes found: 322
+2026-05-20 19:03:45 [INFO] Selected max resolution: 2560x1440
+2026-05-20 19:03:45 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 19:03:45 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 19:03:45 [INFO] NVAPI displayId=2147881094
+2026-05-20 19:03:45 [INFO] NVAPI disponible=True
+2026-05-20 19:03:45 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 19:03:45 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 19:03:45 [INFO] ExitCode=2 success=True
+2026-05-20 19:04:16 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 19:04:16 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 19:04:16 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:04:16 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:04:16 [INFO] Available display modes found: 322
+2026-05-20 19:04:16 [INFO] Selected max resolution: 2560x1440
+2026-05-20 19:04:16 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 19:04:16 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 19:04:16 [INFO] NVAPI displayId=2147881094
+2026-05-20 19:04:16 [INFO] NVAPI disponible=True
+2026-05-20 19:04:16 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 19:04:16 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 19:04:16 [INFO] ExitCode=2 success=True
+2026-05-20 19:08:50 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 19:08:50 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 19:08:50 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:08:50 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:08:50 [INFO] Available display modes found: 322
+2026-05-20 19:08:50 [INFO] Selected max resolution: 2560x1440
+2026-05-20 19:08:50 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 19:08:50 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 19:08:50 [INFO] NVAPI displayId=2147881094
+2026-05-20 19:08:50 [INFO] NVAPI disponible=True
+2026-05-20 19:08:50 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 19:08:50 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 19:08:50 [INFO] ExitCode=2 success=True
+2026-05-20 19:10:10 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 19:10:10 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 19:10:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:10:10 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 19:10:11 [INFO] Available display modes found: 322
+2026-05-20 19:10:11 [INFO] Selected max resolution: 2560x1440
+2026-05-20 19:10:11 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 19:10:11 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 19:10:11 [INFO] NVAPI displayId=2147881094
+2026-05-20 19:10:11 [INFO] NVAPI disponible=True
+2026-05-20 19:10:11 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 19:10:11 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 19:10:11 [INFO] ExitCode=2 success=True
+2026-05-20 22:51:34 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 22:51:34 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 22:51:34 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 22:51:34 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 22:51:34 [INFO] Available display modes found: 322
+2026-05-20 22:51:34 [INFO] Selected max resolution: 2560x1440
+2026-05-20 22:51:34 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 22:51:34 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 22:51:34 [INFO] NVAPI displayId=2147881094
+2026-05-20 22:51:34 [INFO] NVAPI disponible=True
+2026-05-20 22:51:34 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 22:51:34 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 22:51:34 [INFO] ExitCode=2 success=True
+2026-05-20 23:07:32 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 23:07:32 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 23:07:32 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 23:07:32 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 23:07:32 [INFO] Available display modes found: 322
+2026-05-20 23:07:32 [INFO] Selected max resolution: 2560x1440
+2026-05-20 23:07:32 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 23:07:32 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 23:07:32 [INFO] NVAPI displayId=2147881094
+2026-05-20 23:07:32 [INFO] NVAPI disponible=True
+2026-05-20 23:07:32 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 23:07:32 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 23:07:32 [INFO] ExitCode=2 success=True
+2026-05-20 23:08:42 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 23:08:42 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 23:08:42 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 23:08:42 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 23:08:42 [INFO] Available display modes found: 322
+2026-05-20 23:08:42 [INFO] Selected max resolution: 2560x1440
+2026-05-20 23:08:42 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 23:08:42 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 23:08:42 [INFO] NVAPI displayId=2147881094
+2026-05-20 23:08:42 [INFO] NVAPI disponible=True
+2026-05-20 23:08:42 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 23:08:42 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 23:08:42 [INFO] ExitCode=2 success=True
+2026-05-20 23:56:45 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-20 23:56:45 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-20 23:56:45 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 23:56:45 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-20 23:56:45 [INFO] Available display modes found: 322
+2026-05-20 23:56:45 [INFO] Selected max resolution: 2560x1440
+2026-05-20 23:56:45 [INFO] Selected max refresh rate: 240 Hz
+2026-05-20 23:56:45 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-20 23:56:45 [INFO] NVAPI displayId=2147881094
+2026-05-20 23:56:45 [INFO] NVAPI disponible=True
+2026-05-20 23:56:45 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-20 23:56:45 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-20 23:56:45 [INFO] ExitCode=2 success=True
+2026-05-22 06:45:37 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 06:45:37 [INFO] Args: --scaling-only --json
+2026-05-22 06:45:37 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:45:37 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:45:37 [INFO] Available display modes found: 322
+2026-05-22 06:45:37 [INFO] Selected max resolution: 2560x1440
+2026-05-22 06:45:37 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 06:45:37 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 06:45:37 [INFO] NVAPI displayId=2147881094
+2026-05-22 06:45:37 [INFO] NVAPI disponible=True
+2026-05-22 06:45:37 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 06:45:37 [INFO] ExitCode=2 success=True
+2026-05-22 06:45:43 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 06:45:43 [INFO] Args: --scaling-only --json
+2026-05-22 06:45:43 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:45:43 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:45:43 [INFO] Available display modes found: 322
+2026-05-22 06:45:43 [INFO] Selected max resolution: 2560x1440
+2026-05-22 06:45:43 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 06:45:43 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 06:45:43 [INFO] NVAPI displayId=2147881094
+2026-05-22 06:45:43 [INFO] NVAPI disponible=True
+2026-05-22 06:45:43 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 06:45:43 [INFO] ExitCode=2 success=True
+2026-05-22 06:46:45 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 06:46:45 [INFO] Args: --scaling-only --json
+2026-05-22 06:46:45 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:46:45 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:46:45 [INFO] Available display modes found: 322
+2026-05-22 06:46:45 [INFO] Selected max resolution: 2560x1440
+2026-05-22 06:46:45 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 06:46:45 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 06:46:45 [INFO] NVAPI displayId=2147881094
+2026-05-22 06:46:45 [INFO] NVAPI disponible=True
+2026-05-22 06:46:45 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 06:46:45 [INFO] ExitCode=2 success=True
+2026-05-22 06:51:29 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 06:51:29 [INFO] Args: --scaling-only --json
+2026-05-22 06:51:29 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:51:29 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:51:29 [INFO] Available display modes found: 322
+2026-05-22 06:51:29 [INFO] Selected max resolution: 2560x1440
+2026-05-22 06:51:29 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 06:51:29 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 06:51:29 [INFO] NVAPI displayId=2147881094
+2026-05-22 06:51:29 [INFO] NVAPI disponible=True
+2026-05-22 06:51:29 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 06:51:29 [INFO] ExitCode=2 success=True
+2026-05-22 06:54:49 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 06:54:49 [INFO] Args: --scaling-only --json
+2026-05-22 06:54:49 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:54:49 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 06:54:49 [INFO] Available display modes found: 322
+2026-05-22 06:54:49 [INFO] Selected max resolution: 2560x1440
+2026-05-22 06:54:49 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 06:54:49 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 06:54:49 [INFO] NVAPI displayId=2147881094
+2026-05-22 06:54:49 [INFO] NVAPI disponible=True
+2026-05-22 06:54:49 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 06:54:49 [INFO] ExitCode=2 success=True
+2026-05-22 07:04:24 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 07:04:24 [INFO] Args: --scaling-only --json
+2026-05-22 07:04:24 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 07:04:24 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 07:04:24 [INFO] Available display modes found: 322
+2026-05-22 07:04:24 [INFO] Selected max resolution: 2560x1440
+2026-05-22 07:04:24 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 07:04:24 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 07:04:24 [INFO] NVAPI displayId=2147881094
+2026-05-22 07:04:24 [INFO] NVAPI disponible=True
+2026-05-22 07:04:24 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 07:04:24 [INFO] ExitCode=2 success=True
+2026-05-22 16:32:37 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 16:32:37 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 16:32:37 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 16:32:37 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 16:32:37 [INFO] Available display modes found: 322
+2026-05-22 16:32:37 [INFO] Selected max resolution: 2560x1440
+2026-05-22 16:32:37 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 16:32:37 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 16:32:37 [INFO] NVAPI displayId=2147881094
+2026-05-22 16:32:37 [INFO] NVAPI disponible=True
+2026-05-22 16:32:37 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 16:32:37 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 16:32:37 [INFO] ExitCode=2 success=True
+2026-05-22 16:33:12 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 16:33:12 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 16:33:12 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 16:33:12 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 16:33:12 [INFO] Available display modes found: 322
+2026-05-22 16:33:12 [INFO] Selected max resolution: 2560x1440
+2026-05-22 16:33:12 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 16:33:12 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 16:33:12 [INFO] NVAPI displayId=2147881094
+2026-05-22 16:33:12 [INFO] NVAPI disponible=True
+2026-05-22 16:33:12 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 16:33:12 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 16:33:12 [INFO] ExitCode=2 success=True
+2026-05-22 16:35:55 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 16:35:55 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 16:35:55 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 16:35:55 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 16:35:55 [INFO] Available display modes found: 322
+2026-05-22 16:35:55 [INFO] Selected max resolution: 2560x1440
+2026-05-22 16:35:55 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 16:35:56 [INFO] Resolution applied: OK
+2026-05-22 16:35:56 [INFO] Refresh rate applied: OK
+2026-05-22 16:35:56 [INFO] Current mode after apply: 2560x1440 @ 240 Hz
+2026-05-22 16:35:56 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 16:35:56 [INFO] NVAPI displayId=2147881094
+2026-05-22 16:35:56 [INFO] NVAPI disponible=True
+2026-05-22 16:35:56 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 16:35:56 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 16:35:56 [INFO] ExitCode=2 success=True
+2026-05-22 18:37:29 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 18:37:29 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 18:37:29 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 18:37:29 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 18:37:29 [INFO] Available display modes found: 322
+2026-05-22 18:37:29 [INFO] Selected max resolution: 2560x1440
+2026-05-22 18:37:29 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 18:37:29 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 18:37:29 [INFO] NVAPI displayId=2147881094
+2026-05-22 18:37:29 [INFO] NVAPI disponible=True
+2026-05-22 18:37:29 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 18:37:29 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 18:37:29 [INFO] ExitCode=2 success=True
+2026-05-22 19:24:52 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 19:24:52 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 19:24:52 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 19:24:52 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 19:24:52 [INFO] Available display modes found: 322
+2026-05-22 19:24:52 [INFO] Selected max resolution: 2560x1440
+2026-05-22 19:24:52 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 19:24:52 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 19:24:52 [INFO] NVAPI displayId=2147881094
+2026-05-22 19:24:52 [INFO] NVAPI disponible=True
+2026-05-22 19:24:52 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 19:24:52 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 19:24:52 [INFO] ExitCode=2 success=True
+2026-05-22 19:37:03 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 19:37:03 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 19:37:03 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 19:37:03 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 19:37:03 [INFO] Available display modes found: 322
+2026-05-22 19:37:03 [INFO] Selected max resolution: 2560x1440
+2026-05-22 19:37:03 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 19:37:03 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 19:37:03 [INFO] NVAPI displayId=2147881094
+2026-05-22 19:37:03 [INFO] NVAPI disponible=True
+2026-05-22 19:37:03 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 19:37:03 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 19:37:03 [INFO] ExitCode=2 success=True
+2026-05-22 20:10:49 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 20:10:49 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 20:10:49 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:10:49 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:10:49 [INFO] Available display modes found: 322
+2026-05-22 20:10:49 [INFO] Selected max resolution: 2560x1440
+2026-05-22 20:10:49 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 20:10:49 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 20:10:49 [INFO] NVAPI displayId=2147881094
+2026-05-22 20:10:49 [INFO] NVAPI disponible=True
+2026-05-22 20:10:49 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 20:10:49 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 20:10:49 [INFO] ExitCode=2 success=True
+2026-05-22 20:11:43 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 20:11:43 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 20:11:43 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:11:43 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:11:43 [INFO] Available display modes found: 322
+2026-05-22 20:11:43 [INFO] Selected max resolution: 2560x1440
+2026-05-22 20:11:43 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 20:11:43 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 20:11:43 [INFO] NVAPI displayId=2147881094
+2026-05-22 20:11:43 [INFO] NVAPI disponible=True
+2026-05-22 20:11:43 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 20:11:43 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 20:11:43 [INFO] ExitCode=2 success=True
+2026-05-22 20:20:38 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 20:20:38 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 20:20:38 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:20:38 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:20:38 [INFO] Available display modes found: 322
+2026-05-22 20:20:38 [INFO] Selected max resolution: 2560x1440
+2026-05-22 20:20:38 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 20:20:38 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 20:20:38 [INFO] NVAPI displayId=2147881094
+2026-05-22 20:20:38 [INFO] NVAPI disponible=True
+2026-05-22 20:20:38 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 20:20:38 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 20:20:38 [INFO] ExitCode=2 success=True
+2026-05-22 20:31:12 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 20:31:12 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 20:31:12 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:31:12 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:31:12 [INFO] Available display modes found: 322
+2026-05-22 20:31:12 [INFO] Selected max resolution: 2560x1440
+2026-05-22 20:31:12 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 20:31:12 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 20:31:12 [INFO] NVAPI displayId=2147881094
+2026-05-22 20:31:12 [INFO] NVAPI disponible=True
+2026-05-22 20:31:12 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 20:31:12 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 20:31:12 [INFO] ExitCode=2 success=True
+2026-05-22 20:32:23 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 20:32:23 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 20:32:23 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:32:23 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 20:32:23 [INFO] Available display modes found: 322
+2026-05-22 20:32:23 [INFO] Selected max resolution: 2560x1440
+2026-05-22 20:32:23 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 20:32:23 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 20:32:23 [INFO] NVAPI displayId=2147881094
+2026-05-22 20:32:23 [INFO] NVAPI disponible=True
+2026-05-22 20:32:23 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 20:32:23 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 20:32:23 [INFO] ExitCode=2 success=True
+2026-05-22 21:00:20 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 21:00:20 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 21:00:20 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 21:00:20 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 21:00:20 [INFO] Available display modes found: 322
+2026-05-22 21:00:20 [INFO] Selected max resolution: 2560x1440
+2026-05-22 21:00:20 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 21:00:20 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 21:00:20 [INFO] NVAPI displayId=2147881094
+2026-05-22 21:00:20 [INFO] NVAPI disponible=True
+2026-05-22 21:00:20 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 21:00:20 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 21:00:20 [INFO] ExitCode=2 success=True
+2026-05-22 21:06:33 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 21:06:33 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 21:06:33 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 21:06:33 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 21:06:33 [INFO] Available display modes found: 322
+2026-05-22 21:06:33 [INFO] Selected max resolution: 2560x1440
+2026-05-22 21:06:33 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 21:06:33 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-22 21:06:33 [INFO] NVAPI displayId=2147881094
+2026-05-22 21:06:33 [INFO] NVAPI disponible=True
+2026-05-22 21:06:33 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 21:06:33 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 21:06:33 [INFO] ExitCode=2 success=True
+2026-05-22 22:04:32 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-22 22:04:32 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-22 22:04:32 [INFO] Écran principal : \\.\DISPLAY8 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 22:04:32 [INFO] Écran principal : \\.\DISPLAY8 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-22 22:04:32 [INFO] Available display modes found: 322
+2026-05-22 22:04:32 [INFO] Selected max resolution: 2560x1440
+2026-05-22 22:04:32 [INFO] Selected max refresh rate: 240 Hz
+2026-05-22 22:04:32 [INFO] NVAPI handle associé : \\.\DISPLAY8
+2026-05-22 22:04:32 [INFO] NVAPI displayId=2147881094
+2026-05-22 22:04:32 [INFO] NVAPI disponible=True
+2026-05-22 22:04:32 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-22 22:04:32 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-22 22:04:32 [INFO] ExitCode=2 success=True
+2026-05-23 08:05:22 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-23 08:05:22 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-23 08:05:22 [INFO] Écran principal : \\.\DISPLAY8 (Microsoft Basic Display Adapter)
+2026-05-23 08:05:22 [INFO] Écran principal : \\.\DISPLAY8 (Microsoft Basic Display Adapter)
+2026-05-23 08:05:22 [INFO] Available display modes found: 1
+2026-05-23 08:05:22 [INFO] Selected max resolution: 2560x1440
+2026-05-23 08:05:22 [INFO] Selected max refresh rate: 64 Hz
+2026-05-23 08:05:22 [WARN] nvapi64.dll introuvable
+2026-05-23 08:05:22 [INFO] NVAPI disponible=False
+2026-05-23 08:05:22 [INFO] ExitCode=2 success=True
+2026-05-23 10:09:37 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-23 10:09:37 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-23 10:09:37 [INFO] Écran principal : \\.\DISPLAY16 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-23 10:09:37 [INFO] Écran principal : \\.\DISPLAY16 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-23 10:09:37 [INFO] Available display modes found: 322
+2026-05-23 10:09:37 [INFO] Selected max resolution: 2560x1440
+2026-05-23 10:09:37 [INFO] Selected max refresh rate: 240 Hz
+2026-05-23 10:09:37 [INFO] NVAPI handle associé : \\.\DISPLAY16
+2026-05-23 10:09:37 [INFO] NVAPI displayId=2147881094
+2026-05-23 10:09:37 [INFO] NVAPI disponible=True
+2026-05-23 10:09:37 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-23 10:09:37 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-23 10:09:37 [INFO] ExitCode=2 success=True
+2026-05-23 19:07:44 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-23 19:07:44 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-23 19:07:44 [INFO] Écran principal : \\.\DISPLAY35 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-23 19:07:44 [INFO] Écran principal : \\.\DISPLAY35 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-23 19:07:44 [INFO] Available display modes found: 322
+2026-05-23 19:07:44 [INFO] Selected max resolution: 2560x1440
+2026-05-23 19:07:44 [INFO] Selected max refresh rate: 240 Hz
+2026-05-23 19:07:44 [INFO] NVAPI handle associé : \\.\DISPLAY35
+2026-05-23 19:07:44 [INFO] NVAPI displayId=2147881094
+2026-05-23 19:07:44 [INFO] NVAPI disponible=True
+2026-05-23 19:07:44 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-23 19:07:44 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-23 19:07:44 [INFO] ExitCode=2 success=True
+2026-05-24 11:30:07 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-24 11:30:07 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-24 11:30:07 [INFO] Écran principal : \\.\DISPLAY22 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-24 11:30:07 [INFO] Écran principal : \\.\DISPLAY22 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-24 11:30:07 [INFO] Available display modes found: 322
+2026-05-24 11:30:07 [INFO] Selected max resolution: 2560x1440
+2026-05-24 11:30:07 [INFO] Selected max refresh rate: 240 Hz
+2026-05-24 11:30:08 [INFO] Resolution applied: OK
+2026-05-24 11:30:08 [INFO] Refresh rate applied: OK
+2026-05-24 11:30:08 [INFO] Current mode after apply: 2560x1440 @ 240 Hz
+2026-05-24 11:30:08 [INFO] NVAPI handle associé : \\.\DISPLAY22
+2026-05-24 11:30:08 [INFO] NVAPI displayId=2147881094
+2026-05-24 11:30:08 [INFO] NVAPI disponible=True
+2026-05-24 11:30:08 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-24 11:30:08 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-24 11:30:08 [INFO] ExitCode=2 success=True
+2026-05-25 19:35:44 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-05-25 19:35:44 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-05-25 19:35:44 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-25 19:35:44 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-05-25 19:35:44 [INFO] Available display modes found: 322
+2026-05-25 19:35:44 [INFO] Selected max resolution: 2560x1440
+2026-05-25 19:35:44 [INFO] Selected max refresh rate: 240 Hz
+2026-05-25 19:35:44 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-05-25 19:35:44 [INFO] NVAPI displayId=2147881094
+2026-05-25 19:35:44 [INFO] NVAPI disponible=True
+2026-05-25 19:35:44 [WARN] Scaling: GetDisplayConfig code=-9
+2026-05-25 19:35:44 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-05-25 19:35:44 [INFO] ExitCode=2 success=True
+2026-06-01 20:36:28 [INFO] === UnrealNvidiaDisplayHelper démarré ===
+2026-06-01 20:36:28 [INFO] Args: --apply-full --skip-digital-vibrance --json
+2026-06-01 20:36:28 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-06-01 20:36:28 [INFO] Écran principal : \\.\DISPLAY1 (NVIDIA GeForce RTX 4070 SUPER)
+2026-06-01 20:36:28 [INFO] Available display modes found: 322
+2026-06-01 20:36:28 [INFO] Selected max resolution: 2560x1440
+2026-06-01 20:36:28 [INFO] Selected max refresh rate: 240 Hz
+2026-06-01 20:36:28 [INFO] NVAPI handle associé : \\.\DISPLAY1
+2026-06-01 20:36:28 [INFO] NVAPI displayId=2147881094
+2026-06-01 20:36:28 [INFO] NVAPI disponible=True
+2026-06-01 20:36:28 [WARN] Scaling: GetDisplayConfig code=-9
+2026-06-01 20:36:28 [INFO] Digital Vibrance skipped (--skip-digital-vibrance)
+2026-06-01 20:36:28 [INFO] ExitCode=2 success=True

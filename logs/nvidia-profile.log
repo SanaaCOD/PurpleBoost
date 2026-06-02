@@ -1,0 +1,937 @@
+PROFILE_3D_RESULT=ok
+DATE=2026-05-18T15:39:47.827Z
+ACTION=apply_nvidia_profile
+TWEAKS_ATTEMPTED=oui
+MISSING_OPTIONS_PROMPT_DISABLED=oui
+DATE=2026-05-18 17:39:48
+ACTION=apply_nvidia_profile
+GPU_DETECTED=NVIDIA GeForce RTX 4070 SUPER
+DISPLAY_DETECTED=\\.\DISPLAY1
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+NO_SCALING_APPLY_METHOD=registry
+NO_SCALING_RESULT=ok
+IMAGE_PREVIEW_PERFORMANCE_RESULT=ok
+DIGITAL_VIBRANCE_TARGET=80
+DIGITAL_VIBRANCE_METHOD=registry
+DIGITAL_VIBRANCE_RESULT=ok
+GLOBAL_RESULT=partial
+MISSING_OPTIONS_COUNT=0
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+NEXT_CLICKED_AFTER_TWEAKS=n/a
+NO_SCALING_APPLY_METHOD=registry
+NO_SCALING_RESULT=ok
+IMAGE_PREVIEW_PERFORMANCE_RESULT=ok
+DIGITAL_VIBRANCE_TARGET=80
+DIGITAL_VIBRANCE_METHOD=registry
+DIGITAL_VIBRANCE_RESULT=ok
+FINISHED_PAGE_FOUND=n/a
+INSTALL_BUTTON_CLICKED=n/a
+GLOBAL_RESULT=partial
+RESULT=flow_complete
+PROFILE_3D_RESULT=ok
+DATE=2026-05-18T15:40:17.436Z
+ACTION=apply_nvidia_profile
+TWEAKS_ATTEMPTED=oui
+MISSING_OPTIONS_PROMPT_DISABLED=oui
+DATE=2026-05-18 17:40:18
+ACTION=apply_nvidia_profile
+GPU_DETECTED=NVIDIA GeForce RTX 4070 SUPER
+DISPLAY_DETECTED=\\.\DISPLAY1
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+NO_SCALING_APPLY_METHOD=registry
+NO_SCALING_RESULT=ok
+IMAGE_PREVIEW_PERFORMANCE_RESULT=ok
+DIGITAL_VIBRANCE_TARGET=80
+DIGITAL_VIBRANCE_METHOD=registry
+DIGITAL_VIBRANCE_RESULT=ok
+GLOBAL_RESULT=partial
+MISSING_OPTIONS_COUNT=0
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+NEXT_CLICKED_AFTER_TWEAKS=n/a
+NO_SCALING_APPLY_METHOD=registry
+NO_SCALING_RESULT=ok
+IMAGE_PREVIEW_PERFORMANCE_RESULT=ok
+DIGITAL_VIBRANCE_TARGET=80
+DIGITAL_VIBRANCE_METHOD=registry
+DIGITAL_VIBRANCE_RESULT=ok
+FINISHED_PAGE_FOUND=n/a
+INSTALL_BUTTON_CLICKED=n/a
+GLOBAL_RESULT=partial
+RESULT=flow_complete
+ACTION=apply_nvidia_profile
+BLOCK=windows_display
+DATE=2026-05-18T16:06:01.656Z
+ACTION=apply_windows_display_only
+DATE=2026-05-18 18:06:02
+ACTION=apply_windows_display_profile
+DISPLAY_DETECTED=\\.\DISPLAY1
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+ACTIVE_RESOLUTION=
+ACTIVE_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+RESOLUTION_VERIFIED=non
+GLOBAL_RESULT=error
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+ACTIVE_RESOLUTION=
+ACTIVE_REFRESH=
+RESOLUTION_VERIFIED=non
+WINDOWS_DISPLAY_RESULT=error
+BLOCK=nvidia_3d_nip
+PROFILE_3D_RESULT=ok
+PANEL_MANUAL_STATUS=manual_required
+PROFILE_3D_APPLIED=oui
+WINDOWS_DISPLAY_APPLIED=non
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+ACTIVE_RESOLUTION=
+ACTIVE_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+RESOLUTION_VERIFIED=non
+PANEL_MANUAL_ITEMS=gsync,scaling,colors,image_preview
+GLOBAL_RESULT=partial
+RESULT=apply_complete
+ACTION=apply_nvidia_profile
+BLOCK=windows_display
+DATE=2026-05-18T16:06:34.799Z
+ACTION=apply_windows_display_only
+DATE=2026-05-18 18:06:35
+ACTION=apply_windows_display_profile
+DISPLAY_DETECTED=\\.\DISPLAY1
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+ACTIVE_RESOLUTION=
+ACTIVE_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+RESOLUTION_VERIFIED=non
+GLOBAL_RESULT=error
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+ACTIVE_RESOLUTION=
+ACTIVE_REFRESH=
+RESOLUTION_VERIFIED=non
+WINDOWS_DISPLAY_RESULT=error
+BLOCK=nvidia_3d_nip
+PROFILE_3D_RESULT=ok
+PANEL_MANUAL_STATUS=manual_required
+PROFILE_3D_APPLIED=oui
+WINDOWS_DISPLAY_APPLIED=non
+CURRENT_RESOLUTION=
+CURRENT_REFRESH=
+TARGET_RESOLUTION=
+TARGET_REFRESH=
+ACTIVE_RESOLUTION=
+ACTIVE_REFRESH=
+RESOLUTION_APPLY_RESULT=error
+RESOLUTION_VERIFIED=non
+PANEL_MANUAL_ITEMS=gsync,scaling,colors,image_preview
+GLOBAL_RESULT=partial
+RESULT=apply_complete
+ACTION=apply_nvidia_profile_3d_only
+DISPLAY_AUTO=non
+PROFILE_3D_RESULT=ok
+ACTION=apply_nvidia_profile_3d_only
+DISPLAY_AUTO=non
+PROFILE_3D_RESULT=ok
+PANEL_UIA=attempt
+DATE=2026-05-18 18:17:55
+ACTION=nvidia_panel_uia
+PANEL_UIA=attempt
+DATE=2026-05-18 18:17:57
+ACTION=nvidia_panel_uia
+RESULT=window_not_found
+RESULT=window_not_found
+PANEL_UIA_EXIT=2
+PANEL_UIA_EXIT=2
+ACTION=apply_nvidia_profile_3d_only
+DISPLAY_AUTO=non
+PROFILE_3D_RESULT=ok
+PANEL_UIA=attempt
+DATE=2026-05-18 18:18:40
+ACTION=nvidia_panel_uia
+RESULT=window_not_found
+PANEL_UIA_EXIT=2
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+STEP=ApplyNipProfile (arrière-plan, fenêtre masquée)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silent -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT_CODE=18
+NPI_EXIT_CODE=18
+STEP=ApplyNipProfile (arrière-plan, fenêtre masquée)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silent -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT_CODE=18
+NPI_EXIT_CODE=18
+STEP=ApplyNipProfile (arrière-plan, fenêtre masquée)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silent -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\profiles\Unreal_Warzone_Performance.nip"
+NPI_EXIT_CODE=18
+NPI_EXIT_CODE=18
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil Nvidia appliqué
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Mode performance NVIDIA appliqué via profil
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Mode performance NVIDIA appliqué via profil
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Mode performance NVIDIA appliqué via profil
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+STEP=ApplyNipProfile (-silentImport C#, sans UI NPI)
+NPI_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe
+NIP_PATH=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip
+NPI_CMD=C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidiaProfileInspector\nvidiaProfileInspector.exe -silentImport "C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\presets\UnrealGaming.nip"
+NPI_EXIT_CODE=Success msg=Profil NVIDIA appliqué via .nip
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated
+HEALTHCHECK NIP=OK inspector=oui nip=oui
+NPI silent import validated

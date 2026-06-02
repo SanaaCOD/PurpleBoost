@@ -1,0 +1,21 @@
+﻿DATE=2026-05-17 14:29:46
+FAILED_OPTION=Automatically accept the driver unsigned warning
+LAST_CONTROL_CLICKED=
+WINDOW_TITLE=NVCleanstall v1.19.0
+WINDOW_TEXT_BEGIN
+
+WINDOW_TEXT_END
+CONTROLS:
+CHECKBOXES_CANDIDATES:
+OPTION_RESULTS:
+  Show Expert Tweaks=not_found
+  Disable Installer Telemetry & Advertising=not_found
+  Perform a Clean Installation=not_found
+  Disable Multiplane Overlay (MPO)=not_found
+  Disable Ansel=not_found
+  Disable Driver Telemetry=not_found
+  Enable Message Signaled Interrupts=not_found
+  Disable HDCP=not_found
+  Use method compatible with Easy Anti-Cheat=not_found
+  Automatically accept the driver unsigned warning=not_found
+BUTTONS:

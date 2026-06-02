@@ -1,0 +1,13 @@
+﻿=== NVIDIA Performance ImageSettings Apply ===
+Date: 2026-05-22T07:12:40.6195433+02:00
+Target: HKCU\Software\NVIDIA Corporation\Global\NVTweak\Devices\*\ImageSettings = 2
+Note: ImageSettings=0 non confirmé panneau — test valeur 2
+
+Clé trouvée: HKCU\Software\NVIDIA Corporation\Global\NVTweak\Devices\2712060590-0
+  Valeur: ImageSettings
+  Ancienne valeur: 2
+  Valeur écrite: 2
+  Valeur relue: 2
+nvcplui.exe fermé: non (pas ouvert)
+
+Statut final: registry_written — 1 relu(s) à 2 (confirmation panneau requise)

@@ -1,0 +1,310 @@
+2026-05-22 16:33:39 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 16:33:39 [INFO] Début action téléciné inversée
+2026-05-22 16:33:39 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 16:33:40 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 16:33:40 [INFO] Panneau NVIDIA ouvert
+2026-05-22 16:33:40 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 16:33:41 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 16:33:42 [INFO] Page vidéo atteinte
+2026-05-22 16:33:42 [INFO] CheckBox trouvées :
+2026-05-22 16:33:42 [INFO]   - nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 16:33:42 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 16:33:42 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 16:33:42 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 16:33:42 [INFO] État avant : décochée
+2026-05-22 16:33:42 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 16:33:42 [INFO] Action : déjà décochée
+2026-05-22 16:33:43 [WARN] APPLY button not found
+2026-05-22 16:33:43 [ERROR] Appliquer introuvable ou clic impossible
+2026-05-22 16:36:24 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 16:36:24 [INFO] Début action téléciné inversée
+2026-05-22 16:36:24 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 16:36:25 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 16:36:25 [INFO] Panneau NVIDIA ouvert
+2026-05-22 16:36:26 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 16:36:26 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 16:36:27 [INFO] Page vidéo atteinte
+2026-05-22 16:36:30 [INFO] CheckBox trouvées :
+2026-05-22 16:36:30 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 16:36:30 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 16:36:30 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 16:36:30 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 16:36:30 [INFO] État avant : cochée
+2026-05-22 16:36:30 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 16:36:30 [INFO] Action : décochée
+2026-05-22 16:36:31 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 16:36:31 [INFO] APPLY clicked=True
+2026-05-22 16:36:32 [INFO] Appliquer cliqué
+2026-05-22 16:36:33 [INFO] LEFT + ENTER envoyés
+2026-05-22 16:36:33 [INFO] Action téléciné terminée
+2026-05-22 19:37:48 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 19:37:48 [INFO] Début action téléciné inversée
+2026-05-22 19:37:48 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 19:37:48 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 19:37:48 [INFO] Panneau NVIDIA ouvert
+2026-05-22 19:37:49 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 19:37:49 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 19:37:50 [INFO] Page vidéo atteinte
+2026-05-22 19:37:50 [INFO] CheckBox trouvées :
+2026-05-22 19:37:50 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 19:37:50 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 19:37:50 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 19:37:50 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 19:37:50 [INFO] État avant : cochée
+2026-05-22 19:37:50 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 19:37:51 [INFO] Action : décochée
+2026-05-22 19:37:51 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 19:37:52 [INFO] APPLY clicked=True
+2026-05-22 19:37:52 [INFO] Appliquer cliqué
+2026-05-22 19:37:53 [INFO] LEFT + ENTER envoyés
+2026-05-22 19:37:53 [INFO] Action téléciné terminée
+2026-05-22 20:11:42 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 20:11:42 [INFO] Début action téléciné inversée
+2026-05-22 20:11:42 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:11:43 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:11:43 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:11:43 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 20:11:44 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 20:11:45 [INFO] Page vidéo atteinte
+2026-05-22 20:11:45 [INFO] CheckBox trouvées :
+2026-05-22 20:11:45 [INFO]   - nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 20:11:45 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 20:11:45 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 20:11:45 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 20:11:45 [INFO] État avant : décochée
+2026-05-22 20:11:45 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 20:11:45 [INFO] Action : déjà décochée
+2026-05-22 20:11:46 [WARN] APPLY button not found
+2026-05-22 20:11:46 [ERROR] Appliquer introuvable ou clic impossible
+2026-05-22 20:12:45 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 20:12:45 [INFO] Début action téléciné inversée
+2026-05-22 20:12:45 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:12:46 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:12:46 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:12:46 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 20:12:47 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 20:12:48 [INFO] Page vidéo atteinte
+2026-05-22 20:12:48 [INFO] CheckBox trouvées :
+2026-05-22 20:12:48 [INFO]   - nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 20:12:48 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 20:12:48 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 20:12:48 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 20:12:48 [INFO] État avant : décochée
+2026-05-22 20:12:48 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 20:12:48 [INFO] Action : déjà décochée
+2026-05-22 20:12:48 [WARN] APPLY button not found
+2026-05-22 20:12:48 [ERROR] Appliquer introuvable ou clic impossible
+2026-05-22 20:21:22 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 20:21:22 [INFO] Début action téléciné inversée
+2026-05-22 20:21:22 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:21:23 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:21:23 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:21:23 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 20:21:24 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 20:21:25 [INFO] Page vidéo atteinte
+2026-05-22 20:21:25 [INFO] CheckBox trouvées :
+2026-05-22 20:21:25 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 20:21:25 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 20:21:25 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 20:21:25 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 20:21:25 [INFO] État avant : cochée
+2026-05-22 20:21:25 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 20:21:25 [INFO] Action : décochée
+2026-05-22 20:21:26 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:21:26 [INFO] APPLY clicked=True
+2026-05-22 20:21:27 [INFO] Appliquer cliqué
+2026-05-22 20:21:28 [INFO] LEFT + ENTER envoyés
+2026-05-22 20:21:28 [INFO] Action téléciné terminée
+2026-05-22 20:31:54 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 20:31:54 [INFO] Début action téléciné inversée
+2026-05-22 20:31:54 [INFO] Recherche nvcplui.exe
+2026-05-22 20:31:54 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:54 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:54 [INFO] Chemin testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 20:31:54 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation (scan récursif)
+2026-05-22 20:31:54 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation (scan récursif)
+2026-05-22 20:31:54 [ERROR] Aucun nvcplui.exe trouvé — chemins testés : 5
+2026-05-22 20:31:54 [INFO]   testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:54 [INFO]   testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-22 20:31:54 [INFO]   testé : C:\Windows\System32\nvcplui.exe
+2026-05-22 20:31:54 [INFO]   testé : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-22 20:31:54 [INFO]   testé : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-22 20:31:54 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-22 20:31:54 [ERROR] nvcplui.exe not found
+2026-05-22 20:31:54 [ERROR] Panneau NVIDIA introuvable
+2026-05-22 20:33:07 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 20:33:07 [INFO] Début action téléciné inversée
+2026-05-22 20:33:07 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 20:33:08 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 20:33:08 [INFO] Panneau NVIDIA ouvert
+2026-05-22 20:33:09 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 20:33:09 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 20:33:10 [INFO] Page vidéo atteinte
+2026-05-22 20:33:10 [INFO] CheckBox trouvées :
+2026-05-22 20:33:10 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 20:33:10 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 20:33:10 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 20:33:10 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 20:33:10 [INFO] État avant : cochée
+2026-05-22 20:33:10 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 20:33:11 [INFO] Action : décochée
+2026-05-22 20:33:11 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 20:33:12 [INFO] APPLY clicked=True
+2026-05-22 20:33:12 [INFO] Appliquer cliqué
+2026-05-22 20:33:13 [INFO] LEFT + ENTER envoyés
+2026-05-22 20:33:13 [INFO] Action téléciné terminée
+2026-05-22 21:01:02 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 21:01:02 [INFO] Début action téléciné inversée
+2026-05-22 21:01:02 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 21:01:03 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:01:03 [INFO] Panneau NVIDIA ouvert
+2026-05-22 21:01:04 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 21:01:04 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 21:01:05 [INFO] Page vidéo atteinte
+2026-05-22 21:01:05 [INFO] CheckBox trouvées :
+2026-05-22 21:01:05 [INFO]   - nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 21:01:05 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 21:01:05 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 21:01:05 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 21:01:05 [INFO] État avant : décochée
+2026-05-22 21:01:05 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 21:01:05 [INFO] Action : déjà décochée
+2026-05-22 21:01:06 [WARN] APPLY button not found
+2026-05-22 21:01:06 [ERROR] Appliquer introuvable ou clic impossible
+2026-05-22 21:07:16 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 21:07:16 [INFO] Début action téléciné inversée
+2026-05-22 21:07:16 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 21:07:16 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 21:07:17 [INFO] Panneau NVIDIA ouvert
+2026-05-22 21:07:17 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 21:07:17 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 21:07:19 [INFO] Page vidéo atteinte
+2026-05-22 21:07:19 [INFO] CheckBox trouvées :
+2026-05-22 21:07:19 [INFO]   - nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 21:07:19 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 21:07:19 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 21:07:19 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 21:07:19 [INFO] État avant : décochée
+2026-05-22 21:07:19 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-05-22 21:07:19 [INFO] Action : déjà décochée
+2026-05-22 21:07:19 [WARN] APPLY button not found
+2026-05-22 21:07:19 [ERROR] Appliquer introuvable ou clic impossible
+2026-05-22 22:05:10 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-22 22:05:10 [INFO] Début action téléciné inversée
+2026-05-22 22:05:10 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-22 22:05:10 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-22 22:05:11 [INFO] Panneau NVIDIA ouvert
+2026-05-22 22:05:11 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-22 22:05:11 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-22 22:05:13 [INFO] Page vidéo atteinte
+2026-05-22 22:05:13 [INFO] CheckBox trouvées :
+2026-05-22 22:05:13 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 22:05:13 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-22 22:05:13 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-22 22:05:13 [INFO] Checkbox téléciné trouvée oui
+2026-05-22 22:05:13 [INFO] État avant : cochée
+2026-05-22 22:05:13 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-22 22:05:13 [INFO] Action : décochée
+2026-05-22 22:05:14 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-22 22:05:14 [INFO] APPLY clicked=True
+2026-05-22 22:05:15 [INFO] Appliquer cliqué
+2026-05-22 22:05:16 [INFO] LEFT + ENTER envoyés
+2026-05-22 22:05:16 [INFO] Action téléciné terminée
+2026-05-23 10:10:28 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-23 10:10:28 [INFO] Début action téléciné inversée
+2026-05-23 10:10:28 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-23 10:10:28 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 10:10:29 [INFO] Panneau NVIDIA ouvert
+2026-05-23 10:10:29 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-23 10:10:29 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-23 10:10:30 [INFO] Page vidéo atteinte
+2026-05-23 10:10:31 [INFO] CheckBox trouvées :
+2026-05-23 10:10:31 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-23 10:10:31 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-23 10:10:31 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-23 10:10:31 [INFO] Checkbox téléciné trouvée oui
+2026-05-23 10:10:31 [INFO] État avant : cochée
+2026-05-23 10:10:31 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-23 10:10:31 [INFO] Action : décochée
+2026-05-23 10:10:32 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-23 10:10:32 [INFO] APPLY clicked=True
+2026-05-23 10:10:32 [INFO] Appliquer cliqué
+2026-05-23 10:10:34 [INFO] LEFT + ENTER envoyés
+2026-05-23 10:10:34 [INFO] Action téléciné terminée
+2026-05-23 19:08:27 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-23 19:08:27 [INFO] Début action téléciné inversée
+2026-05-23 19:08:27 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-23 19:08:27 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-23 19:08:28 [INFO] Panneau NVIDIA ouvert
+2026-05-23 19:08:28 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-23 19:08:28 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-23 19:08:30 [INFO] Page vidéo atteinte
+2026-05-23 19:08:30 [INFO] CheckBox trouvées :
+2026-05-23 19:08:30 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-23 19:08:30 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-23 19:08:30 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-23 19:08:30 [INFO] Checkbox téléciné trouvée oui
+2026-05-23 19:08:30 [INFO] État avant : cochée
+2026-05-23 19:08:30 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-23 19:08:30 [INFO] Action : décochée
+2026-05-23 19:08:31 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-23 19:08:31 [INFO] APPLY clicked=True
+2026-05-23 19:08:32 [INFO] Appliquer cliqué
+2026-05-23 19:08:33 [INFO] LEFT + ENTER envoyés
+2026-05-23 19:08:33 [INFO] Action téléciné terminée
+2026-05-24 11:30:50 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-24 11:30:50 [INFO] Début action téléciné inversée
+2026-05-24 11:30:50 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-05-24 11:30:51 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-05-24 11:30:51 [INFO] Panneau NVIDIA ouvert
+2026-05-24 11:30:51 [INFO] CLICK mouse at 134,355 name=Régler les paramètres d'image vidéo
+2026-05-24 11:30:52 [INFO] Page paramètres image vidéo sélectionnée
+2026-05-24 11:30:53 [INFO] Page vidéo atteinte
+2026-05-24 11:30:53 [INFO] CheckBox trouvées :
+2026-05-24 11:30:53 [INFO]   - nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-24 11:30:53 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-05-24 11:30:53 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-05-24 11:30:53 [INFO] Checkbox téléciné trouvée oui
+2026-05-24 11:30:53 [INFO] État avant : cochée
+2026-05-24 11:30:53 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=cochée rect=656,376,210x16
+2026-05-24 11:30:53 [INFO] Action : décochée
+2026-05-24 11:30:54 [INFO] CLICK mouse at 2344,1370 name=Appliquer
+2026-05-24 11:30:54 [INFO] APPLY clicked=True
+2026-05-24 11:30:55 [INFO] Appliquer cliqué
+2026-05-24 11:30:56 [INFO] LEFT + ENTER envoyés
+2026-05-24 11:30:56 [INFO] Action téléciné terminée
+2026-05-25 19:37:27 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-05-25 19:37:27 [INFO] Début action téléciné inversée
+2026-05-25 19:37:28 [INFO] Recherche nvcplui.exe
+2026-05-25 19:37:28 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:28 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:28 [INFO] Chemin testé : C:\Windows\System32\nvcplui.exe
+2026-05-25 19:37:28 [INFO] Chemin testé : C:\Program Files\NVIDIA Corporation (scan récursif)
+2026-05-25 19:37:28 [INFO] Chemin testé : C:\Program Files (x86)\NVIDIA Corporation (scan récursif)
+2026-05-25 19:37:28 [ERROR] Aucun nvcplui.exe trouvé — chemins testés : 5
+2026-05-25 19:37:28 [INFO]   testé : C:\Program Files\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:28 [INFO]   testé : C:\Program Files (x86)\NVIDIA Corporation\Control Panel Client\nvcplui.exe
+2026-05-25 19:37:28 [INFO]   testé : C:\Windows\System32\nvcplui.exe
+2026-05-25 19:37:28 [INFO]   testé : SCAN:C:\Program Files\NVIDIA Corporation
+2026-05-25 19:37:28 [INFO]   testé : SCAN:C:\Program Files (x86)\NVIDIA Corporation
+2026-05-25 19:37:28 [ERROR] LAUNCH PATH fail: An error occurred trying to start process 'nvcplui.exe' with working directory 'C:\Users\Sanaa\.cursor\projects\empty-window\PurpleBoost\tools\nvidia-panel-clicker'. Le fichier spécifié est introuvable.
+2026-05-25 19:37:28 [ERROR] nvcplui.exe not found
+2026-05-25 19:37:28 [ERROR] Panneau NVIDIA introuvable
+2026-06-01 20:37:05 [INFO] === NvidiaPanelClicker === task=inverse-telecine
+2026-06-01 20:37:05 [INFO] Début action téléciné inversée
+2026-06-01 20:37:05 [INFO] WINDOW already open: Panneau de configuration NVIDIA
+2026-06-01 20:37:05 [INFO] WINDOW rect=-8,-8 2576x1408
+2026-06-01 20:37:06 [INFO] Panneau NVIDIA ouvert
+2026-06-01 20:37:06 [INFO] CLICK mouse at 134,339 name=Régler les paramètres d'image vidéo
+2026-06-01 20:37:07 [INFO] Page paramètres image vidéo sélectionnée
+2026-06-01 20:37:08 [INFO] Page vidéo atteinte
+2026-06-01 20:37:08 [INFO] CheckBox trouvées :
+2026-06-01 20:37:08 [INFO]   - nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-06-01 20:37:08 [INFO]   - nom="Super Resolution" état=décochée rect=656,440,135x16
+2026-06-01 20:37:08 [INFO]   - nom="HDR (High Dynamic Range)" état=décochée rect=656,541,195x16
+2026-06-01 20:37:08 [INFO] Checkbox téléciné trouvée oui
+2026-06-01 20:37:08 [INFO] État avant : décochée
+2026-06-01 20:37:08 [INFO] Checkbox téléciné cible nom="Utiliser téléciné inversé" état=décochée rect=656,376,210x16
+2026-06-01 20:37:08 [INFO] Action : déjà décochée
+2026-06-01 20:37:08 [WARN] APPLY button not found
+2026-06-01 20:37:08 [ERROR] Appliquer introuvable ou clic impossible
