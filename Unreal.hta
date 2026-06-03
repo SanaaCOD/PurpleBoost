@@ -7,12 +7,14 @@
   BORDER="none"
   CAPTION="no"
   SHOWINTASKBAR="yes"
-  SINGLEINSTANCE="yes"
+  SINGLEINSTANCE="no"
   SYSMENU="no"
   SCROLL="no"
   SELECTION="no"
   CONTEXTMENU="no"
-  WINDOWSTATE="maximize"
+  WINDOWSTATE="normal"
+  WIDTH="1280"
+  HEIGHT="820"
   INNERBORDER="no"
   ICON="assets/images/icon.ico"
   MAXIMIZEBUTTON="no"
@@ -31,16 +33,28 @@ try { document.title = UNREAL_WINDOW_TITLE; } catch (eTitleEarly) {}
 html,body{
   margin:0;padding:0;
   width:100%;height:100%;
-  min-width:100%;min-height:100%;
-  max-width:100%;max-height:100%;
-  background:#05060a !important;
-  color:#F5F5F7;
   overflow:hidden;
+  background:#0a0a0f !important;
+  color:#F5F5F7;
   border:none !important;
   outline:none !important;
   box-sizing:border-box;
-  position:fixed !important;
-  top:0 !important;left:0 !important;
+}
+html.pb-startup-hold,html.pb-startup-hold body{
+  background:#000 !important;
+  overflow:hidden !important;
+}
+html.pb-startup-hold .app-shell{
+  visibility:hidden !important;
+  opacity:0 !important;
+}
+#app,.app-shell,.app,.root,.main-shell{
+  margin:0;padding:0;
+  width:100%;height:100%;
+  overflow:hidden;
+  background:#0a0a0f !important;
+  border:none;
+  box-sizing:border-box;
 }
 /* App principale : masquée visuellement pendant loading mais layout actif (mesure preload) */
 html.pb-app-preparing .app-shell,
@@ -82,12 +96,14 @@ html.pb-loading-active #unrealBootScreen{display:none !important;}
 #pbAuthGate,#pbLoadingScreen{
   position:fixed !important;
   top:0 !important;left:0 !important;right:0 !important;bottom:0 !important;
-  width:100% !important;height:100% !important;min-width:100% !important;min-height:100% !important;
+  width:100% !important;height:100% !important;
+  min-width:100% !important;min-height:100% !important;
+  max-width:100% !important;max-height:100% !important;
   margin:0 !important;padding:0 !important;border:0 !important;
-  z-index:2147483000 !important;
+  z-index:2147483647 !important;
   display:none !important;
   overflow:hidden !important;
-  background:#000 !important;
+  background:#0a0a0f !important;
   font-family:"Segoe UI",Arial,sans-serif;color:#fff;
   box-sizing:border-box !important;
 }
@@ -160,12 +176,13 @@ html.pb-main-unlocked #pbLoadingScreen{
   filter:drop-shadow(0 0 10px rgba(0,207,255,.5)) drop-shadow(0 0 16px rgba(168,85,247,.45)) drop-shadow(0 0 12px rgba(255,79,216,.35));
 }
 .pb-loading-ring{
-  width:40px;height:40px;margin:0 auto 18px;border-radius:50%;
-  border:3px solid rgba(168,85,247,.12);
-  border-top-color:#00CFFF;border-right-color:#FF4FD8;border-bottom-color:rgba(168,85,247,.25);
-  border-left-color:rgba(0,207,255,.2);
-  box-shadow:0 0 18px rgba(0,207,255,.35),0 0 22px rgba(255,79,216,.28);
-  animation:pbSpin .8s linear infinite;
+  width:44px;height:44px;margin:0 auto 18px;border-radius:50%;
+  border:3px solid rgba(168,85,247,.15);
+  border-top-color:#c084fc;border-right-color:#00CFFF;border-bottom-color:#a855f7;
+  border-left-color:rgba(124,58,237,.35);
+  box-shadow:0 0 20px rgba(168,85,247,.55),0 0 28px rgba(0,207,255,.35),0 0 18px rgba(255,79,216,.3);
+  animation:pbSpin .75s linear infinite;
+  -ms-animation:pbSpin .75s linear infinite;
 }
 .pb-loading-text{
   font-size:13px;color:#9ca3af;letter-spacing:.05em;
@@ -185,6 +202,7 @@ html.pb-main-unlocked #pbLoadingScreen{
   window.__UNREAL_LAUNCH_GATE = true;
   window.__UNREAL_IS_ELEVATED = false;
   window.__UNREAL_NEEDS_ELEVATION = false;
+  window.__UNREAL_HOST_VISIBLE = false;
   try {
     var sh = new ActiveXObject("WScript.Shell");
     if (sh.Run("cmd.exe /c net session >nul 2>&1", 0, true) === 0) {
@@ -192,6 +210,280 @@ html.pb-main-unlocked #pbLoadingScreen{
     }
   } catch (eGate) {}
 })();
+
+(function unrealDetectLauncherMode() {
+  window.__UNREAL_LAUNCHER_MODE = false;
+  try {
+    var a = WScript.Arguments;
+    var n = a.length || 0;
+    var i;
+    for (i = 0; i < n; i++) {
+      var part = String(a.Item ? a.Item(i) : a(i));
+      if (/--launcher-mode/i.test(part)) {
+        window.__UNREAL_LAUNCHER_MODE = true;
+        break;
+      }
+    }
+  } catch (eLm) {}
+})();
+
+function pbIsLauncherMode() {
+  return window.__UNREAL_LAUNCHER_MODE === true;
+}
+
+function pbLauncherWriteState(phase, message) {
+  if (!pbIsLauncherMode()) return;
+  try {
+    ensurePurpleBoostDataDir();
+    createUnrealFolders();
+    var dir = UNREAL_LOGS;
+    if (!dir) return;
+    var fso = getFso();
+    if (!fso.FolderExists(dir)) fso.CreateFolder(dir);
+    var payload = {
+      phase: String(phase || ""),
+      message: String(message || ""),
+      ts: Date.now()
+    };
+    var tw = fso.CreateTextFile(dir + "\\launch-state.json", true);
+    tw.Write(JSON.stringify(payload));
+    tw.Close();
+  } catch (eSt) {}
+}
+
+/* ========== Lancement HTA (moteur ActiveX) — le splash visible est le lanceur natif si --launcher-mode ========== */
+var UnrealLaunch = {
+  PHASE_DORMANT: 0,
+  PHASE_HOST: 1,
+  PHASE_OVERLAY: 2,
+  PHASE_PRELOAD: 3,
+  PHASE_REVEAL: 4,
+  PHASE_LIVE: 5,
+  HOST_SETTLE_MS: 520,
+  REVEAL_SETTLE_MS: 100,
+  phase: 0,
+  hostReady: false,
+  hostSettling: false,
+  hostQueue: [],
+  overlayPresented: false,
+  appRevealed: false,
+  _resizeDebounceId: null,
+
+  log: function (msg) {
+    var line = String(msg || "");
+    try { log("[LAUNCH] " + line); } catch (eL) {}
+    try {
+      if (typeof unrealWindowLogLine === "function") unrealWindowLogLine(line);
+    } catch (eW) {}
+  },
+
+  paintBlack: function () {
+    try {
+      document.body.bgColor = "#0a0a0f";
+      document.bgColor = "#0a0a0f";
+      document.documentElement.style.backgroundColor = "#0a0a0f";
+      document.body.style.backgroundColor = "#0a0a0f";
+      document.documentElement.style.overflow = "hidden";
+      document.body.style.overflow = "hidden";
+      document.body.style.margin = "0";
+      document.body.style.padding = "0";
+    } catch (ePaint) {}
+  },
+
+  /** Une seule passe Win32 + document (équivalent ready-to-show / borderless TUNEDPC). */
+  settleHostOnce: function (doneCb) {
+    if (this.hostReady) {
+      try { if (typeof doneCb === "function") doneCb(); } catch (eDone0) {}
+      return;
+    }
+    if (this.hostSettling) {
+      if (typeof doneCb === "function") this.hostQueue.push(doneCb);
+      return;
+    }
+    this.hostSettling = true;
+    this.phase = this.PHASE_HOST;
+    this.log("host settle start");
+    if (pbIsLauncherMode()) {
+      var selfLm = this;
+      window.setTimeout(function () {
+        try { pbForceLayoutReflow(); } catch (eRfLm) {}
+        selfLm.hostReady = true;
+        selfLm.hostSettling = false;
+        selfLm.log("host settle skipped (native launcher)");
+        try { if (typeof doneCb === "function") doneCb(); } catch (eDoneLm) {}
+        var qLm = selfLm.hostQueue;
+        var j;
+        selfLm.hostQueue = [];
+        for (j = 0; j < qLm.length; j++) {
+          try { if (typeof qLm[j] === "function") qLm[j](); } catch (eQLm) {}
+        }
+      }, 40);
+      return;
+    }
+    try { pbApplyNormalWindowSize(); } catch (eSz) {}
+    var self = this;
+    window.setTimeout(function () {
+      try { unrealApplyViewportPixelLock(); } catch (eLock) {}
+      try { pbForceLayoutReflow(); } catch (eRf) {}
+      self.hostReady = true;
+      self.hostSettling = false;
+      try {
+        if (typeof unrealWindowLogSizes === "function") unrealWindowLogSizes("host settle");
+      } catch (eSz) {}
+      self.log("host settle done");
+      try { if (typeof doneCb === "function") doneCb(); } catch (eDone) {}
+      var q = self.hostQueue;
+      var i;
+      self.hostQueue = [];
+      for (i = 0; i < q.length; i++) {
+        try { if (typeof q[i] === "function") q[i](); } catch (eQ) {}
+      }
+    }, self.HOST_SETTLE_MS);
+  },
+
+  /** Point d'entrée onload : noir immédiat, pas de ShowWindow (pas de hide/show = pas de double ouverture). */
+  beginSession: function () {
+    this.phase = this.PHASE_DORMANT;
+    this.paintBlack();
+    try { pbHtmlClassAdd("pb-startup-hold"); } catch (eHold) {}
+    if (pbIsLauncherMode()) {
+      try {
+        window.moveTo(-32000, -32000);
+        window.resizeTo(1, 1);
+      } catch (eOff) {}
+      try { pbLauncherWriteState("starting", "Initialisation…"); } catch (eLs) {}
+      this.hostReady = true;
+    }
+    this.log("session begin");
+    try {
+      if (typeof unrealWindowLogSizes === "function") unrealWindowLogSizes("initial");
+    } catch (eSz) {}
+  },
+
+  resetForPreloadCycle: function () {
+    this.appRevealed = false;
+    this.overlayPresented = false;
+    this.phase = this.hostReady ? this.PHASE_HOST : this.PHASE_DORMANT;
+  },
+
+  /** Première présentation utilisateur : overlay auth/loading après settle (équivalent show après splash peint). */
+  presentOverlay: function () {
+    if (pbIsLauncherMode()) return;
+    if (this.overlayPresented) return;
+    var self = this;
+    this.settleHostOnce(function () {
+      if (self.overlayPresented) return;
+      self.overlayPresented = true;
+      self.phase = self.PHASE_OVERLAY;
+      try { pbHtmlClassRemove("pb-startup-hold"); } catch (eHold) {}
+      self.log("overlay presented");
+    });
+  },
+
+  markPreloading: function () {
+    if (this.phase === this.PHASE_OVERLAY || this.phase === this.PHASE_HOST) {
+      this.phase = this.PHASE_PRELOAD;
+      this.log("preload phase");
+    }
+  },
+
+  /** Révélation unique après [BOOT] app ready. */
+  revealApplication: function (doneCb) {
+    if (this.appRevealed) {
+      try { if (typeof doneCb === "function") doneCb(); } catch (eDup) {}
+      return;
+    }
+    this.phase = this.PHASE_REVEAL;
+    this.log("reveal start");
+    var self = this;
+    function finishReveal(deferCallback) {
+      try { pbForceLayoutReflow(); } catch (eRf) {}
+      pbRevealMainApplicationUi();
+      self.appRevealed = true;
+      self.phase = self.PHASE_LIVE;
+      self.log("reveal complete");
+      if (!deferCallback) {
+        try { if (typeof doneCb === "function") doneCb(); } catch (eDone) {}
+      }
+    }
+    if (pbIsLauncherMode()) {
+      try {
+        var sz = pbGetLauncherWindowSize();
+        window.resizeTo(sz.w, sz.h);
+        window.moveTo(sz.x, sz.y);
+      } catch (eSzLm) {}
+      finishReveal(true);
+      window.setTimeout(function () {
+        try { unrealApplyViewportPixelLock(); } catch (eLockLm) {}
+        try { pbForceLayoutReflow(); } catch (eRfLm) {}
+        try { pbLauncherWriteState("ready", "Prêt"); } catch (eRdyLm) {}
+        try { if (typeof doneCb === "function") doneCb(); } catch (eCbLm) {}
+      }, 200);
+      return;
+    }
+    this.settleHostOnce(function () {
+      window.setTimeout(function () {
+        try { unrealApplyViewportPixelLock(); } catch (eLock) {}
+        finishReveal();
+      }, self.REVEAL_SETTLE_MS);
+    });
+  },
+
+  onResizeDebounced: function () {
+    if (this._resizeDebounceId !== null) {
+      try { window.clearTimeout(this._resizeDebounceId); } catch (eClr) {}
+    }
+    var self = this;
+    this._resizeDebounceId = window.setTimeout(function () {
+      self._resizeDebounceId = null;
+      if (!self.hostReady || self.phase < self.PHASE_OVERLAY) return;
+      try { unrealApplyViewportPixelLock(); } catch (eR) {}
+    }, 150);
+  }
+};
+
+function unrealLaunchBootstrapLog(msg) { UnrealLaunch.log(msg); }
+function unrealLaunchBootstrapPaintBlack() { UnrealLaunch.paintBlack(); }
+function unrealLaunchBootstrapSettleHost(doneCb) { UnrealLaunch.settleHostOnce(doneCb); }
+function unrealLaunchBootstrapBegin() { UnrealLaunch.beginSession(); }
+function unrealLaunchBootstrapShowOverlayAfterPaint() { UnrealLaunch.presentOverlay(); }
+function unrealLaunchBootstrapRevealApplication(doneCb) { UnrealLaunch.revealApplication(doneCb); }
+function unrealLaunchBootstrapOnResize() { UnrealLaunch.onResizeDebounced(); }
+
+/** Réservé barre titre / diagnostic — jamais au boot (hide/show provoquait fermeture/réouverture). */
+function unrealSetHostWindowVisible(visible) {
+  try {
+    var sh = new ActiveXObject("WScript.Shell");
+    var titles = [UNREAL_WINDOW_TITLE, "Unreal", "Unreal Gaming Optimizer"];
+    var titleList = "";
+    var ti;
+    for (ti = 0; ti < titles.length; ti++) {
+      if (titleList) titleList += ",";
+      titleList += "'" + String(titles[ti]).replace(/'/g, "''") + "'";
+    }
+    var showCmd = visible ? 5 : 0;
+    var ps = "powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"& { "
+      + "$titles=@(" + titleList + "); "
+      + "Add-Type -TypeDefinition 'using System;using System.Runtime.InteropServices;using System.Text;public class UnrealWinShow { "
+      + "[DllImport(\\\"user32.dll\\\")] public static extern bool ShowWindow(System.IntPtr h,int n); "
+      + "[DllImport(\\\"user32.dll\\\")] public static extern System.IntPtr FindWindow(string c,string t); "
+      + "[DllImport(\\\"user32.dll\\\")] public static extern bool EnumWindows(UnrealWinShow.EnumProc lp,System.IntPtr p); "
+      + "public delegate bool EnumProc(System.IntPtr h,System.IntPtr p); "
+      + "[DllImport(\\\"user32.dll\\\")] public static extern int GetWindowText(System.IntPtr h,StringBuilder s,int c); "
+      + "}'; "
+      + "function Show-Hta([IntPtr]$hwnd,[int]$cmd) { if ($hwnd -ne [IntPtr]::Zero) { [void][UnrealWinShow]::ShowWindow($hwnd,$cmd) } }; "
+      + "$cmd=" + showCmd + "; "
+      + "$hwnd=[IntPtr]::Zero; "
+      + "foreach ($t in $titles) { $hwnd=[UnrealWinShow]::FindWindow($null,$t); if ($hwnd -eq [IntPtr]::Zero) { $hwnd=[UnrealWinShow]::FindWindow('IEFrame',$t) }; if ($hwnd -ne [IntPtr]::Zero) { break } }; "
+      + "if ($hwnd -ne [IntPtr]::Zero) { Show-Hta $hwnd $cmd } else { "
+      + "[UnrealWinShow]::EnumWindows({ param($h,$l) $sb=New-Object System.Text.StringBuilder 512; "
+      + "[void][UnrealWinShow]::GetWindowText($h,$sb,512); $txt=$sb.ToString(); "
+      + "foreach ($t in $titles) { if ($txt -like ('*'+$t+'*')) { Show-Hta $h $cmd; return $false } }; return $true },[IntPtr]::Zero) | Out-Null } "
+      + "}\"";
+    sh.Run(ps, 0, false);
+    window.__UNREAL_HOST_VISIBLE = !!visible;
+  } catch (eVis) {}
+}
 </script>
 
 <style type="text/css">
@@ -316,14 +608,15 @@ html{
   margin:0;padding:0;
   border:none !important;
   outline:none;
-  background:#05060a;
+  background:#0a0a0f;
 }
 .app-shell{
   display:flex;flex-direction:column;
   width:100%;height:100%;
   max-width:100%;max-height:100%;
-  overflow:hidden;background:#05060a;
+  overflow:hidden;background:#08080d;
   border:none;outline:none;
+  box-sizing:border-box;
 }
 .unreal-titlebar{
   flex:0 0 32px;height:32px;min-height:32px;
@@ -953,6 +1246,10 @@ label{display:block;margin-top:12px;font-size:10px;letter-spacing:.14em;text-tra
 .pb-update-status.ok{color:#4ade80;}
 .pb-update-status.err{color:#f87171;}
 .pb-update-status.info{color:#9ca3af;}
+.pb-update-actions{margin-top:12px;display:none;gap:10px;flex-wrap:wrap;}
+.pb-update-actions.visible{display:flex;}
+#page-settings .pb-update-version-row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px;}
+#page-settings .pb-update-version-row .card{flex:1;min-width:200px;}
 #page-settings .neon-panel{
   border:2px solid rgba(184,168,255,.45);
   background-color:#0a0a0e;
@@ -1609,15 +1906,17 @@ var TCP_OPTIMIZER_FOLDER = "C:\\ProgramData\\Unreal\\Tools\\TCPOptimizer\\";
 var TCP_OPTIMIZER_PATH = "C:\\ProgramData\\Unreal\\Tools\\TCPOptimizer\\TCPOptimizer.exe";
 
 var APP_VERSION = "1.0.0";
-/** GitHub Releases — remplacer TON_USER et TON_REPO par le dépôt officiel. */
-var APP_UPDATE_GITHUB_OWNER = "TON_USER";
-var APP_UPDATE_GITHUB_REPO = "TON_REPO";
+var APP_UPDATE_GITHUB_OWNER = "SanaaCOD";
+var APP_UPDATE_GITHUB_REPO = "PurpleBoost";
 var APP_UPDATE_GITHUB_API_LATEST =
   "https://api.github.com/repos/" + APP_UPDATE_GITHUB_OWNER + "/" + APP_UPDATE_GITHUB_REPO + "/releases/latest";
-/** Dernière release résolue (prépare téléchargement / install auto EXE plus tard). */
 var _appUpdatePending = null;
 var _appUpdateLastCheck = null;
+var _appUpdateDownloadPath = "";
+var _appUpdateDownloadInProgress = false;
+var _appUpdateInstallInProgress = false;
 var UNREAL_BASE = "C:\\ProgramData\\Unreal";
+var APP_UPDATE_DIR = UNREAL_BASE + "\\Updates";
 var UNREAL_TOOLS = UNREAL_BASE + "\\Tools";
 var UNREAL_TCP_DIR = UNREAL_TOOLS + "\\TCPOptimizer";
 var UNREAL_TCP_EXE = TCP_OPTIMIZER_PATH;
@@ -2586,7 +2885,7 @@ function launchFileAsAdminWithArgs(path, args) {
 }
 
 function parseUnrealCommandLineArgs() {
-  var out = { autoDduClean: false, baseDir: "", dduPath: "" };
+  var out = { autoDduClean: false, baseDir: "", dduPath: "", launcherMode: false, windowWidth: 0, windowHeight: 0 };
   try {
     if (typeof WScript === "undefined" || !WScript.Arguments) return out;
     var a = WScript.Arguments;
@@ -2604,12 +2903,56 @@ function parseUnrealCommandLineArgs() {
       if (/^--ddu-path$/i.test(part) && i + 1 < n) {
         out.dduPath = getAbsolutePathFs(String(a.Item ? a.Item(i + 1) : a(i + 1)));
         i++;
-      } else if (/^--ddu-path=(.+)$/i.test(part)) {
+      } else       if (/^--ddu-path=(.+)$/i.test(part)) {
         out.dduPath = getAbsolutePathFs(part.replace(/^--ddu-path=/i, "").replace(/^\"|\"$/g, ""));
+      }
+      if (/--launcher-mode/i.test(part)) out.launcherMode = true;
+      if (/^--window-width$/i.test(part) && i + 1 < n) {
+        out.windowWidth = parseInt(String(a.Item ? a.Item(i + 1) : a(i + 1)), 10) || 0;
+        i++;
+      } else if (/^--window-width=(\d+)$/i.test(part)) {
+        out.windowWidth = parseInt(part.replace(/^--window-width=/i, ""), 10) || 0;
+      }
+      if (/^--window-height$/i.test(part) && i + 1 < n) {
+        out.windowHeight = parseInt(String(a.Item ? a.Item(i + 1) : a(i + 1)), 10) || 0;
+        i++;
+      } else if (/^--window-height=(\d+)$/i.test(part)) {
+        out.windowHeight = parseInt(part.replace(/^--window-height=/i, ""), 10) || 0;
       }
     }
   } catch (eA) {}
+  if (out.launcherMode) window.__UNREAL_LAUNCHER_MODE = true;
   return out;
+}
+
+function pbApplyNormalWindowSize() {
+  var sz = pbGetLauncherWindowSize();
+  try {
+    window.resizeTo(sz.w, sz.h);
+    window.moveTo(sz.x, sz.y);
+  } catch (eWin) {}
+  return sz;
+}
+
+function pbGetLauncherWindowSize() {
+  var w = 1280;
+  var h = 820;
+  try {
+    var cmd = parseUnrealCommandLineArgs();
+    if (cmd.windowWidth > 400) w = cmd.windowWidth;
+    if (cmd.windowHeight > 300) h = cmd.windowHeight;
+  } catch (eCmd) {}
+  try {
+    if (screen && screen.availWidth && w > screen.availWidth - 40) w = screen.availWidth - 40;
+    if (screen && screen.availHeight && h > screen.availHeight - 40) h = screen.availHeight - 40;
+  } catch (eScr) {}
+  var x = 0;
+  var y = 0;
+  try {
+    x = Math.max(0, Math.floor(((screen.availWidth || w) - w) / 2));
+    y = Math.max(0, Math.floor(((screen.availHeight || h) - h) / 2));
+  } catch (eXY) {}
+  return { w: w, h: h, x: x, y: y };
 }
 
 function getPersistedApplicationBaseDirectoryPath() {
@@ -13001,6 +13344,7 @@ function runPowerShellAsync(cmd, waitForPath, onDone, timeoutMs) {
 
 function controllerCoIsSilentDetectReason(reason) {
   if (reason === "manual") return false;
+  if (reason === "boot-preload") return true;
   if (reason === "initial") {
     return !!(controllerOverclockerState.lastStableDevices && controllerOverclockerState.lastStableDevices.length);
   }
@@ -17870,10 +18214,20 @@ function pbShowAuthGate(viewName) {
   pbHtmlClassRemove("pb-loading-active");
   pbHtmlClassRemove("pb-app-preparing");
   pbHtmlClassAdd("pb-auth-active");
+  pbHtmlClassAdd("pb-startup-hold");
   pbShowAuthView(viewName || "welcome");
   pbLockBodyOverlay(true);
-  scheduleBorderlessHtaNativeChrome();
   try { pbInitAuthLogos(); } catch (eL) {}
+  if (pbIsLauncherMode()) {
+    try { pbLauncherWriteState("auth", "Connexion…"); } catch (eLa) {}
+    var gateLm = $("pbAuthGate");
+    if (gateLm) {
+      pbApplyFullscreenOverlay(gateLm);
+      gateLm.style.display = "block";
+      gateLm.style.visibility = "visible";
+    }
+    return;
+  }
   var gate = $("pbAuthGate");
   var load = $("pbLoadingScreen");
   if (load) {
@@ -17885,6 +18239,7 @@ function pbShowAuthGate(viewName) {
     gate.style.display = "block";
     gate.style.visibility = "visible";
   }
+  unrealLaunchBootstrapShowOverlayAfterPaint();
 }
 
 function pbHideAuthGate() {
@@ -17906,15 +18261,22 @@ function pbShowLoadingScreen() {
   pbHtmlClassRemove("pb-auth-active");
   pbHtmlClassAdd("pb-loading-active");
   pbHtmlClassAdd("pb-app-preparing");
+  pbHtmlClassAdd("pb-startup-hold");
   pbLockBodyOverlay(true);
-  scheduleBorderlessHtaNativeChrome();
+  if (pbIsLauncherMode()) {
+    try { pbLauncherWriteState("loading", "Chargement…"); } catch (eLl) {}
+    try { UnrealLaunch.markPreloading(); } catch (eMp) {}
+    return;
+  }
   try { pbInitLoadingBrandLogo(); } catch (eLb) {}
   var load = $("pbLoadingScreen");
   if (load) {
     pbApplyFullscreenOverlay(load);
     load.style.display = "block";
     load.style.visibility = "visible";
+    load.style.background = "#000";
   }
+  unrealLaunchBootstrapShowOverlayAfterPaint();
 }
 
 function pbHideLoadingScreen() {
@@ -18075,14 +18437,15 @@ var _pbPreloadPipelineDone = false;
 var _pbAnimationFramesDone = false;
 var PB_PRELOAD_MAX_MS = 10000;
 var PB_PRELOAD_MIN_MS = 3000;
-var _pbLoadReady = {
-  json: false,
+var   _pbBoot = {
   assets: false,
   sidebar: false,
   navigation: false,
-  ui: false,
   dashboard: false,
   sensors: false,
+  polling: false,
+  devices: false,
+  ui: false,
   app: false
 };
 
@@ -18090,39 +18453,56 @@ function pbRunPreloadStep(stepFn) {
   try { if (typeof stepFn === "function") stepFn(); } catch (eStep) {}
 }
 
-function pbLoadingLog(msg) {
+function pbBootLog(msg) {
   var ms = Date.now() - (_pbPreloadStartedAt || Date.now());
-  var line = "[LOADING] " + msg + " (+" + ms + "ms)";
+  var line = "[BOOT] " + msg + " (+" + ms + "ms)";
   try { appendFileLogLine("[" + nowTime() + "] " + line); } catch (e0) {}
   try { log(line); } catch (e1) {}
-}
-
-function pbSetLoadReady(key) {
-  if (_pbLoadReady[key]) return;
-  _pbLoadReady[key] = true;
-  if (key === "sidebar" || key === "navigation" || key === "ui" ||
-      key === "dashboard" || key === "sensors" || key === "app") {
-    pbLoadingLog(key + " ready");
+  if (pbIsLauncherMode()) {
+    try { pbLauncherWriteState("loading", String(msg || "Chargement…")); } catch (eLs) {}
   }
 }
 
-function pbIsAllPreloadStagesReady() {
-  return _pbLoadReady.json && _pbLoadReady.assets && _pbLoadReady.sidebar &&
-    _pbLoadReady.navigation && _pbLoadReady.ui && _pbLoadReady.dashboard &&
-    _pbLoadReady.sensors && _pbLoadReady.app;
+function pbBootMarkReady(key) {
+  if (_pbBoot[key]) return;
+  _pbBoot[key] = true;
+  if (key === "sidebar") pbBootLog("sidebar ready");
+  else if (key === "navigation") pbBootLog("navigation ready");
+  else if (key === "dashboard") pbBootLog("home ready");
+  else if (key === "sensors") pbBootLog("stats ready");
+  else if (key === "polling") pbBootLog("polling ready");
+  else if (key === "devices") pbBootLog("devices preload ready");
+  else if (key === "ui") pbBootLog("ui ready");
+  else if (key === "app") pbBootLog("app ready");
+}
+
+function pbBootAllStagesReady() {
+  return _pbBoot.assets && _pbBoot.sidebar && _pbBoot.navigation &&
+    _pbBoot.dashboard && _pbBoot.sensors && _pbBoot.polling && _pbBoot.devices &&
+    _pbBoot.ui && _pbBoot.app;
+}
+
+function pbBootResetFlags() {
+  _pbBoot.assets = false;
+  _pbBoot.sidebar = false;
+  _pbBoot.navigation = false;
+  _pbBoot.dashboard = false;
+  _pbBoot.sensors = false;
+  _pbBoot.polling = false;
+  _pbBoot.devices = false;
+  _pbBoot.ui = false;
+  _pbBoot.app = false;
 }
 
 function pbIsMainAppReady() {
   try {
-    if (!_pbLoadReady.sidebar || !_pbLoadReady.navigation || !_pbLoadReady.ui ||
-        !_pbLoadReady.dashboard || !_pbLoadReady.sensors) {
-      return false;
-    }
+    if (!pbBootAllStagesReady() || !_pbBoot.app) return false;
     var shell = document.querySelector(".app-shell");
     var sidebar = document.querySelector(".sidebar");
     var home = document.getElementById("page-home");
     var nav = document.getElementsByClassName("navbtn");
     if (!shell || !sidebar || !home) return false;
+    if (shell.offsetWidth < 200 || shell.offsetHeight < 200) return false;
     if (!nav || nav.length < 8) return false;
     if (currentPageName !== "home") return false;
     if (!home.className || home.className.indexOf("active") < 0) return false;
@@ -18133,6 +18513,7 @@ function pbIsMainAppReady() {
     }
     if (!pbIsHomeHardwareDashboardReady()) return false;
     if (!pbIsHomeStatsCardsReady()) return false;
+    if (homeStatsIntervalId === null) return false;
     return true;
   } catch (eReady) {
     return false;
@@ -18140,14 +18521,14 @@ function pbIsMainAppReady() {
 }
 
 function pbTryMarkAppReady() {
-  if (_pbLoadReady.app) return true;
-  if (!_pbLoadReady.json || !_pbLoadReady.assets || !_pbLoadReady.sidebar ||
-      !_pbLoadReady.navigation || !_pbLoadReady.ui || !_pbLoadReady.dashboard ||
-      !_pbLoadReady.sensors) {
+  if (_pbBoot.app) return true;
+  if (!_pbBoot.assets || !_pbBoot.sidebar || !_pbBoot.navigation || !_pbBoot.ui ||
+      !_pbBoot.dashboard || !_pbBoot.sensors || !_pbBoot.polling || !_pbBoot.devices) {
     return false;
   }
-  if (!pbIsMainAppReady()) return false;
-  pbSetLoadReady("app");
+  var shell = document.querySelector(".app-shell");
+  if (!shell || shell.offsetWidth < 200) return false;
+  pbBootMarkReady("app");
   return true;
 }
 
@@ -18200,14 +18581,13 @@ function pbPrimeNavigationAndListeners() {
 
 function pbVerifySidebarReady() {
   try {
-    unrealApplyViewportPixelLock();
     var sidebar = document.querySelector(".sidebar");
     if (sidebar && sidebar.offsetWidth > 40) {
-      pbSetLoadReady("sidebar");
+      pbBootMarkReady("sidebar");
       return;
     }
   } catch (eSb) {}
-  pbSetLoadReady("sidebar");
+  pbBootMarkReady("sidebar");
 }
 
 function pbIsHomeHardwareDashboardReady() {
@@ -18243,7 +18623,7 @@ function pbPreloadAssetsAsync(doneCb) {
   function finish() {
     if (finished) return;
     finished = true;
-    pbSetLoadReady("assets");
+    _pbBoot.assets = true;
     try { if (typeof doneCb === "function") doneCb(); } catch (eDone) {}
   }
   var wait = 0;
@@ -18278,16 +18658,15 @@ function pbPreloadDashboardAsync(doneCb) {
   try { applyHomeStatsCacheToUi(); } catch (eUi0) {}
   function pollDash() {
     pbForceLayoutReflow();
-    unrealApplyViewportPixelLock();
     var hwOk = pbIsHomeHardwareDashboardReady();
     var dashElapsed = Date.now() - dashStart;
-    if (hwOk || dashElapsed >= 4000) {
-      pbSetLoadReady("dashboard");
+    if (hwOk || dashElapsed >= 5500) {
+      pbBootMarkReady("dashboard");
       pbPreloadSensorsAsync(doneCb);
       return;
     }
-    if (Date.now() - _pbPreloadStartedAt >= PB_PRELOAD_MAX_MS - 800) {
-      pbSetLoadReady("dashboard");
+    if (Date.now() - _pbPreloadStartedAt >= PB_PRELOAD_MAX_MS - 1200) {
+      pbBootMarkReady("dashboard");
       pbPreloadSensorsAsync(doneCb);
       return;
     }
@@ -18305,14 +18684,14 @@ function pbPreloadSensorsAsync(doneCb) {
     try { applyHomeStatsCacheToUi(); } catch (eUi2) {}
     var statsOk = pbIsHomeStatsCardsReady();
     var elapsed = Date.now() - sensorStart;
-    if (statsOk || elapsed >= 6500) {
-      pbSetLoadReady("sensors");
-      try { if (typeof doneCb === "function") doneCb(); } catch (eCb) {}
+    if (statsOk || elapsed >= 7500) {
+      pbBootMarkReady("sensors");
+      pbPreloadDevicesAsync(doneCb);
       return;
     }
-    if (Date.now() - _pbPreloadStartedAt >= PB_PRELOAD_MAX_MS - 400) {
-      pbSetLoadReady("sensors");
-      try { if (typeof doneCb === "function") doneCb(); } catch (eCb2) {}
+    if (Date.now() - _pbPreloadStartedAt >= PB_PRELOAD_MAX_MS - 600) {
+      pbBootMarkReady("sensors");
+      pbPreloadDevicesAsync(doneCb);
       return;
     }
     window.setTimeout(pollSensors, 150);
@@ -18320,36 +18699,105 @@ function pbPreloadSensorsAsync(doneCb) {
   pollSensors();
 }
 
+function pbPreloadPollingAsync(doneCb) {
+  try {
+    if (homeStatsIntervalId === null) {
+      homeStatsIntervalId = window.setInterval(function () {
+        if (currentPageName === "home") scheduleHomeStatsBackgroundCollect();
+      }, HOME_STATS_MS);
+    }
+    if (!homeStatsWorkerBusy && currentPageName === "home") {
+      try { scheduleHomeStatsBackgroundCollect(); } catch (eSt2) {}
+    }
+  } catch (ePoll) {}
+  var pollStart = Date.now();
+  function tick() {
+    pbForceLayoutReflow();
+    try { applyHomeStatsCacheToUi(); } catch (eUi) {}
+    var intervalOk = homeStatsIntervalId !== null;
+    var collectStarted = homeStatsWorkerBusy || homeStatsPollIntervalId !== null;
+    var elapsed = Date.now() - pollStart;
+    if ((intervalOk && collectStarted) || elapsed >= 2500) {
+      pbBootMarkReady("polling");
+      pbPreloadDevicesAsync(doneCb);
+      return;
+    }
+    if (Date.now() - _pbPreloadStartedAt >= PB_PRELOAD_MAX_MS - 350) {
+      pbBootMarkReady("polling");
+      pbPreloadDevicesAsync(doneCb);
+      return;
+    }
+    window.setTimeout(tick, 120);
+  }
+  tick();
+}
+
+var PB_DEVICES_PRELOAD_MAX_MS = 5000;
+
+/** Prépare onglet Périphériques : cache + détection légère (pas de boost / HIDUSBF). */
+function initControllerOverclockerUiPreload() {
+  try { updateControllerOverclockerHidusbfBadge(); } catch (eBadge) {}
+  var sel = $("controllerOverclockerSelect");
+  if (sel) sel.onchange = onControllerOverclockerSelectChange;
+  controllerOverclockerState.statusPending = false;
+  if (controllerOverclockerState.cards && controllerOverclockerState.cards.length) {
+    controllerOverclockerState.statusLoaded = true;
+  } else {
+    try { setControllerOverclockerPendingUi(); } catch (ePen) {}
+  }
+  try { updateControllerApplyUi(); } catch (eApp) {}
+}
+
+function pbPreloadDevicesAsync(doneCb) {
+  pbBootLog("devices preload start");
+  var devStart = Date.now();
+  try { initControllerOverclockerUiPreload(); } catch (eUi) {}
+  try { loadControllerOverclockerFromCacheOnly(); } catch (eCache) {}
+  function finishDevices() {
+    if (_pbBoot.devices) {
+      try { if (typeof doneCb === "function") doneCb(); } catch (eDone) {}
+      return;
+    }
+    pbBootMarkReady("devices");
+    try { if (typeof doneCb === "function") doneCb(); } catch (eDone2) {}
+  }
+  function pollDevices() {
+    if (!_pbBoot.devices && !controllerOverclockerState.scanning) {
+      finishDevices();
+      return;
+    }
+    if (Date.now() - devStart >= PB_DEVICES_PRELOAD_MAX_MS) {
+      finishDevices();
+      return;
+    }
+    window.setTimeout(pollDevices, 120);
+  }
+  window.setTimeout(function () {
+    try { runControllerDetect("boot-preload"); } catch (eDet) {}
+    pollDevices();
+  }, 80);
+}
+
 function pbCanCompleteLaunch() {
   var elapsed = Date.now() - _pbPreloadStartedAt;
   if (elapsed < PB_PRELOAD_MIN_MS) return false;
   if (!_pbPreloadPipelineDone || !_pbAnimationFramesDone) return false;
   pbTryMarkAppReady();
-  if (!pbIsAllPreloadStagesReady()) return false;
+  if (!_pbBoot.app) return false;
   return pbIsMainAppReady();
 }
 
 function pbRunPreloadPipelineAsync(doneCb) {
-  pbLoadingLog("pipeline start");
-  _pbLoadReady.json = false;
-  _pbLoadReady.assets = false;
-  _pbLoadReady.sidebar = false;
-  _pbLoadReady.navigation = false;
-  _pbLoadReady.ui = false;
-  _pbLoadReady.dashboard = false;
-  _pbLoadReady.sensors = false;
-  _pbLoadReady.app = false;
+  pbBootLog("bootstrap start");
+  pbBootResetFlags();
 
   function finishPipeline() {
     pbForceLayoutReflow();
-    unrealApplyViewportPixelLock();
     pbWaitAnimationFrames(2, function () {
-      _pbAnimationFramesDone = true;
       pbForceLayoutReflow();
-      unrealApplyViewportPixelLock();
       pbTryMarkAppReady();
+      _pbAnimationFramesDone = true;
       _pbPreloadPipelineDone = true;
-      unrealLogViewportAudit("preload-complete");
       try { if (typeof doneCb === "function") doneCb(); } catch (eDone) {}
     });
   }
@@ -18361,7 +18809,7 @@ function pbRunPreloadPipelineAsync(doneCb) {
     pbRunPreloadStep(function () { try { refreshAccountUi(); } catch (eAcc) {} });
     pbRunPreloadStep(function () { try { initOptimizationTab(); } catch (eOpt) {} });
     pbForceLayoutReflow();
-    pbSetLoadReady("ui");
+    pbBootMarkReady("ui");
     pbPreloadDashboardAsync(finishPipeline);
   }
 
@@ -18370,7 +18818,7 @@ function pbRunPreloadPipelineAsync(doneCb) {
       window.setTimeout(stepNav, 80);
       return;
     }
-    pbSetLoadReady("navigation");
+    pbBootMarkReady("navigation");
     window.setTimeout(stepUi, 40);
   }
 
@@ -18387,11 +18835,9 @@ function pbRunPreloadPipelineAsync(doneCb) {
     pbRunPreloadStep(function () { ensurePurpleBoostDataDir(); createUnrealFolders(); });
     pbRunPreloadStep(function () { try { initApplicationBaseDirectory(); } catch (eBase) {} });
     pbPreloadJsonStatesOnly();
-    pbSetLoadReady("json");
     window.setTimeout(stepAssets, 30);
   }
 
-  try { unrealApplyViewportPixelLock(); } catch (eVp) {}
   stepJson();
 }
 
@@ -18406,17 +18852,18 @@ function pbCompleteLaunch(fromTimeout) {
 }
 
 function pbForcePreloadStagesForTimeout() {
-  if (!_pbLoadReady.json) { _pbLoadReady.json = true; }
-  if (!_pbLoadReady.assets) { _pbLoadReady.assets = true; }
-  if (!_pbLoadReady.sidebar) pbSetLoadReady("sidebar");
-  if (!_pbLoadReady.navigation) pbSetLoadReady("navigation");
-  if (!_pbLoadReady.ui) pbSetLoadReady("ui");
-  if (!_pbLoadReady.dashboard) pbSetLoadReady("dashboard");
-  if (!_pbLoadReady.sensors) pbSetLoadReady("sensors");
+  if (!_pbBoot.assets) _pbBoot.assets = true;
+  if (!_pbBoot.sidebar) pbBootMarkReady("sidebar");
+  if (!_pbBoot.navigation) pbBootMarkReady("navigation");
+  if (!_pbBoot.ui) pbBootMarkReady("ui");
+  if (!_pbBoot.dashboard) pbBootMarkReady("dashboard");
+  if (!_pbBoot.sensors) pbBootMarkReady("sensors");
+  if (!_pbBoot.polling) pbBootMarkReady("polling");
+  if (!_pbBoot.devices) pbBootMarkReady("devices");
   _pbPreloadPipelineDone = true;
   _pbAnimationFramesDone = true;
   pbTryMarkAppReady();
-  if (!_pbLoadReady.app) pbSetLoadReady("app");
+  if (!_pbBoot.app) pbBootMarkReady("app");
 }
 
 function pbPollPreloadReady() {
@@ -18438,20 +18885,15 @@ function pbStartLoadingAndPreload() {
     pbShowAuthGate("welcome");
     return;
   }
+  _pbFinishLaunchUiDone = false;
+  try { UnrealLaunch.resetForPreloadCycle(); } catch (eLc) {}
   _pbPreloadFinished = false;
   _pbPreloadPipelineDone = false;
   _pbAnimationFramesDone = false;
-  _pbLoadReady.json = false;
-  _pbLoadReady.assets = false;
-  _pbLoadReady.sidebar = false;
-  _pbLoadReady.navigation = false;
-  _pbLoadReady.ui = false;
-  _pbLoadReady.dashboard = false;
-  _pbLoadReady.sensors = false;
-  _pbLoadReady.app = false;
+  pbBootResetFlags();
   _pbPreloadStartedAt = Date.now();
   pbShowLoadingScreen();
-  try { unrealApplyViewportPixelLock(); unrealScheduleViewportSync(); } catch (eVp0) {}
+  try { UnrealLaunch.markPreloading(); } catch (ePh) {}
   window.setTimeout(function () {
     pbRunPreloadPipelineAsync(function () {});
     pbPollPreloadReady();
@@ -18463,36 +18905,24 @@ function pbStartLoadingAndPreload() {
 }
 
 function pbFinishLaunch(fromTimeout) {
-  if (!fromTimeout && !pbIsAllPreloadStagesReady()) {
+  if (!fromTimeout && (!_pbBoot.app || !pbBootAllStagesReady())) {
     pbPollPreloadReady();
     return;
   }
+  if (!_pbBoot.app) pbTryMarkAppReady();
+  if (!_pbBoot.app && fromTimeout) pbBootMarkReady("app");
+  if (!_pbBoot.app) {
+    pbPollPreloadReady();
+    return;
+  }
+  if (_pbFinishLaunchUiDone) return;
+  _pbFinishLaunchUiDone = true;
+
   var loadMs = Date.now() - _pbPreloadStartedAt;
-  if (!_pbLoadReady.app) pbTryMarkAppReady();
 
-  pbHideLoadingScreen();
-  pbHideAuthGate();
-  pbHtmlClassRemove("pb-loading-active");
-  pbHtmlClassRemove("pb-auth-active");
-  pbHtmlClassRemove("pb-app-preparing");
-  pbHtmlClassAdd("pb-main-unlocked");
-  pbLockBodyOverlay(false);
-
-  unrealMarkUiReady();
-  pbForceLayoutReflow();
-
-  try { unrealFitWindowToMonitor(); } catch (eFit) {}
-  try { unrealScheduleViewportSync(); } catch (eSync) {}
-  try { log("PurpleBoost démarré" + (fromTimeout ? " (délai max.)" : "") + " après " + loadMs + "ms."); } catch (eLog) {}
-  pbLoadingLog("hiding overlay (total " + loadMs + "ms" + (fromTimeout ? ", max timeout" : "") + ")");
-
-  window.setTimeout(function () {
-    try { showPage("home"); } catch (ePg) {}
-    try { applyHomeStatsCacheToUi(); } catch (eUi) {}
-    if (homeStatsIntervalId === null) {
-      try { ensureHomeStatsTimer(); } catch (eTm) {}
-    }
-  }, 0);
+  UnrealLaunch.revealApplication(function () {
+    try { log("PurpleBoost démarré" + (fromTimeout ? " (délai max.)" : "") + " après " + loadMs + "ms."); } catch (eLog) {}
+  });
 
   window.setTimeout(function () {
     try { RunAutomationHealthCheck(); } catch (eHealth) {}
@@ -18506,6 +18936,7 @@ function pbFinishLaunch(fromTimeout) {
 function pbBeginApplicationLaunch() {
   pbDismissBootScreen();
   try { ensurePurpleBoostDataDir(); } catch (eDir) {}
+  try { pbLauncherWriteState("boot", "Démarrage…"); } catch (eLb0) {}
   pbHtmlClassRemove("pb-main-unlocked");
   pbHtmlClassRemove("unreal-ready");
   if (!pbHasValidSession()) {
@@ -18563,6 +18994,15 @@ function initSettingsUi() {
   $("setVersion").innerText = APP_VERSION;
   var pbVer = $("pbUpdateLocalVersion");
   if (pbVer) pbVer.innerText = appUpdateFormatDisplayVersion(APP_VERSION);
+  var pbLatest = $("pbUpdateLatestVersion");
+  if (pbLatest) pbLatest.innerText = "—";
+  pbUpdateSetActionsVisible(false);
+}
+
+function appUpdateLog(phase) {
+  var line = "[UPDATE] " + String(phase || "");
+  try { log(line); } catch (eLog) {}
+  try { appendFileLogLine("[" + nowTime() + "] " + line); } catch (eFile) {}
 }
 
 function pbSetUpdateStatus(text, kind) {
@@ -18575,7 +19015,31 @@ function pbSetUpdateStatus(text, kind) {
     el.innerText = text || "";
     el.className = cls;
   }
-  try { log("[UPDATE] " + (text || "")); } catch (eLog) {}
+}
+
+function pbUpdateSetActionsVisible(show) {
+  var box = $("pbUpdateActions");
+  if (!box) return;
+  box.className = show ? "pb-update-actions visible" : "pb-update-actions";
+}
+
+function pbUpdateSetLatestVersionLabel(versionStr) {
+  var el = $("pbUpdateLatestVersion");
+  if (!el) return;
+  if (!versionStr) {
+    el.innerText = "—";
+    return;
+  }
+  el.innerText = appUpdateFormatDisplayVersion(versionStr);
+}
+
+function appUpdateEnsureDir() {
+  try {
+    createUnrealFolders();
+    var fso = getFso();
+    if (!fso.FolderExists(APP_UPDATE_DIR)) fso.CreateFolder(APP_UPDATE_DIR);
+  } catch (eDir) {}
+  return APP_UPDATE_DIR;
 }
 
 function appUpdateNormalizeVersion(versionStr) {
@@ -18623,18 +19087,21 @@ function appUpdateHttpGetText(url) {
   return xhr.responseText || "";
 }
 
-/** Choisit l'asset .exe de la release (pour install auto future). */
-function appUpdatePickExeDownloadUrl(assets) {
-  if (!assets || !assets.length) return "";
+/** Choisit l'asset .exe de la release GitHub (browser_download_url). */
+function appUpdatePickExeAsset(assets) {
+  var empty = { url: "", name: "" };
+  if (!assets || !assets.length) return empty;
   var i;
   for (i = 0; i < assets.length; i++) {
     var a = assets[i];
     if (!a) continue;
-    var name = String(a.name || "").toLowerCase();
-    var url = a.browser_download_url || "";
-    if (url && name.indexOf(".exe") >= 0) return url;
+    var name = String(a.name || "");
+    var url = String(a.browser_download_url || "");
+    if (url && /\.exe$/i.test(name)) {
+      return { url: url, name: name };
+    }
   }
-  return "";
+  return empty;
 }
 
 function appUpdateParseGithubLatestRelease(jsonText) {
@@ -18642,78 +19109,174 @@ function appUpdateParseGithubLatestRelease(jsonText) {
   var htmlUrl = "";
   var publishedAt = "";
   var downloadUrl = "";
+  var assetName = "";
   try {
     var obj = JSON.parse(jsonText);
     if (obj) {
       tag = String(obj.tag_name || "");
       htmlUrl = String(obj.html_url || "");
       publishedAt = String(obj.published_at || "");
-      downloadUrl = appUpdatePickExeDownloadUrl(obj.assets);
+      var picked = appUpdatePickExeAsset(obj.assets);
+      downloadUrl = picked.url;
+      assetName = picked.name;
     }
   } catch (eJson) {
     var mTag = jsonText.match(/"tag_name"\s*:\s*"([^"]+)"/i);
     var mUrl = jsonText.match(/"html_url"\s*:\s*"(https:\/\/github\.com\/[^"]+)"/i);
+    var mDl = jsonText.match(/"browser_download_url"\s*:\s*"(https:\/\/[^"]+\.exe)"/i);
+    var mName = jsonText.match(/"name"\s*:\s*"([^"]+\.exe)"/i);
     if (mTag) tag = mTag[1];
     if (mUrl) htmlUrl = mUrl[1];
+    if (mDl) downloadUrl = mDl[1];
+    if (mName) assetName = mName[1];
   }
   if (!tag) throw new Error("Réponse GitHub invalide (tag_name manquant).");
+  if (!downloadUrl) throw new Error("Aucun fichier .exe trouvé dans la dernière release GitHub.");
   return {
     tag: tag,
     version: tag.replace(/^v/i, ""),
     htmlUrl: htmlUrl,
     downloadUrl: downloadUrl,
+    assetName: assetName || "PurpleBoost-update.exe",
     publishedAt: publishedAt
   };
 }
 
 function appUpdateFetchGithubLatestRelease() {
-  if (APP_UPDATE_GITHUB_OWNER === "TON_USER" || APP_UPDATE_GITHUB_REPO === "TON_REPO") {
-    throw new Error("Configurez APP_UPDATE_GITHUB_OWNER et APP_UPDATE_GITHUB_REPO dans Unreal.hta.");
-  }
   var body = appUpdateHttpGetText(APP_UPDATE_GITHUB_API_LATEST);
   return appUpdateParseGithubLatestRelease(body);
 }
 
-function appUpdateOpenReleasePage(url) {
-  if (!url) return;
-  try {
-    getShell().Run('cmd /c start "" "' + String(url).replace(/"/g, '""') + '"', 1, false);
-  } catch (eOpen) {
-    throw new Error("Ouverture navigateur impossible : " + (eOpen.message || eOpen));
+function appUpdateDownloadGithubRelease(release) {
+  if (!release || !release.downloadUrl) {
+    throw new Error("URL de téléchargement manquante.");
   }
+  appUpdateEnsureDir();
+  var safeVer = String(release.version || "latest").replace(/[^\w.\-]/g, "_");
+  var fileName = release.assetName || ("PurpleBoost-" + safeVer + ".exe");
+  fileName = fileName.replace(/[\\\/:*?"<>|]/g, "_");
+  var dest = APP_UPDATE_DIR + "\\" + fileName;
+  appUpdateLog("download started");
+  pbSetUpdateStatus("Téléchargement en cours… (cela peut prendre plusieurs minutes)", "info");
+  downloadBinaryWithBrowserUa(release.downloadUrl, dest);
+  var fso = getFso();
+  if (!fso.FileExists(dest)) throw new Error("Le fichier téléchargé est introuvable.");
+  _appUpdateDownloadPath = dest;
+  return dest;
+}
+
+function appUpdateResolveLauncherTarget() {
+  var fso = getFso();
+  var app = getApplicationBaseDirectory() || getAppFolderFromHta() || "";
+  var exeNames = ["Unreal Gaming Optimizer.exe", "Unreal.Gaming.Optimizer.exe"];
+  var dirs = [];
+  var i;
+  var j;
+  if (app) {
+    dirs.push(app + "\\dist");
+    dirs.push(app);
+    try {
+      var parent = fso.GetParentFolderName(app);
+      if (parent) {
+        dirs.push(parent + "\\dist");
+        dirs.push(parent);
+      }
+    } catch (ePar) {}
+  }
+  for (i = 0; i < dirs.length; i++) {
+    for (j = 0; j < exeNames.length; j++) {
+      var p = dirs[i] + "\\" + exeNames[j];
+      try {
+        if (fso.FileExists(p)) {
+          return { exePath: p, appRoot: app || fso.GetParentFolderName(p) };
+        }
+      } catch (eHit) {}
+    }
+  }
+  return { exePath: "", appRoot: app };
+}
+
+function appUpdateWriteApplyScript(scriptPath, downloadedExe, targetExe, appRoot) {
+  var ps = ""
+    + "$ErrorActionPreference = 'Stop'\r\n"
+    + "$src = '" + String(downloadedExe).replace(/'/g, "''") + "'\r\n"
+    + "$dst = '" + String(targetExe).replace(/'/g, "''") + "'\r\n"
+    + "$app = '" + String(appRoot || "").replace(/'/g, "''") + "'\r\n"
+    + "Start-Sleep -Seconds 2\r\n"
+    + "if (-not (Test-Path -LiteralPath $src)) { exit 2 }\r\n"
+    + "$dstDir = Split-Path -Parent $dst\r\n"
+    + "if ($dstDir -and -not (Test-Path -LiteralPath $dstDir)) { New-Item -ItemType Directory -Path $dstDir -Force | Out-Null }\r\n"
+    + "Copy-Item -LiteralPath $src -Destination $dst -Force\r\n"
+    + "$args = @()\r\n"
+    + "if ($app) { $args += @('--base-dir', $app) }\r\n"
+    + "Start-Process -FilePath $dst -ArgumentList $args -WorkingDirectory (Split-Path -Parent $dst)\r\n"
+    + "exit 0\r\n";
+  writeUtf8TextFileAll(scriptPath, ps);
+}
+
+function appUpdateInstallAndRestart() {
+  if (_appUpdateInstallInProgress) return;
+  var release = _appUpdatePending;
+  if (!release) throw new Error("Aucune mise à jour en attente. Vérifiez d'abord les mises à jour.");
+  if (!_appUpdateDownloadPath || !getFso().FileExists(_appUpdateDownloadPath)) {
+    throw new Error("Téléchargez la mise à jour avant d'installer.");
+  }
+  var target = appUpdateResolveLauncherTarget();
+  if (!target.exePath) {
+    throw new Error("Impossible de localiser le lanceur PurpleBoost sur ce PC.");
+  }
+  _appUpdateInstallInProgress = true;
+  appUpdateLog("install started");
+  pbSetUpdateStatus("Installation en cours… PurpleBoost va redémarrer.", "info");
+  var scriptPath = APP_UPDATE_DIR + "\\apply-purpleboost-update.ps1";
+  appUpdateWriteApplyScript(scriptPath, _appUpdateDownloadPath, target.exePath, target.appRoot || getApplicationBaseDirectory());
+  var sh = getShell();
+  var cmd = 'powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "' + scriptPath + '"';
+  sh.Run(cmd, 0, false);
+  window.setTimeout(function () {
+    try { window.close(); } catch (eClose) {}
+  }, 400);
 }
 
 /**
- * Vérifie GitHub Releases/latest et remplit _appUpdatePending si une version plus récente existe.
- * Retourne { status: "uptodate"|"available"|"error", message, release? }
+ * Vérifie GitHub Releases/latest.
+ * Retourne { status: "uptodate"|"available", message, release }
  */
 function appUpdateCheckGithubLatest() {
+  appUpdateLog("checking");
   var release = appUpdateFetchGithubLatestRelease();
+  appUpdateLog("latest release found");
   _appUpdateLastCheck = { at: new Date().getTime(), release: release };
+  pbUpdateSetLatestVersionLabel(release.version);
   var cmp = appUpdateCompareVersions(release.version, APP_VERSION);
   if (cmp > 0) {
     _appUpdatePending = release;
+    _appUpdateDownloadPath = "";
     return {
       status: "available",
-      message: "Nouvelle version disponible : " + appUpdateFormatDisplayVersion(release.version),
+      message: "Une nouvelle version est disponible",
       release: release
     };
   }
   _appUpdatePending = null;
+  _appUpdateDownloadPath = "";
+  pbUpdateSetActionsVisible(false);
   return {
     status: "uptodate",
-    message: "Votre application est à jour.",
+    message: "PurpleBoost est à jour",
     release: release
   };
 }
 
-/** Point d'entrée Réglages — pas d'installation automatique pour l'instant. */
 function pbCheckForUpdates() {
   var btn = $("pbBtnCheckUpdate");
-  if (btn) {
-    try { btn.disabled = true; } catch (eDis) {}
-  }
-  pbSetUpdateStatus("Vérification de la dernière release GitHub…", "info");
+  var btnDl = $("pbBtnUpdateDownload");
+  var btnIns = $("pbBtnUpdateInstall");
+  if (btn) try { btn.disabled = true; } catch (eDis) {}
+  if (btnDl) try { btnDl.disabled = true; } catch (eDl) {}
+  if (btnIns) try { btnIns.disabled = true; } catch (eIns) {}
+  pbUpdateSetActionsVisible(false);
+  pbSetUpdateStatus("Vérification sur GitHub…", "info");
   window.setTimeout(function () {
     try {
       var result = appUpdateCheckGithubLatest();
@@ -18721,27 +19284,73 @@ function pbCheckForUpdates() {
         pbSetUpdateStatus(result.message, "ok");
       } else if (result.status === "available") {
         pbSetUpdateStatus(result.message, "ok");
-        var rel = result.release;
-        var prompt = result.message + "\n\nVersion installée : " + appUpdateFormatDisplayVersion(APP_VERSION);
-        if (rel && rel.tag) prompt += "\nRelease GitHub : " + rel.tag;
-        prompt += "\n\nOuvrir la page GitHub Release dans le navigateur ?";
-        if (confirm(prompt)) {
-          if (rel && rel.htmlUrl) appUpdateOpenReleasePage(rel.htmlUrl);
-        }
+        pbUpdateSetActionsVisible(true);
       } else {
         pbSetUpdateStatus(result.message || "Vérification terminée.", "info");
       }
     } catch (eUpd) {
       _appUpdatePending = null;
+      _appUpdateDownloadPath = "";
+      pbUpdateSetActionsVisible(false);
       pbSetUpdateStatus("Échec : " + (eUpd.message || eUpd), "err");
     }
-    if (btn) {
-      try { btn.disabled = false; } catch (eEn) {}
+    if (btn) try { btn.disabled = false; } catch (eEn) {}
+    if (btnDl) try { btnDl.disabled = false; } catch (eDl2) {}
+    if (btnIns) try { btnIns.disabled = false; } catch (eIns2) {}
+  }, 10);
+}
+
+function pbUpdateDownload() {
+  if (_appUpdateDownloadInProgress) return;
+  var release = _appUpdatePending;
+  if (!release) {
+    pbSetUpdateStatus("Vérifiez d'abord les mises à jour.", "err");
+    return;
+  }
+  var btnDl = $("pbBtnUpdateDownload");
+  var btnIns = $("pbBtnUpdateInstall");
+  _appUpdateDownloadInProgress = true;
+  if (btnDl) try { btnDl.disabled = true; } catch (eD) {}
+  if (btnIns) try { btnIns.disabled = true; } catch (eI) {}
+  window.setTimeout(function () {
+    try {
+      var path = appUpdateDownloadGithubRelease(release);
+      pbSetUpdateStatus("Téléchargement terminé : " + path, "ok");
+    } catch (eDl) {
+      _appUpdateDownloadPath = "";
+      pbSetUpdateStatus("Échec du téléchargement : " + (eDl.message || eDl), "err");
+    }
+    _appUpdateDownloadInProgress = false;
+    if (btnDl) try { btnDl.disabled = false; } catch (eD2) {}
+    if (btnIns) try { btnIns.disabled = false; } catch (eI2) {}
+  }, 10);
+}
+
+function pbUpdateInstallNow() {
+  if (_appUpdateInstallInProgress) return;
+  var btnIns = $("pbBtnUpdateInstall");
+  var btnDl = $("pbBtnUpdateDownload");
+  if (btnIns) try { btnIns.disabled = true; } catch (eI) {}
+  if (btnDl) try { btnDl.disabled = true; } catch (eD) {}
+  window.setTimeout(function () {
+    try {
+      if (!_appUpdateDownloadPath || !getFso().FileExists(_appUpdateDownloadPath)) {
+        var release = _appUpdatePending;
+        if (!release) throw new Error("Aucune mise à jour disponible.");
+        pbSetUpdateStatus("Téléchargement automatique avant installation…", "info");
+        appUpdateDownloadGithubRelease(release);
+      }
+      appUpdateInstallAndRestart();
+    } catch (eIns) {
+      _appUpdateInstallInProgress = false;
+      pbSetUpdateStatus("Échec de l'installation : " + (eIns.message || eIns), "err");
+      if (btnIns) try { btnIns.disabled = false; } catch (eI2) {}
+      if (btnDl) try { btnDl.disabled = false; } catch (eD2) {}
     }
   }, 10);
 }
 
-/** Alias legacy (ancien bouton factice). */
+/** Alias legacy. */
 function pbCheckForUpdatesPlaceholder() {
   pbCheckForUpdates();
 }
@@ -18872,6 +19481,60 @@ function RunAutomationHealthCheck() {
   return { ok: preserved, ddu: dduOk, nvcleanstall: nvcOk, nip: nipOk, display: dispOk, nvidiaV2: v2Ok, preserved: preserved };
 }
 
+var _pbFinishLaunchUiDone = false;
+
+function unrealWindowLogLine(text) {
+  var line = "[WINDOW] " + String(text || "");
+  try { log(line); } catch (eL) {
+    try { appendFileLogLine("[" + nowTime() + "] " + line); } catch (e2) {}
+  }
+}
+
+function unrealWindowLogSizes(phase) {
+  var m = unrealGetViewportMetrics();
+  unrealWindowLogLine(String(phase || "size")
+    + " outer=" + m.outerW + "x" + m.outerH
+    + " inner=" + m.innerW + "x" + m.innerH
+    + " client=" + m.clientW + "x" + m.clientH);
+  unrealWindowLogLine("body size " + m.bodyW + "x" + m.bodyH);
+  unrealWindowLogLine("app-shell size " + m.shellW + "x" + m.shellH);
+}
+
+/** Legacy — alias pixel lock (orchestrateur = source de vérité document). */
+function unrealApplyWhiteBorderGuard() {
+  try { unrealApplyViewportPixelLock(); } catch (ePx) {}
+}
+
+/** Après boot : verrou pixel uniquement (pas de re-settle). */
+function unrealPrepareHostWindowGeometry() {
+  if (UnrealLaunch.hostReady) {
+    try { unrealApplyViewportPixelLock(); } catch (ePx) {}
+    return;
+  }
+  UnrealLaunch.settleHostOnce(function () {});
+}
+
+function pbRevealMainApplicationUi() {
+  pbHtmlClassRemove("pb-loading-active");
+  pbHtmlClassRemove("pb-auth-active");
+  pbHtmlClassRemove("pb-app-preparing");
+  pbHtmlClassRemove("pb-startup-hold");
+  pbHtmlClassAdd("pb-main-unlocked");
+  pbLockBodyOverlay(false);
+  pbHideLoadingScreen();
+  pbHideAuthGate();
+  try { pbHtmlClassAdd("unreal-ready"); } catch (eRd) {}
+  pbForceLayoutReflow();
+  if (!pbIsLauncherMode()) {
+    try { unrealApplyViewportPixelLock(); } catch (eLock) {}
+    unrealWindowLogSizes("after resize size");
+    unrealWindowLogLine("white border guard applied");
+  } else {
+    try { unrealApplyViewportPixelLock(); } catch (eLockLm) {}
+    unrealWindowLogLine("reveal dom (handoff natif)");
+  }
+}
+
 function unrealGetViewportMetrics() {
   var m = { outerW: 0, outerH: 0, innerW: 0, innerH: 0, clientW: 0, clientH: 0, bodyW: 0, bodyH: 0, shellW: 0, shellH: 0, scrollW: 0, scrollH: 0, availW: 0, availH: 0 };
   try {
@@ -18922,8 +19585,11 @@ function unrealApplyViewportPixelLock() {
     w = document.documentElement.clientWidth || window.innerWidth || 0;
     h = document.documentElement.clientHeight || window.innerHeight || 0;
   } catch (e0) {}
-  if (w < 2) w = screen.availWidth;
-  if (h < 2) h = screen.availHeight;
+  if (w < 2 || h < 2) {
+    var fb = pbGetLauncherWindowSize();
+    if (w < 2) w = fb.w;
+    if (h < 2) h = fb.h;
+  }
   var px = "px";
   try {
     document.documentElement.style.width = w + px;
@@ -18931,7 +19597,7 @@ function unrealApplyViewportPixelLock() {
     document.documentElement.style.maxWidth = w + px;
     document.documentElement.style.maxHeight = h + px;
     document.documentElement.style.overflow = "hidden";
-    document.documentElement.style.backgroundColor = "#05060a";
+    document.documentElement.style.backgroundColor = "#0a0a0f";
     document.body.style.width = w + px;
     document.body.style.height = h + px;
     document.body.style.maxWidth = w + px;
@@ -18939,9 +19605,9 @@ function unrealApplyViewportPixelLock() {
     document.body.style.overflow = "hidden";
     document.body.style.margin = "0";
     document.body.style.padding = "0";
-    document.body.style.backgroundColor = "#05060a";
-    try { document.body.bgColor = "#05060a"; } catch (eBg) {}
-    try { document.bgColor = "#05060a"; } catch (eBg2) {}
+    document.body.style.backgroundColor = "#0a0a0f";
+    try { document.body.bgColor = "#0a0a0f"; } catch (eBg) {}
+    try { document.bgColor = "#0a0a0f"; } catch (eBg2) {}
     var shell = document.querySelector(".app-shell");
     if (shell) {
       shell.style.width = w + px;
@@ -18965,19 +19631,15 @@ function unrealApplyViewportPixelLock() {
 }
 
 function unrealFitWindowToMonitor() {
-  try {
-    window.moveTo(0, 0);
-    window.resizeTo(screen.availWidth, screen.availHeight);
-  } catch (eR) {}
-  try { forceBorderlessHtaNativeChrome(); } catch (eB) {}
-  var sz = unrealApplyViewportPixelLock();
-  window.setTimeout(function () {
-    try { unrealApplyViewportPixelLock(); } catch (eL) {}
-  }, 200);
-  window.setTimeout(function () {
-    try { unrealApplyViewportPixelLock(); } catch (eL2) {}
-  }, 550);
-  return sz;
+  if (!UnrealLaunch.hostReady) {
+    UnrealLaunch.settleHostOnce(function () {});
+    return unrealApplyViewportPixelLock();
+  }
+  return unrealApplyViewportPixelLock();
+}
+
+function unrealScheduleViewportSync() {
+  UnrealLaunch.onResizeDebounced();
 }
 
 /**
@@ -18985,6 +19647,9 @@ function unrealFitWindowToMonitor() {
  * Complète HTA:APPLICATION BORDER=none CAPTION=no (souvent ignoré partiellement sous Win10/11).
  */
 function forceBorderlessHtaNativeChrome() {
+  if (pbIsLauncherMode()) return;
+  try { pbApplyNormalWindowSize(); } catch (eSzOnly) {}
+  return;
   try {
     var sh = new ActiveXObject("WScript.Shell");
     try { document.title = UNREAL_WINDOW_TITLE; } catch (eT) {}
@@ -18995,8 +19660,11 @@ function forceBorderlessHtaNativeChrome() {
       if (titleList) titleList += ",";
       titleList += "'" + String(titles[ti]).replace(/'/g, "''") + "'";
     }
-    var aw = screen.availWidth;
-    var ah = screen.availHeight;
+    var szWin = pbGetLauncherWindowSize();
+    var aw = szWin.w;
+    var ah = szWin.h;
+    var ax = szWin.x;
+    var ay = szWin.y;
     var ps = "powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"& { "
       + "$titles=@(" + titleList + "); "
       + "Add-Type -TypeDefinition 'using System;using System.Runtime.InteropServices;using System.Text;public struct UnrealWinRect { public int Left, Top, Right, Bottom; } public class UnrealHtaWin { "
@@ -19026,7 +19694,7 @@ function forceBorderlessHtaNativeChrome() {
       + "$frameH=($wr.Bottom-$wr.Top)-($cr.Bottom-$cr.Top); "
       + "if ($frameW -lt 0) { $frameW=0 }; if ($frameH -lt 0) { $frameH=0 }; "
       + "$ow=" + aw + "+$frameW; $oh=" + ah + "+$frameH; "
-      + "[void][UnrealHtaWin]::SetWindowPos($hwnd,[IntPtr]::Zero,0,0,$ow,$oh,0x0026) "
+      + "[void][UnrealHtaWin]::SetWindowPos($hwnd,[IntPtr]::Zero," + ax + "," + ay + ",$ow,$oh,0x0026) "
       + "}; "
       + "$hwnd=[IntPtr]::Zero; "
       + "foreach ($t in $titles) { "
@@ -19050,47 +19718,54 @@ function forceBorderlessHtaNativeChrome() {
 }
 
 function scheduleBorderlessHtaNativeChrome() {
-  unrealScheduleViewportSync();
-}
-
-/** Sync fenêtre Win32 (client=écran) + verrou pixel document — corrige bandes blanches IE/MSHTA. */
-function unrealScheduleViewportSync() {
-  var delays = [0, 80, 160, 320, 500, 900, 1400];
-  var i;
-  for (i = 0; i < delays.length; i++) {
-    (function (ms) {
-      window.setTimeout(function () {
-        try {
-          if (ms === 0) {
-            window.moveTo(0, 0);
-            window.resizeTo(screen.availWidth, screen.availHeight);
-          }
-          forceBorderlessHtaNativeChrome();
-        } catch (eB) {}
-        if (ms >= 160) {
-          try { unrealApplyViewportPixelLock(); } catch (eL) {}
-        }
-        if (ms === 500 || ms === 1400) {
-          try { unrealLogViewportAudit("sync-" + ms); } catch (eA) {}
-        }
-      }, ms);
-    })(delays[i]);
-  }
+  if (pbIsLauncherMode()) return;
+  if (!UnrealLaunch.hostReady) UnrealLaunch.settleHostOnce(function () {});
 }
 
 function unrealTitlebarClose() {
   try {
+    if (pbIsLauncherMode()) {
+      try { pbLauncherWriteState("exited", ""); } catch (eEx) {}
+      try { LaunchSessionStoreClearLocal(); } catch (eLc) {}
+    }
     window.close();
   } catch (eClose) {
     log("[WINDOW] close impossible : " + (eClose.message || eClose));
   }
 }
 
+function LaunchSessionStoreClearLocal() {
+  try {
+    ensurePurpleBoostDataDir();
+    createUnrealFolders();
+    var fso = getFso();
+    var p = UNREAL_LOGS + "\\launch-session.json";
+    if (fso.FileExists(p)) fso.DeleteFile(p);
+    var sh = new ActiveXObject("WScript.Shell");
+    var pd = sh.ExpandEnvironmentStrings("%ProgramData%");
+    if (pd && pd.indexOf("%") < 0) {
+      var lockDir = pd + "\\PurpleBoost";
+      if (!fso.FolderExists(lockDir)) return;
+      var lockF = lockDir + "\\instance.lock";
+      if (fso.FileExists(lockF)) fso.DeleteFile(lockF);
+    }
+  } catch (eDel) {}
+}
+
 function unrealTitlebarMaximize() {
-  try { unrealFitWindowToMonitor(); } catch (eMax) {
+  try {
+    if (pbIsLauncherMode()) {
+      var sz = pbGetLauncherWindowSize();
+      window.resizeTo(sz.w, sz.h);
+      window.moveTo(sz.x, sz.y);
+      try { unrealApplyViewportPixelLock(); } catch (ePx) {}
+      return;
+    }
+    if (UnrealLaunch.hostReady) unrealApplyViewportPixelLock();
+    else UnrealLaunch.settleHostOnce(function () {});
+  } catch (eMax) {
     try { log("[WINDOW] maximize : " + (eMax.message || eMax)); } catch (eLog) {}
   }
-  scheduleBorderlessHtaNativeChrome();
 }
 
 function unrealTitlebarMinimize() {
@@ -19124,37 +19799,30 @@ function unrealMarkUiReady() {
 
 window.onload = function () {
   try { document.title = UNREAL_WINDOW_TITLE; } catch (eT0) {}
-  try { document.body.bgColor = "#05060a"; document.bgColor = "#05060a"; } catch (eBg0) {}
-  scheduleBorderlessHtaNativeChrome();
-  try {
-    document.documentElement.style.overflow = "hidden";
-    document.body.style.overflow = "hidden";
-    document.body.style.border = "none";
-    document.body.style.margin = "0";
-    document.body.style.padding = "0";
-  } catch (eBodyFix) {}
-  try { unrealFitWindowToMonitor(); unrealLogViewportAudit("onload"); } catch (eWin) {
-    try { console.log(eWin.message); } catch (_) {}
-    try { log("[WINDOW] resize/maximize impossible : " + (eWin.message || eWin)); } catch (eLog) {}
-  }
-  scheduleBorderlessHtaNativeChrome();
+  try { UnrealLaunch.beginSession(); } catch (eBoot) {}
   try {
     window.onresize = function () {
-      try { unrealApplyViewportPixelLock(); } catch (eR) {}
+      try { UnrealLaunch.onResizeDebounced(); } catch (eR) {}
     };
   } catch (eOnR) {}
+  try {
+    window.onunload = function () {
+      try {
+        if (pbIsLauncherMode()) {
+          pbLauncherWriteState("exited", "");
+          LaunchSessionStoreClearLocal();
+        }
+      } catch (eUnload) {}
+    };
+  } catch (eUn) {}
   try { initApplicationBaseDirectory(); } catch (eBase) {}
   if (!ensureAppRunsAsAdminOnStartup()) return;
-  scheduleBorderlessHtaNativeChrome();
-  try { initApplicationBaseDirectory(); } catch (eBase2) {}
-  scheduleBorderlessHtaNativeChrome();
-  try { createUnrealFolders(); } catch (eFolders) {}
-  try { initNvExtraUiVersion(); } catch (eNvVer) {}
   pbBeginApplicationLaunch();
 };
 </script>
 </head>
 <body>
+<script type="text/javascript">try{document.body.bgColor="#0a0a0f";document.bgColor="#0a0a0f";document.documentElement.style.backgroundColor="#0a0a0f";if(typeof pbHtmlClassAdd==="function")pbHtmlClassAdd("pb-startup-hold");}catch(eBodyHide){}</script>
 <div id="unrealBootScreen" class="boot-screen" aria-hidden="true">
   <div class="boot-screen__inner">
     <img class="boot-screen__logo" src="assets/images/unreal-logo.png" alt="" onerror="this.style.display='none'" />
@@ -19593,9 +20261,17 @@ window.onload = function () {
   </div></div>
   <div class="neon-panel" style="margin-top:14px;"><div class="neon-inner">
     <div class="kicker">Mise à jour</div>
-    <p class="lead" style="margin:0 0 12px;font-size:13px;opacity:.85;">Source officielle : GitHub Releases. Version installée : <strong id="pbUpdateLocalVersion">-</strong></p>
+    <p class="lead" style="margin:0 0 12px;font-size:13px;opacity:.85;">Dépôt officiel : <a href="https://github.com/SanaaCOD/PurpleBoost" target="_blank" rel="noopener">github.com/SanaaCOD/PurpleBoost</a></p>
+    <div class="pb-update-version-row cards">
+      <div class="card"><strong>Version actuelle</strong><span class="card-desc" id="pbUpdateLocalVersion">v1.0.0</span></div>
+      <div class="card"><strong>Dernière version disponible</strong><span class="card-desc" id="pbUpdateLatestVersion">—</span></div>
+    </div>
     <div class="toolbar" style="margin:0;">
-      <button class="btn secondary" type="button" id="pbBtnCheckUpdate" onclick="pbCheckForUpdates()">Check Update</button>
+      <button class="btn" type="button" id="pbBtnCheckUpdate" onclick="pbCheckForUpdates()">Vérifier les mises à jour</button>
+    </div>
+    <div id="pbUpdateActions" class="pb-update-actions">
+      <button class="btn secondary" type="button" id="pbBtnUpdateDownload" onclick="pbUpdateDownload()">Télécharger</button>
+      <button class="btn" type="button" id="pbBtnUpdateInstall" onclick="pbUpdateInstallNow()">Installer maintenant</button>
     </div>
     <p id="pbUpdateStatus" class="pb-update-status muted" style="margin:10px 0 0;font-size:12px;min-height:1.2em;"></p>
   </div></div>

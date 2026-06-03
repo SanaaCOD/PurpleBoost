@@ -18,7 +18,7 @@ set "PUBLISH=%~dp0dist"
 if not exist "%PUBLISH%" mkdir "%PUBLISH%"
 
 echo.
-echo [Unreal] Compilation du lanceur (asInvoker, MSHTA + Unreal.hta)...
+echo [Unreal] Compilation du lanceur natif (1280x800 centre, single-instance process)...
 dotnet publish "%~dp0UnrealLauncher\UnrealLauncher.csproj" ^
   -c Release ^
   -r win-x64 ^
@@ -51,5 +51,12 @@ echo  Lancer : double-clic sur le raccourci Bureau uniquement
 echo           (ne pas copier l'EXE seul hors du dossier projet)
 echo  (Unreal.hta, Scripts/, assets/ a la racine PurpleBoost)
 echo ========================================
+echo.
+echo [Unreal] Deploiement vers dist\ (Deploy-DistExe.ps1)...
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Scripts\Deploy-DistExe.ps1" -ProjectRoot "%~dp0"
+if errorlevel 1 (
+  echo.
+  echo ATTENTION: dist\ non mis a jour. Fermez Unreal puis relancez build-exe.bat
+)
 echo.
 pause

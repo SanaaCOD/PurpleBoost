@@ -12,6 +12,10 @@
     <Product>Unreal Gaming Optimizer</Product>
     <AssemblyTitle>Unreal Gaming Optimizer</AssemblyTitle>
     <Company>Unreal</Company>
-    <Description>Lanceur Unreal Gaming Optimizer (MSHTA)</Description>
+    <Description>Lanceur natif Unreal (splash noir + MSHTA caché)</Description>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
 </Project>

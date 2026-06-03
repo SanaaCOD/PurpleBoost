@@ -1,34 +1,24 @@
-using System;
-using System.Diagnostics;
-using System.IO;
-using System.Threading;
-using System.Windows.Forms;
-
 namespace UnrealLauncher;
 
 internal static class Program
 {
-    private const string MutexName = @"Global\Unreal_Gaming_Optimizer_SingleInstance_v2";
-    private const string WindowTitle = "Unreal Gaming Optimizer";
-
     [STAThread]
     private static int Main(string[] args)
     {
+        _ = PcTuneWindowSpec.BuildTag;
+        ApplicationConfiguration.Initialize();
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
+        return PcTuneLaunch.Run(args);
+    }
+}
 
-        bool createdNew;
-        using var mutex = new Mutex(true, MutexName, out createdNew);
-        if (!createdNew)
-        {
-            _ = MessageBox.Show(
-                "Une instance de Unreal Gaming Optimizer est déjà ouverte.",
-                WindowTitle,
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Information);
-            return 0;
-        }
+internal static class PcTuneLaunch
+{
+    private const string WindowTitle = "Unreal Gaming Optimizer";
 
+    public static int Run(string[] args)
+    {
         var (appRoot, htaPath) = AppPaths.ResolveUnrealHta(args);
         if (htaPath is null)
         {
@@ -43,33 +33,25 @@ internal static class Program
             return 2;
         }
 
-        var sysRoot = Environment.GetFolderPath(Environment.SpecialFolder.Windows);
-        var mshta = Path.Combine(sysRoot, "System32", "mshta.exe");
-        if (!File.Exists(mshta))
-            mshta = "mshta.exe";
+        var bounds = PcTuneWindowSpec.ComputeBounds(Win32Window.GetPrimaryWorkArea());
 
-        var extraArgs = AppPaths.BuildExtraArgs(args);
-        var mshtaArgs = "\"" + htaPath + "\" --base-dir \"" + appRoot + "\"";
-        if (!string.IsNullOrWhiteSpace(extraArgs))
-            mshtaArgs += " " + extraArgs;
+        UnrealProcessCleanup.CleanupStaleOwnProcesses(htaPath);
+        LaunchSessionStore.CleanupStaleFromFile(appRoot, htaPath);
 
-        try
+        if (UnrealProcessCleanup.TryActivateVisibleInstance())
         {
-            using var p = Process.Start(new ProcessStartInfo
-            {
-                FileName = mshta,
-                Arguments = mshtaArgs,
-                WorkingDirectory = appRoot,
-                UseShellExecute = false,
-            });
-            p?.WaitForExit();
-        }
-        catch (Exception ex)
-        {
-            _ = MessageBox.Show(ex.Message, WindowTitle, MessageBoxButtons.OK, MessageBoxIcon.Error);
-            return 3;
+            StartupTrace.LogSession(appRoot, htaPath, bounds, "existing_focus");
+            return 0;
         }
 
+        StartupTrace.LogSession(appRoot, htaPath, bounds, "new_launch");
+
+        using var splash = new NativeSplashForm();
+        using var session = new HtaHostSession(appRoot, htaPath, splash, bounds);
+
+        splash.Shown += (_, _) => session.Start();
+        Application.Run(splash);
+        InstanceLock.Clear();
         return 0;
     }
 }
@@ -85,22 +67,6 @@ internal static class AppPaths
                 return args[i + 1].Trim().Trim('"');
         }
         return null;
-    }
-
-    public static string BuildExtraArgs(string[] args)
-    {
-        if (args is null || args.Length == 0) return "";
-        var parts = new System.Collections.Generic.List<string>();
-        for (var i = 0; i < args.Length; i++)
-        {
-            if (string.Equals(args[i], "--base-dir", StringComparison.OrdinalIgnoreCase))
-            {
-                i++;
-                continue;
-            }
-            parts.Add(args[i]);
-        }
-        return string.Join(" ", parts);
     }
 
     static bool TryResolveFromDir(string dir, out string appRoot, out string? htaPath)
